@@ -49,6 +49,9 @@ jobs:
                       if ':' in raw:
                           cid, csec = raw.split(':', 1)
                           break
+                      elif raw.startswith('api_noble_app_backend') and len(raw) > 21:
+                          cid = 'api_noble_app_backend'; csec = raw[21:]
+                          break
           except Exception as ex:
               print('LOGINTOKEN_PARSE_ERR', type(ex).__name__)
           print('CLIENT_ID=%s SECRET_LEN=%d' % (cid, len(csec) if csec else 0))
