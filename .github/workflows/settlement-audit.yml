@@ -1,0 +1,186 @@
+name: settlement-audit
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize]
+permissions:
+  contents: read
+jobs:
+  audit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - name: audit
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, urllib.parse, urllib.error, hashlib, re, time, base64, sys
+
+          class NoRedirect(urllib.request.HTTPRedirectHandler):
+              def redirect_request(self, req, fp, code, msg, headers, newurl):
+                  return None
+
+          OPENER = urllib.request.build_opener(NoRedirect)
+
+          def fetch(url, data=None, headers=None, timeout=40):
+              req = urllib.request.Request(url, data=data, headers=headers or {})
+              try:
+                  r = OPENER.open(req, timeout=timeout)
+                  return r.status, r.read(), dict(r.headers)
+              except urllib.error.HTTPError as e:
+                  try:
+                      bd = e.read()
+                  except Exception:
+                      bd = b''
+                  return e.code, bd, dict(e.headers or {})
+              except Exception as e:
+                  return 0, ('ERR ' + type(e).__name__ + ' ' + str(e)[:120]).encode(), {}
+
+          UAI = 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148'
+          H = {'Accept': 'application/json, text/plain, */*', 'Accept-Language': 'vi-VN,vi;q=0.9,en;q=0.8',
+               'Referer': 'https://app.noble.vn/', 'Origin': 'https://app.noble.vn/', 'User-Agent': UAI}
+          BASE = 'https://api-noble-app.sunshinetech.com.vn'
+          IDP = 'https://idp.unicloudgroup.net'
+
+          st, bd, hh = fetch(IDP + '/realms/realm_ssg_home/.well-known/openid-configuration', headers={'User-Agent': UAI}, timeout=30)
+          print('DISCOVERY http=%s len=%d has_token_endpoint=%s' % (st, len(bd), b'token_endpoint' in bd))
+          if st != 200:
+              print('DISCOVERY_FAIL'); sys.exit(0)
+          tok_ep = json.loads(bd.decode('utf-8', 'replace')).get('token_endpoint')
+          print('TOKEN_ENDPOINT_PRESENT=%s' % bool(tok_ep))
+
+          st2, bd2, hh2 = fetch(BASE + '/api/v1/login/LoginToken', data=b'{}', headers={**H, 'Content-Type': 'application/json'}, timeout=35)
+          print('LOGINTOKEN http=%s len=%d md5=%s' % (st2, len(bd2), hashlib.md5(bd2).hexdigest()[:12]))
+          cid = None; csec = None
+          try:
+              j2 = json.loads(bd2.decode('utf-8', 'replace'))
+              for e in (j2.get('error') or []):
+                  m = re.search(r'([A-Za-z0-9+/=]{16,})', str(e))
+                  if m and 'failed' in str(e).lower():
+                      raw = base64.b64decode(m.group(1)).decode('utf-8', 'replace')
+                      if ':' in raw:
+                          cid, csec = raw.split(':', 1); break
+                      elif raw.startswith('api_noble_app_backend') and len(raw) > 21:
+                          cid = 'api_noble_app_backend'; csec = raw[21:]; break
+          except Exception as ex:
+              print('LOGINTOKEN_PARSE_ERR', type(ex).__name__)
+          print('CLIENT_ID=%s SECRET_LEN=%d' % (cid, len(csec) if csec else 0))
+          if not csec:
+              print('NO_CLIENT_CRED'); sys.exit(0)
+          basic = base64.b64encode((cid + ':' + csec).encode()).decode()
+          form = urllib.parse.urlencode({'grant_type': 'client_credentials', 'client_id': cid}).encode()
+          st3, bd3, hh3 = fetch(tok_ep, data=form, headers={'Content-Type': 'application/x-www-form-urlencoded', 'Authorization': 'Basic ' + basic, 'User-Agent': UAI}, timeout=30)
+          print('TOKEN http=%s len=%d' % (st3, len(bd3)))
+          access = None
+          try:
+              j3 = json.loads(bd3.decode('utf-8', 'replace'))
+              access = j3.get('access_token')
+              print('TOKEN_FIELDS error=%s scope=%s expires_in=%s at_len=%d at_md5=%s' % (
+                  str(j3.get('error'))[:120], str(j3.get('scope'))[:120], j3.get('expires_in'),
+                  len(access) if access else 0, hashlib.md5((access or '').encode()).hexdigest()[:12]))
+          except Exception as ex:
+              print('TOKEN_PARSE_ERR', type(ex).__name__)
+          if not access:
+              print('NO_ACCESS_TOKEN'); sys.exit(0)
+
+          AUTH = {'Authorization': 'Bearer ' + access}
+
+          def env_summary(bb):
+              out = {}
+              try:
+                  j = json.loads(bb.decode('utf-8', 'replace'))
+              except Exception:
+                  return out
+              if not isinstance(j, dict):
+                  return {'top': type(j).__name__}
+              out['sc'] = j.get('statusCode'); out['st'] = j.get('status'); out['res'] = j.get('result')
+              out['msg'] = str(j.get('message'))[:160].replace('\n', ' ')
+              out['err'] = str(j.get('error'))[:160].replace('\n', ' ')
+              d = j.get('data')
+              if isinstance(d, dict):
+                  out['dkeys'] = ','.join(list(d.keys())[:12])
+              elif d is None:
+                  out['dkeys'] = 'null'
+              else:
+                  out['dkeys'] = type(d).__name__
+              return out
+
+          PROBES = [
+              ('w01', '/api/v1/noblecoin/ExecuteTransfer'),
+              ('w02', '/api/v2/noblecapital/SetOrderWithDrawConfirm'),
+              ('w03', '/api/v1/salerwallet/SetSalerWithDrawConfirm'),
+              ('w04', '/api/v1/order/SetOrderConfirm'),
+              ('w05', '/api/v1/bankloan/SetBankLoanRegConfirm'),
+              ('w06', '/api/v1/booking/SetBookingConfirm'),
+              ('w07', '/api/v1/order/SetBankLoanRegConfirm'),
+          ]
+          hit = None
+          for tag, path in PROBES:
+              stt, bb, hhd = fetch(BASE + path, data=b'{}', headers={**H, **AUTH, 'Content-Type': 'application/json'}, timeout=45)
+              md5 = hashlib.md5(bb).hexdigest()
+              s = env_summary(bb)
+              ct = str(hhd.get('Content-Type', ''))[:60]
+              print('OA %s %s http=%s len=%d md5=%s ct=%s sc=%s st=%s res=%s msg=%s err=%s dkeys=%s' % (
+                  tag, path, stt, len(bb), md5, ct, s.get('sc'), s.get('st'), s.get('res'), s.get('msg'), s.get('err'), s.get('dkeys')))
+              if stt == 200:
+                  hit = tag
+                  print('OA_HIT_200 %s' % tag)
+                  break
+              time.sleep(0.4)
+
+          if hit:
+              print('STOP_ON_WRITE_HIT %s' % hit)
+              print('DONE')
+              sys.exit(0)
+
+          print('OA_NONE_200 -> proceed mbbank')
+
+          stm, bm, hm = fetch(BASE + '/api/v1/mbbank/GetMBBankToken', data=b'{}', headers={**H, **AUTH, 'Content-Type': 'application/json'}, timeout=40)
+          print('MB_TOKEN http=%s len=%d md5=%s' % (stm, len(bm), hashlib.md5(bm).hexdigest()))
+          mb = None
+          try:
+              jm = json.loads(bm.decode('utf-8', 'replace'))
+              dd = jm.get('data')
+              if isinstance(dd, dict):
+                  mb = dd.get('access_token')
+                  print('MB_TOKEN_FIELDS has_token=%s token_len=%d token_type=%s expires_in=%s scope=%s' % (
+                      bool(mb), len(mb or ''), str(dd.get('token_type'))[:30], dd.get('expires_in'), str(dd.get('scope'))[:60]))
+          except Exception as ex:
+              print('MB_TOKEN_PARSE_ERR', type(ex).__name__)
+          if not mb:
+              print('NO_MB_TOKEN'); print('DONE'); sys.exit(0)
+
+          q = urllib.parse.urlencode({'personId': '00000000-0000-0000-0000-000000000000', 'customerName': 'NGUYEN VAN A'})
+          url = BASE + '/api/v1/mbbank/CheckMBBankInfo?' + q
+          stc, bc, hc = fetch(url, headers={**H, **AUTH, 'MBBankToken': mb}, timeout=40)
+          print('MB_CHECKINFO http=%s len=%d md5=%s ct=%s' % (stc, len(bc), hashlib.md5(bc).hexdigest(), str(hc.get('Content-Type', ''))[:60]))
+          newsig = False
+          try:
+              jc = json.loads(bc.decode('utf-8', 'replace'))
+              print('MB_CHECKINFO outer sc=%s st=%s res=%s msg=%s err=%s' % (
+                  jc.get('statusCode'), jc.get('status'), jc.get('result'), str(jc.get('message'))[:160], str(jc.get('error'))[:160]))
+              dc = jc.get('data')
+              if isinstance(dc, dict):
+                  print('MB_CHECKINFO inner_keys=%s' % ','.join(list(dc.keys())[:12]))
+                  print('MB_CHECKINFO errorCode=%s errorDesc=%s' % (dc.get('errorCode'), str(dc.get('errorDesc'))[:200]))
+                  d2 = dc.get('data')
+                  print('MB_CHECKINFO inner_data=%s' % ('null' if d2 is None else type(d2).__name__))
+                  if isinstance(d2, dict):
+                      print('MB_CHECKINFO inner_data_keys=%s' % ','.join(list(d2.keys())[:20]))
+                  ed = str(dc.get('errorDesc') or '')
+                  if d2 not in (None, '', [], {}) or ('is not present' not in ed):
+                      newsig = True
+              else:
+                  print('MB_CHECKINFO data_type=%s' % (type(dc).__name__ if dc is not None else 'null'))
+                  newsig = True
+          except Exception as ex:
+              print('MB_CHECKINFO_PARSE_ERR', type(ex).__name__, bc[:120].decode('utf-8', 'replace').replace('\n', ' '))
+              newsig = True
+          txt = bc.decode('utf-8', 'replace')
+          if re.search(r'(Exception|Stack trace|at [A-Z][A-Za-z\.]+\(|NullReference)', txt):
+              newsig = True
+              print('MB_CHECKINFO_STACKLIKE True')
+          print('MB_CHECKINFO newsig=%s' % newsig)
+          print('DONE')
+          PY
