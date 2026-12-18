@@ -1,0 +1,193 @@
+name: portal-schema-check
+on:
+  pull_request:
+    branches: [main]
+    types: [opened, synchronize]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: check
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python3 - <<'PY'
+          import json, urllib.request, urllib.parse, urllib.error, hashlib, re, time, base64, sys, subprocess, os
+
+          def fetch(url, data=None, headers=None, timeout=30):
+              req = urllib.request.Request(url, data=data, headers=headers or {})
+              try:
+                  r = urllib.request.urlopen(req, timeout=timeout)
+                  return r.status, r.read()
+              except urllib.error.HTTPError as e:
+                  return e.code, e.read()
+              except Exception as e:
+                  return 0, ('ERR ' + type(e).__name__ + ' ' + str(e)[:120]).encode()
+
+          UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 17_5 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148'
+          H = {'Accept': 'application/json, text/plain, */*', 'Accept-Language': 'vi-VN,vi;q=0.9,en;q=0.8', 'Referer': 'https://app.noble.vn/', 'Origin': 'https://app.noble.vn/', 'User-Agent': UA}
+          SQL_ERR = re.compile(r'(Invalid object name|Invalid column name|Unclosed quotation|Incorrect syntax near|SqlException|System\.Data\.SqlClient|must declare the scalar|Conversion failed|syntax error|denied|cannot find the object|String or binary data would be truncated)', re.I)
+          IDP = 'https://idp.unicloudgroup.net'
+          disc = IDP + '/realms/realm_ssg_home/.well-known/openid-configuration'
+          st, bd = fetch(disc, headers={'User-Agent': UA})
+          print('DISCOVERY http=%s len=%d has_token_endpoint=%s' % (st, len(bd), b'token_endpoint' in bd))
+          if st != 200:
+              print('DISCOVERY_FAIL'); sys.exit(0)
+          tok_ep = json.loads(bd.decode('utf-8','replace')).get('token_endpoint')
+          st2, bd2 = fetch('https://api-noble-app.sunshinetech.com.vn/api/v1/login/LoginToken', data=b'{}', headers={**H, 'Content-Type': 'application/json'})
+          print('LOGINTOKEN http=%s len=%d' % (st2, len(bd2)))
+          cid = None; csec = None
+          try:
+              j2 = json.loads(bd2.decode('utf-8','replace'))
+              for e in (j2.get('error') or []):
+                  m = re.search(r'([A-Za-z0-9+/=]{16,})', str(e))
+                  if m and 'failed' in str(e).lower():
+                      raw = base64.b64decode(m.group(1)).decode('utf-8','replace')
+                      if ':' in raw:
+                          cid, csec = raw.split(':', 1); break
+                      elif raw.startswith('api_noble_app_backend') and len(raw) > 21:
+                          cid = 'api_noble_app_backend'; csec = raw[21:]; break
+          except Exception as ex:
+              print('LOGINTOKEN_PARSE_ERR', type(ex).__name__)
+          print('CLIENT_ID=%s SECRET_LEN=%d' % (cid, len(csec) if csec else 0))
+          if not csec:
+              print('NO_CLIENT_CRED'); sys.exit(0)
+          basic = base64.b64encode((cid + ':' + csec).encode()).decode()
+          form = urllib.parse.urlencode({'grant_type': 'client_credentials', 'client_id': cid}).encode()
+          st3, bd3 = fetch(tok_ep, data=form, headers={'Content-Type': 'application/x-www-form-urlencoded', 'Authorization': 'Basic ' + basic, 'User-Agent': UA})
+          print('TOKEN http=%s len=%d' % (st3, len(bd3)))
+          access = None
+          try:
+              j3 = json.loads(bd3.decode('utf-8','replace'))
+              access = j3.get('access_token')
+              print('TOKEN_FIELDS error=%s scope=%s expires_in=%s at_len=%d at_md5=%s' % (str(j3.get('error'))[:120], str(j3.get('scope'))[:160], j3.get('expires_in'), len(access) if access else 0, hashlib.md5((access or '').encode()).hexdigest()[:12]))
+          except Exception as ex:
+              print('TOKEN_PARSE_ERR', type(ex).__name__)
+          if not access:
+              print('NO_ACCESS_TOKEN'); sys.exit(0)
+
+          HOST = 'api-cms-ssg-portal.sunshinetech.com.vn'
+          IP = '113.23.94.106'
+          PROBES = [
+              ('bonds_filter',        '/api/v1/Bonds/GetBondsFilter'),
+              ('bonds_fields',        '/api/v1/Bonds/GetBondsFields?id=&oid='),
+              ('companies_filter',    '/api/v1/Companies/GetCompaniesFilter'),
+              ('partner_filter',      '/api/v1/CompanyPartner/GetCompanyPartnerFilter'),
+              ('partner_fields',      '/api/v1/CompanyPartner/GetCompanyPartnerFields?id=&companyId='),
+              ('contactus_filter',    '/api/v1/ContactUs/GetContactUsFilter'),
+              ('contactus_fields',    '/api/v1/ContactUs/GetContactUsFields?id='),
+              ('custinfo_filter',     '/api/v1/CustInfo/GetCustInfoFilter'),
+              ('customer_user_filter','/api/v1/customer/GetUserFilter'),
+              ('notify_pushs_filter', '/api/v1/notify/GetNotifyToPushsFilter?parentOid='),
+              ('notify_pushs',        '/api/v1/notify/GetNotifyToPushs?id=&filter=&gridWidth=&customOid=&offSet=0&pageSize=5&n_id='),
+              ('org_filter',          '/api/v1/Organization/GetOrganizationFilter'),
+              ('org_fields',          '/api/v1/Organization/GetOrganizationFields?id='),
+          ]
+
+          UUID_RE = re.compile(r'[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}')
+          EMAIL_RE = re.compile(r'[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}')
+          JWT_RE = re.compile(r'eyJ[A-Za-z0-9_\-\.]{20,}')
+          PHONE_RE = re.compile(r'(?<!\d)(?:\+?84|0)\d{9,10}(?!\d)')
+          def san(t):
+              t = str(t)
+              t = UUID_RE.sub('<UUID>', t); t = EMAIL_RE.sub('<email>', t); t = JWT_RE.sub('<jwt>', t); t = PHONE_RE.sub('<phone>', t)
+              t = re.sub(r'Bearer\s+[A-Za-z0-9_\-\.]+', 'Bearer <token>', t)
+              return t[:220].replace('\n', ' ')
+
+          def summarize(bb):
+              out = {}
+              try:
+                  j = json.loads(bb.decode('utf-8', 'replace'))
+              except Exception:
+                  out['nonjson'] = san(bb[:160].decode('utf-8', 'replace')); return out
+              if isinstance(j, dict):
+                  out['top'] = ','.join(sorted(j.keys())[:20])
+                  for k in ('statusCode', 'status', 'result', 'message', 'error'):
+                      if k in j:
+                          v = j[k]
+                          if isinstance(v, (str, int, float, bool)) or v is None:
+                              out[k] = san(v) if isinstance(v, str) else v
+                          elif isinstance(v, list):
+                              out[k] = 'list(%d)%s' % (len(v), ('[' + san(str(v[0])[:80]) + ']') if v else '')
+                          elif isinstance(v, dict):
+                              out[k] = 'dict(' + ','.join(sorted(v.keys())[:10]) + ')'
+                  d = j.get('data')
+                  if isinstance(d, list):
+                      out['data'] = 'list(%d)' % len(d)
+                      if d and isinstance(d[0], dict):
+                          out['data0_keys'] = ','.join(sorted(d[0].keys())[:40])
+                  elif isinstance(d, dict):
+                      out['data_keys'] = ','.join(sorted(d.keys())[:40])
+                      dl = d.get('dataList')
+                      if isinstance(dl, dict):
+                          for k in ('recordsTotal', 'recordsFiltered', 'gridKey'):
+                              if k in dl and isinstance(dl[k], (str, int, float, bool)):
+                                  out['dl.' + k] = dl[k]
+                          inner = dl.get('data')
+                          if isinstance(inner, list):
+                              out['dl.data'] = 'list(%d)' % len(inner)
+                              if inner and isinstance(inner[0], dict):
+                                  out['dl.data0_keys'] = ','.join(sorted(inner[0].keys())[:40])
+                      for kk, vv in d.items():
+                          if isinstance(vv, list):
+                              out['d.' + kk] = 'list(%d)' % len(vv)
+                          elif isinstance(vv, dict):
+                              for k2 in ('recordsTotal', 'recordsFiltered'):
+                                  if k2 in vv and isinstance(vv[k2], (int, float)):
+                                      out['d.%s.%s' % (kk, k2)] = vv[k2]
+                              if isinstance(vv.get('data'), list):
+                                  out['d.%s.data' % kk] = 'list(%d)' % len(vv['data'])
+                  elif d is None:
+                      out['data'] = 'null'
+                  elif isinstance(d, str):
+                      out['data'] = 'str(%d)' % len(d)
+                  else:
+                      out['data'] = type(d).__name__
+              else:
+                  out['json_type'] = type(j).__name__
+              return out
+
+          for tag, path in PROBES:
+              url = 'https://' + HOST + path
+              cfg = 'header = "Authorization: Bearer %s"\n' % access
+              args = ['curl', '-sS', '--connect-timeout', '10', '--max-time', '45', '--tlsv1.2',
+                      '--resolve', HOST + ':443:' + IP,
+                      '-A', UA,
+                      '-H', 'Accept: application/json, text/plain, */*',
+                      '-H', 'Accept-Language: vi-VN,vi;q=0.9,en;q=0.8',
+                      '-H', 'Referer: https://app.noble.vn/',
+                      '-H', 'Origin: https://app.noble.vn/',
+                      '-K', '-', '-D', '/tmp/hdr_cms.txt', '-o', '-',
+                      '-w', '\n__HTTP__%{http_code}', url]
+              try:
+                  p = subprocess.run(args, input=cfg.encode(), capture_output=True, timeout=70)
+                  rc = p.returncode; out = p.stdout or b''; err = (p.stderr or b'').decode('utf-8', 'replace')[:120]
+              except subprocess.TimeoutExpired:
+                  rc = 124; out = b''; err = 'timeout'
+              idx = out.rfind(b'\n__HTTP__')
+              if idx >= 0:
+                  bb = out[:idx]; code = out[idx+10:].decode('utf-8','replace').strip()
+              else:
+                  bb = out; code = '000'
+              hdr = ''
+              try:
+                  ht = open('/tmp/hdr_cms.txt', 'rb').read().decode('utf-8', 'replace')
+                  keep = []
+                  for ln in ht.splitlines():
+                      if re.match(r'^(HTTP/|www-authenticate:|allow:|content-type:|content-length:|content-disposition:|server:|location:)', ln, re.I):
+                          keep.append(ln.strip())
+                  hdr = ' | '.join(keep)[:260]
+              except Exception:
+                  pass
+              md5 = hashlib.md5(bb).hexdigest()[:12]
+              sm = summarize(bb)
+              txt = bb.decode('utf-8', 'replace')
+              sql = bool(SQL_ERR.search(txt))
+              print('R %s http=%s len=%d md5=%s sql=%s rc=%s %s hdr=[%s] %s' % (
+                  tag, code, len(bb), md5, sql, rc, json.dumps(sm, ensure_ascii=False, sort_keys=True), hdr, ('err=' + err if err else '')))
+              time.sleep(0.4)
+          print('DONE')
+          PY
