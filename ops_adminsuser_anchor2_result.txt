@@ -1,0 +1,3 @@
+
+=== run_seq=4 end ===
+{"run_seq": 4, "probes": 57, "elapsed": 313, "stoprun": false, "err500": [], "dbid": {"gate": "T", "len": 36, "pos": 16, "done": null, "verified": null, "chars_len": 15, "chars_sha8": "45eddd36", "chars_prefix": "ccea1e32", "verify_f": null}, "dba": {}, "dbr": {"gate": null, "rid_pos": null, "rid_len": null, "rid_done": null, "rid_verified": null, "rid_chars_len": 0, "rid_chars_sha8": "d41d8cd9", "role_hits": {}}, "appf": {}}
