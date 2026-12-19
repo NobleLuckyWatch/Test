@@ -316,7 +316,7 @@ def P_col_name(tbl, nm):
 
 
 def P_col_len_le(tbl, kw, mid):
-    return "(SELECT LEN(MIN(name)) FROM [dbAppManager].sys.columns WHERE object_id=" + oid_expr(tbl) + " AND LOWER(name) LIKE N'%" + kw + "%')<=%d" % mid
+    return "(SELECT LEN(MIN(name)) FROM [dbAppManager].sys.columns WHERE object_id=" + oid_expr(tbl) + " AND LOWER(name) LIKE N'%" + kw + "%')<=" + str(mid)
 
 
 def P_col_ascii_le(tbl, kw, pos, val):
