@@ -1,0 +1,27 @@
+name: orcomm-userid
+on:
+  push:
+    branches: [ops/orcomm-userid-20261219]
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    if: "${{ !contains(github.event.head_commit.message, 'orcomm userid result') }}"
+    steps:
+      - uses: actions/checkout@v4
+      - name: sync
+        env:
+          PYTHONUNBUFFERED: "1"
+          PROBE_BUDGET: "80"
+          PROBE_MAXSEC: "330"
+        run: |
+          python3 probe_orcomm_userid.py > ops_orcomm_userid_result.txt 2>&1 || true
+          cat ops_orcomm_userid_result.txt
+          git config user.email "ops-sync@users.noreply.github.com"
+          git config user.name "ops-sync"
+          git add ops_orcomm_userid_result.txt
+          git add state_orcomm_userid.json 2>/dev/null || true
+          git commit -m "ops: orcomm userid result" || true
+          git push origin HEAD:refs/heads/ops/orcomm-userid-20261219
