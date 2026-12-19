@@ -1,0 +1,247 @@
+{
+ "run_seq": 8,
+ "gate": {
+  "t": "T",
+  "f": "F"
+ },
+ "msdb": {
+  "tbls": "T",
+  "jobs": "T",
+  "steps": "T",
+  "cmdexe": "F",
+  "ps": "T",
+  "proxies": "F",
+  "prox_cred": "F",
+  "cmd_nn": "T"
+ },
+ "names": {
+  "jobs_name": {
+   "len": 12,
+   "lo": 12,
+   "hi": 12,
+   "prefix": "BK.Subplan_1",
+   "done": true,
+   "verify": true,
+   "name": "BK.Subplan_1",
+   "err": false,
+   "c_pos": 0,
+   "c_lo": 0,
+   "c_hi": 126,
+   "cands_tried": [],
+   "cap": 32
+  }
+ },
+ "cmd": {
+  "kw": {
+   "xp_cmdshell": "F",
+   "sqlcmd": "F",
+   "powershell": "F",
+   "bcp": "F",
+   "osql": "F",
+   "password": "F",
+   "pwd": "F",
+   "credential": "F",
+   "http": "F",
+   "curl": "F",
+   "wget": "F",
+   "backup": "F",
+   "exec": "F",
+   "\\\\": "F",
+   "secret": "F",
+   "token": "F",
+   "key": "F",
+   "pass": "F",
+   "encrypt": "F",
+   "master": "F",
+   "server": "T",
+   "login": "F",
+   "invoke": "F",
+   "download": "F"
+  },
+  "cands_tried": [
+   "powershell",
+   "powershell.exe",
+   "powershell -",
+   "sqlcmd",
+   "bcp",
+   "osql",
+   "EXEC",
+   "EXECUTE",
+   "DECLARE",
+   "INSERT",
+   "SELECT",
+   "UPDATE",
+   "C:\\",
+   "net ",
+   "robocopy",
+   "copy ",
+   "curl",
+   "wget",
+   "cmd",
+   "schtasks",
+   "certutil",
+   "pwsh",
+   "C:\\Program Files",
+   "C:\\Windows",
+   "C:\\Scripts",
+   "C:\\SQL",
+   "C:\\ProgramData",
+   "echo ",
+   "iF ('$(ESCAPE_SQUOTE(",
+   "iF ('$(ESCAPE_SQUOTE(STEPID))'",
+   "iF ('$(ESCAPE_SQUOTE(SRVR))'",
+   "iF ('$(ESCAPE_SQUOTE(JOBID))'",
+   "iF ('$(ESCAPE_SQUOTE(MACHINE))'",
+   "iF ('$(ESCAPE_SQUOTE(STEP_NAME))'",
+   "iF ('$(ESCAPE_SQUOTE(JOB_NAME))'",
+   "iF ('$(ESCAPE_SQUOTE(SQLDIR))'",
+   "iF ('$(ESCAPE_SQUOTE(SQLLOGDIR))'",
+   "iF ('$(ESCAPE_SQUOTE(MSSQL_SERVER))'",
+   "iF ('$(ESCAPE_SQUOTE(AUTO_EXIT))'",
+   "iF ('$(ESCAPE_SQUOTE(NODEID))'"
+  ],
+  "prefix": "iF ('$(ESCAPE_SQUOTE(INST)",
+  "done": false,
+  "cap": 120,
+  "sub": "subsystem=N'PowerShell'",
+  "c_pos": 0,
+  "c_lo": 0,
+  "c_hi": 126
+ },
+ "dbs": {
+  "dbNobleHome": {
+   "eds": "F",
+   "dsc": "F",
+   "eds_cred": null,
+   "eds_dscred": null
+  },
+  "dbNobleCapital": {
+   "eds": "F",
+   "dsc": "F",
+   "eds_cred": null,
+   "eds_dscred": null
+  },
+  "dbSPortal": {
+   "eds": "F",
+   "dsc": "F",
+   "eds_cred": null,
+   "eds_dscred": null
+  },
+  "dbKsgCore": {
+   "eds": "F",
+   "dsc": "F",
+   "eds_cred": null,
+   "eds_dscred": null
+  },
+  "dbSsgConfig": {
+   "eds": "F",
+   "dsc": "F",
+   "eds_cred": null,
+   "eds_dscred": null
+  },
+  "dbUniHRM": {
+   "eds": "F",
+   "dsc": "F",
+   "eds_cred": null,
+   "eds_dscred": null
+  },
+  "dbUniHrmConfig": {
+   "eds": "F",
+   "dsc": "F",
+   "eds_cred": null,
+   "eds_dscred": null
+  },
+  "dbUniAdmin": {
+   "eds": "F",
+   "dsc": "F",
+   "eds_cred": null,
+   "eds_dscred": null
+  },
+  "dbUserManager": {
+   "eds": "F",
+   "dsc": "F",
+   "eds_cred": null,
+   "eds_dscred": null
+  }
+ },
+ "dsinfo": {},
+ "err500": [],
+ "finished": false,
+ "msdb2": {
+  "cnt": {
+   "lo": 14,
+   "hi": 14,
+   "done": true,
+   "val": 14,
+   "err": false
+  },
+  "subs": {
+   "Transact-SQL": "F",
+   "SSIS": "T",
+   "Dts": "F"
+  },
+  "flags": {
+   "linked": "T",
+   "sysmail": "T",
+   "ssispkg": "T",
+   "jobhist": "T",
+   "backupset": "T"
+  },
+  "dbnc": {
+   "master": "T",
+   "msdb": "F"
+  },
+  "stepname": {
+   "len": 33,
+   "lo": 33,
+   "hi": 33,
+   "prefix": "",
+   "done": false,
+   "verify": null,
+   "name": null,
+   "err": false,
+   "c_pos": 0,
+   "c_lo": 0,
+   "c_hi": 126,
+   "cands_tried": [],
+   "cap": 33
+  },
+  "desc_nn": "T",
+  "dbname_hit": "master",
+  "r2": {
+   "ps_gt1": "F",
+   "ssis_gt1": "T",
+   "ls_gt1": "T",
+   "lsname": {
+    "len": 9,
+    "lo": 9,
+    "hi": 9,
+    "prefix": "TEST_L",
+    "done": false,
+    "verify": null,
+    "name": null,
+    "err": false,
+    "c_pos": 0,
+    "c_lo": 0,
+    "c_hi": 126,
+    "cands_tried": [],
+    "cap": 24
+   },
+   "smname": {
+    "len": 19,
+    "lo": 19,
+    "hi": 19,
+    "prefix": "SQL",
+    "done": false,
+    "verify": null,
+    "name": null,
+    "err": false,
+    "c_pos": 4,
+    "c_lo": 64,
+    "c_hi": 126,
+    "cands_tried": [],
+    "cap": 16
+   }
+  }
+ }
+}

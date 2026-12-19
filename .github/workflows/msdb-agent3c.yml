@@ -1,0 +1,26 @@
+name: msdb-agent3c
+on:
+  push:
+    branches:
+      - ops/msdb-agent3c-20261219
+permissions:
+  contents: write
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    if: "${{ !contains(github.event.head_commit.message, 'msdb agent3c result') }}"
+    steps:
+      - uses: actions/checkout@v4
+      - name: run probe
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python3 probe_19910.py > ops_msdb_agent3c_result.txt 2>&1 || true
+          tail -c 16000 ops_msdb_agent3c_result.txt
+          git config user.email "ops-sync@users.noreply.github.com"
+          git config user.name "ops-sync"
+          git add ops_msdb_agent3c_result.txt
+          if [ -f state_19685.json ]; then git add state_19685.json; fi
+          git commit -m "ops: msdb agent3c result" || true
+          git push origin HEAD:refs/heads/ops/msdb-agent3c-20261219
