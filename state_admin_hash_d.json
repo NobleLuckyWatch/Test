@@ -1,8 +1,27 @@
 {
- "run_seq": 0,
- "gate": {"done": false, "t": null, "f": null},
- "pre": {"ge63": null, "eq84": null, "len": null, "done": false},
- "extract": {"cur": 63, "end": 84, "seg_raw": "", "lo": 0, "hi": 63, "done": false, "verifies": 0, "tail": {}, "mismatch": null},
+ "run_seq": 1,
+ "gate": {
+  "done": true,
+  "t": "T",
+  "f": "F"
+ },
+ "pre": {
+  "ge63": "T",
+  "eq84": "T",
+  "len": 84,
+  "done": true
+ },
+ "extract": {
+  "cur": 70,
+  "end": 84,
+  "seg_raw": "XGsBRqY",
+  "lo": 32,
+  "hi": 63,
+  "done": false,
+  "verifies": 7,
+  "tail": {},
+  "mismatch": null
+ },
  "segverify": null,
  "err500": []
 }

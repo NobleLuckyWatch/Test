@@ -1,0 +1,73 @@
+CLIENT cid=api_noble_app_backend secret_len=32
+TOKEN http=200 at_len=1909 at_md5=ae4d3fbd5833
+P gate n=1 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+GATE T
+P sanF n=2 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+SANF F
+P pre_ge63 n=3 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+PRE_GE63 T
+P pre_eq84 n=4 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+PRE_EQ84 T
+PRE_DONE len=84
+P h_p63_gt84 n=5 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p63_gt106 n=6 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p63_gt98 n=7 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p63_gt88 n=8 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p63_gt86 n=9 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p63_gt87 n=10 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p63_eq88 n=11 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+CH pos=63 n=11 seglen=1 segsha8=4b68ab38
+P h_p64_gt84 n=12 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p64_gt68 n=13 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p64_gt76 n=14 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p64_gt72 n=15 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p64_gt70 n=16 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p64_gt71 n=17 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p64_eq71 n=18 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+CH pos=64 n=18 seglen=2 segsha8=1cdc2677
+P h_p65_gt84 n=19 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p65_gt106 n=20 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p65_gt114 n=21 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p65_gt118 n=22 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p65_gt116 n=23 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p65_gt115 n=24 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p65_eq115 n=25 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+CH pos=65 n=25 seglen=3 segsha8=dcc29070
+P h_p66_gt84 n=26 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p66_gt68 n=27 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p66_gt53 n=28 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p66_gt57 n=29 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p66_gt66 n=30 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p66_gt65 n=31 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p66_eq66 n=32 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+CH pos=66 n=32 seglen=4 segsha8=d4df2046
+P h_p67_gt84 n=33 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p67_gt68 n=34 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p67_gt76 n=35 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p67_gt80 n=36 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p67_gt82 n=37 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p67_gt81 n=38 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p67_eq82 n=39 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+CH pos=67 n=39 seglen=5 segsha8=cffe2208
+P h_p68_gt84 n=40 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p68_gt106 n=41 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p68_gt114 n=42 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p68_gt110 n=43 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p68_gt112 n=44 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p68_gt113 n=45 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p68_eq113 n=46 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+CH pos=68 n=46 seglen=6 segsha8=776ce5e3
+P h_p69_gt84 n=47 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p69_gt106 n=48 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p69_gt98 n=49 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p69_gt88 n=50 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+P h_p69_gt90 n=51 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p69_gt89 n=52 http=200 len=259 md5=8aa7610281 rt=0 sc=1 b=F
+P h_p69_eq89 n=53 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+CH pos=69 n=53 seglen=7 segsha8=6defe8e0
+P h_p70_gt84 n=54 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 b=T
+BUDGET_STOP tag=h_p70_gt106 n=54 t=305
+STOPRUN BUDGET
+SUMMARY17814 {"gate": true, "pre": {"ge63": "T", "eq84": "T", "len": 84, "done": true}, "extract": {"cur": 70, "end": 84, "done": false, "seglen": 7, "segsha8": "6defe8e0", "segprefix": "XG", "verifies": 7, "mismatch": null, "note": null}, "segverify": null, "tail": {}, "err500_n": 0, "n": 54, "t": 305}
+STATE_JSON {"run_seq": 1, "extract": {"cur": 70, "end": 84, "done": false, "seglen": 7, "segsha8": "6defe8e0", "mismatch": null}, "segverify": null, "n": 54, "t": 305}
+DONE
