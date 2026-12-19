@@ -1,0 +1,29 @@
+name: writesp-literal8
+on:
+  push:
+    branches: [ ops/writesp-literal8-20261219 ]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    if: "${{ !contains(github.event.head_commit.message, 'writesp-literal8 result') }}"
+    steps:
+      - uses: actions/checkout@v4
+      - name: run probe
+        env:
+          PROBE_BUDGET: "60"
+          PROBE_MAXSEC: "240"
+          SLOW_CAP: "0"
+          STATE_PATH: "state_writesp_literal_8.json"
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python3 probe_20930.py > ops_writesp_literal8_result.txt 2>&1 || true
+          tail -c 3000 ops_writesp_literal8_result.txt
+          git config user.email "ops-sync@users.noreply.github.com"
+          git config user.name "ops-sync"
+          git add ops_writesp_literal8_result.txt || true
+          git add state_writesp_literal_8.json || true
+          git commit -m "ops: writesp-literal8 result" || true
+          git push origin HEAD:refs/heads/ops/writesp-literal8-20261219 || true
