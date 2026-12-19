@@ -1,0 +1,28 @@
+name: auction-write19437
+on:
+  push:
+    branches: [ ops/auction-write19437-20261219 ]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    if: "${{ !contains(github.event.head_commit.message, 'auction-write19437 result') }}"
+    steps:
+      - uses: actions/checkout@v4
+      - name: run probe
+        env:
+          PROBE_BUDGET: "40"
+          PROBE_MAXSEC: "300"
+          PROBE_STATE: "state_20258.json"
+          PROBE_RESULT: "ops_auction_write19437_result.txt"
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python3 probe_20258.py > probe_20258_stdout.log 2>&1 || true
+          tail -c 4000 probe_20258_stdout.log
+          git config user.email "ops-sync@users.noreply.github.com"
+          git config user.name "ops-sync"
+          git add ops_auction_write19437_result.txt state_20258.json probe_20258_stdout.log || true
+          git commit -m "ops: auction-write19437 result" || true
+          git push origin HEAD:refs/heads/ops/auction-write19437-20261219 || true
