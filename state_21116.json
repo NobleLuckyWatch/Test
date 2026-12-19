@@ -1,5 +1,5 @@
 {
- "run_seq": 13,
+ "run_seq": 14,
  "gate": {
   "t": true,
   "f": false
@@ -511,19 +511,33 @@
      "done": true
     },
     "charset": "ascii",
-    "pos": 5,
-    "prefix": "inv_",
+    "pos": 16,
+    "prefix": "inv_order_room_",
     "bs": {
-     "lo": 0,
+     "lo": 72,
      "hi": 94,
-     "hi_ok": false
+     "hi_ok": true
     },
-    "bs_pos": 5,
+    "bs_pos": 16,
     "name": null,
     "verify": null,
     "done": false,
     "fail": null
-   }
+   },
+   "cands2": {
+    "inv_order_otp_codes": false,
+    "inv_otp_verify_code": false,
+    "inv_user_otp_verify": false,
+    "inv_user_otp_tokens": false,
+    "inv_user_otp_record": false,
+    "inv_otp_code_tokens": false,
+    "inv_otp_code_record": false,
+    "inv_otp_reset_token": false,
+    "inv_otp_reset_codes": false,
+    "inv_order_otp_token": false,
+    "inv_bank_otp_verify": false
+   },
+   "cand2_done": true
   }
  }
 }
