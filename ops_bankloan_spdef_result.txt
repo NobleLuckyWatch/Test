@@ -1,0 +1,27 @@
+CLIENT cid=api_noble_app_backend secret_len=32
+TOKEN http=200 at_len=1917
+P gate_t n=1 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=58
+P gate_f n=2 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=59
+GATE t=T f=F
+P dbscan_dbNobleHome n=3 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=111
+DBSCAN hit_db=dbNobleHome
+P obj_proc n=4 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=97
+OBJ type={"procedures": "T"}
+P pcnt_gt0 n=5 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=133
+P pcnt_32 n=6 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=134
+P pcnt_16 n=7 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=134
+P pcnt_8 n=8 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=133
+P pcnt_4 n=9 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=133
+P pcnt_2 n=10 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=133
+P pcnt_3 n=11 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=133
+OBJ param_count=3
+P cand_userId n=12 http=500 len=0 md5=d41d8cd98f rt=None sc=None plen=154
+ERR_SEEN tag=cand_userId st=500 rt=None len=0
+P cand_oid n=13 http=500 len=0 md5=d41d8cd98f rt=None sc=None plen=151
+ERR_SEEN tag=cand_oid st=500 rt=None len=0
+P cand_bankLoanRegOid n=14 http=500 len=0 md5=d41d8cd98f rt=None sc=None plen=162
+ERR_SEEN tag=cand_bankLoanRegOid st=500 rt=None len=0
+STOPRUN ERR3
+SUMMARY {"run_seq": 1, "gate": {"t": "T", "f": "F"}, "dbscan": {"dbNobleHome": "T"}, "hit_db": "dbNobleHome", "obj_type": {"procedures": "T"}, "obj_count": 3, "obj_cands_T": [], "obj_defkw_T": [], "param_min": null, "param_min_len": null, "param_min_pref_len": 0, "famkw_T": [], "sib_T": [], "tbl_T": [], "n": 14, "t": 46, "err500": 3}
+STATE_JSON {"run_seq": 1, "n": 14, "t": 46, "hit_db": "dbNobleHome", "obj_count": 3}
+DONE
