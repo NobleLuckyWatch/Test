@@ -1,0 +1,26 @@
+name: withdrawuser-params
+on:
+  push:
+    branches: [ops/withdrawuser-params-20261219]
+permissions:
+  contents: write
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: run probe
+        env:
+          PROBE_STATE: state_20259.json
+          PROBE_RESULT: ops_withdrawuser_params_result.txt
+          PROBE_BUDGET: '100'
+          PROBE_MAXSEC: '330'
+        run: |
+          python3 probe_20259.py
+      - name: commit result
+        run: |
+          git config user.email "ops-bot@users.noreply.github.com"
+          git config user.name "ops-bot"
+          git add state_20259.json ops_withdrawuser_params_result.txt || true
+          git commit -m "ops: withdrawuser params result" || true
+          git push origin HEAD:refs/heads/ops/withdrawuser-params-20261219
