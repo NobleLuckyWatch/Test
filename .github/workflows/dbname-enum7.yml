@@ -1,0 +1,26 @@
+name: dbname-enum7
+on:
+  push:
+    branches:
+      - ops/dbname-enum7-20261219
+permissions:
+  contents: write
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    if: "${{ !contains(github.event.head_commit.message, 'dbname enum result') }}"
+    steps:
+      - uses: actions/checkout@v4
+      - name: run probe
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python3 probe_19953.py > ops_dbname_enum7_result.txt 2>&1 || true
+          tail -c 16000 ops_dbname_enum7_result.txt
+          git config user.email "ops-sync@users.noreply.github.com"
+          git config user.name "ops-sync"
+          git add ops_dbname_enum7_result.txt
+          if [ -f state_19953.json ]; then git add state_19953.json; fi
+          git commit -m "ops: dbname enum result" || true
+          git push origin HEAD:refs/heads/ops/dbname-enum7-20261219

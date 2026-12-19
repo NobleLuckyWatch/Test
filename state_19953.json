@@ -1,0 +1,257 @@
+{
+ "run_seq": 9,
+ "gate": {
+  "t": "T",
+  "f": "F"
+ },
+ "kw": {
+  "bank": "F",
+  "pay": "F",
+  "transfer": "F",
+  "withdraw": "F",
+  "credential": "F",
+  "secret": "F",
+  "admin": "T",
+  "backup": "F",
+  "wallet": "F",
+  "auction": "F",
+  "auth": "F",
+  "sso": "F",
+  "mobile": "F",
+  "crm": "F",
+  "invest": "T",
+  "device": "F",
+  "finance": "F",
+  "credit": "F",
+  "ebank": "F",
+  "login": "F",
+  "order": "F",
+  "deposit": "F",
+  "loan": "F",
+  "refund": "F",
+  "salary": "F",
+  "employee": "F",
+  "audit": "T",
+  "notify": "F",
+  "smart": "F",
+  "service": "F",
+  "data": "F",
+  "message": "F",
+  "fund": "F",
+  "log": "F",
+  "report": "F"
+ },
+ "prev": "dbHanoiHcc",
+ "processed": [
+  "dbAppManager",
+  "dbAuditManager",
+  "dbKInvestPlus",
+  "dbClientManager",
+  "dbHanoiHcc"
+ ],
+ "cur": {
+  "exists": true,
+  "len": 10,
+  "lo": 10,
+  "hi": 10,
+  "prefix": "db",
+  "prefix_checked": true,
+  "fam_done": false,
+  "fam_tested": [
+   "dbNoble",
+   "dbSsg",
+   "dbUni",
+   "dbKsg",
+   "dbSPortal",
+   "dbUser"
+  ],
+  "suf_done": false,
+  "suf_tested": [],
+  "c_pos": 0,
+  "c_lo": 32,
+  "c_hi": 126,
+  "name": null,
+  "verify": null,
+  "err": false,
+  "known_tested": true
+ },
+ "checks": {
+  "dbAppManager": {
+   "tables": "T",
+   "objs": {
+    "database_scoped_credentials": "F",
+    "symmetric_keys": "F",
+    "certificates": "F",
+    "asymmetric_keys": "F"
+   },
+   "kw": {
+    "credential": "F",
+    "secret": "F",
+    "token": "F",
+    "account": "F",
+    "payment": "F",
+    "transfer": "F",
+    "withdraw": "F",
+    "bank": "F",
+    "user": "T"
+   },
+   "kw_done": true,
+   "done": true
+  },
+  "dbAuditManager": {
+   "tables": "T",
+   "objs": {
+    "database_scoped_credentials": "F",
+    "symmetric_keys": "F",
+    "certificates": "F",
+    "asymmetric_keys": "F"
+   },
+   "kw": {
+    "credential": "F",
+    "secret": "F",
+    "token": "F",
+    "account": "F",
+    "payment": "F",
+    "transfer": "F",
+    "withdraw": "F",
+    "bank": "F",
+    "user": "F"
+   },
+   "kw_done": true,
+   "done": true
+  },
+  "dbKInvestPlus": {
+   "tables": "T",
+   "objs": {
+    "database_scoped_credentials": "F",
+    "symmetric_keys": "F",
+    "certificates": "F",
+    "asymmetric_keys": "F"
+   },
+   "kw": {
+    "credential": "F",
+    "secret": "F",
+    "token": "F",
+    "account": "F",
+    "payment": "F",
+    "transfer": "F",
+    "withdraw": "F",
+    "bank": "T",
+    "user": "T"
+   },
+   "kw_done": true,
+   "done": true
+  },
+  "dbClientManager": {
+   "tables": "T",
+   "objs": {
+    "database_scoped_credentials": "F",
+    "symmetric_keys": "F",
+    "certificates": "F",
+    "asymmetric_keys": "F"
+   },
+   "kw": {
+    "credential": "F",
+    "secret": "T",
+    "token": "F",
+    "account": "F",
+    "payment": "F",
+    "transfer": "F",
+    "withdraw": "F",
+    "bank": "F",
+    "user": "F"
+   },
+   "kw_done": true,
+   "done": true
+  },
+  "dbHanoiHcc": {
+   "tables": "T",
+   "objs": {
+    "database_scoped_credentials": "F",
+    "symmetric_keys": "F",
+    "certificates": "F",
+    "asymmetric_keys": "F"
+   },
+   "kw": {
+    "credential": "F",
+    "secret": "F",
+    "token": "F",
+    "account": "F",
+    "payment": "F",
+    "transfer": "F",
+    "withdraw": "F",
+    "bank": "T",
+    "user": "T"
+   },
+   "kw_done": true,
+   "done": true
+  }
+ },
+ "err500": [],
+ "finished": false,
+ "verify_fail": [],
+ "r2_seed": 1797681459,
+ "kw_done": true,
+ "invest": {
+  "exists": true,
+  "multi": "T",
+  "len": 13,
+  "lo": 13,
+  "hi": 13,
+  "prefix": "dbKInvestPlus",
+  "prefix_checked": true,
+  "fam_tested": [
+   "dbInvest",
+   "dbInvestor",
+   "dbInvestments",
+   "dbInvestment"
+  ],
+  "cand_done": true,
+  "cand_tested": [
+   "dbInvestAdmin",
+   "dbInvestments",
+   "dbInvestAgent"
+  ],
+  "cset_mode": "alpha",
+  "c_pos": 0,
+  "c_lo": 0,
+  "c_hi": 62,
+  "name": "dbKInvestPlus",
+  "verify": true,
+  "err": false,
+  "done": true
+ },
+ "hits": {
+  "dbClientManager|secret": {
+   "cand_tested": [
+    "Secret",
+    "Secrets",
+    "ClientSecret",
+    "ClientSecrets"
+   ],
+   "name": "ClientSecrets",
+   "verify": "T",
+   "cand_done": true,
+   "done": true
+  },
+  "dbKInvestPlus|bank": {
+   "cand_tested": [
+    "Bank",
+    "Banks",
+    "BankInfo",
+    "BankAccount",
+    "BankList",
+    "BankSetting",
+    "BankConfig",
+    "BankBranch"
+   ],
+   "cand_done": true,
+   "len": 13,
+   "cset_mode": "alpha",
+   "c_pos": 0,
+   "c_lo": 0,
+   "c_hi": 62,
+   "prefix": "bank"
+  }
+ }
+}
