@@ -1,0 +1,156 @@
+CLIENT cid=api_noble_app_backend secret_len=32
+TOKEN http=200 at_len=1914
+P G5GATE n=1 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=74
+G5GATE=True
+P G5SD_insert n=2 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=151
+G5SD insert=True
+P G5SD_update n=3 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=151
+G5SD update=True
+P G5SD_transfer n=4 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=153
+G5SD transfer=True
+P G5SD_contract n=5 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=153
+G5SD contract=True
+P G5SD_status n=6 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=151
+G5SD status=False
+P G5SD_amount n=7 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=151
+G5SD amount=False
+P G5SD_bank n=8 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=149
+G5SD bank=False
+P G5SD_account n=9 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=152
+G5SD account=False
+P G5PT_bank n=10 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=142
+G5PT bank=False
+P G5PT_from n=11 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=142
+G5PT from=False
+P G5PT_to n=12 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=140
+G5PT to=False
+P G5PT_date n=13 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=142
+G5PT date=False
+P G5PT_fee n=14 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=141
+G5PT fee=False
+P G5PT_content n=15 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=145
+G5PT content=False
+P G5PT_note n=16 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=142
+G5PT note=False
+P G5PT_code n=17 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=142
+G5PT code=False
+P G5PT_sign n=18 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=142
+G5PT sign=False
+P G5PT_amount n=19 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=144
+G5PT amount=False
+P G5OT_contract n=20 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=102
+G5OT contract=True
+P G5OT_transfer n=21 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=102
+G5OT transfer=True
+P G5OT_audit n=22 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+G5OT audit=True
+P G5OT_log n=23 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=97
+G5OT log=False
+P G5OT_history n=24 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=101
+G5OT history=False
+P G5OT_change n=25 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+G5OT change=False
+P G5OT_track n=26 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=99
+G5OT track=False
+P G5OT_after n=27 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=99
+G5OT after=False
+P G5OT_insert n=28 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+G5OT insert=False
+P G5OT_update n=29 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+G5OT update=False
+P G5OT_delete n=30 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+G5OT delete=False
+P G5OT_record n=31 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+G5OT record=False
+P G5OP_83260 n=32 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=116
+G5OP t[_]contract[_]transfer%=False
+P G5OP_66825 n=33 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=117
+G5OP tr[_]contract[_]transfer%=False
+P G5OP_11496 n=34 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=118
+G5OP trg[_]contract[_]transfer%=False
+P G5OP_26158 n=35 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=122
+G5OP trigger[_]contract[_]transfer%=False
+P G5OP_2983 n=36 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=103
+G5OP t[_]%audit%=False
+P G5OP_75163 n=37 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=104
+G5OP tr[_]%audit%=True
+P G5OP_41073 n=38 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=105
+G5OP trg[_]%audit%=False
+P G5OP_20476 n=39 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=105
+G5OP tr[_]%update%=False
+P G5OP_617 n=40 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=106
+G5OP trg[_]%update%=False
+P G5OP_70102 n=41 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=109
+G5OP trigger[_]%audit%=False
+P G5OP_72188 n=42 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=112
+G5OP %[_]insert[_]update%=False
+P G5OP_65316 n=43 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=112
+G5OP %[_]update[_]delete%=False
+P G5OP_31761 n=44 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=111
+G5OP %[_]after[_]update%=False
+P G5OP_97099 n=45 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=111
+G5OP %[_]after[_]insert%=False
+P G5OP_95298 n=46 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=111
+G5OP %[_]audit[_]insert%=False
+P G5OP_14754 n=47 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=111
+G5OP %[_]audit[_]update%=False
+P G5AL_32 n=48 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=168
+G5AL z=[1,32]
+P G5AL_16 n=49 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=168
+G5AL z=[17,32]
+P G5AL_24 n=50 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=168
+G5AL z=[17,24]
+P G5AL_20 n=51 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=168
+G5AL z=[17,20]
+P G5AL_18 n=52 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=168
+G5AL z=[17,18]
+P G5AL_17 n=53 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=168
+G5AL z=[18,18]
+G5AUDLEN=18
+P G5AP_30056 n=54 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=160
+G5AP %contract_transfer_audit%=False
+P G5AP_7374 n=55 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=159
+G5AP %contracttransfer_audit%=False
+P G5AP_91479 n=56 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=146
+G5AP %audit_log%=False
+P G5AP_77708 n=57 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=147
+G5AP %audit_logs%=False
+P G5AP_71531 n=58 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=150
+G5AP %audit_history%=False
+P G5AP_4743 n=59 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=148
+G5AP %audit_trail%=False
+P G5AP_44425 n=60 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=149
+G5AP %audit_change%=False
+P G5AP_32826 n=61 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=149
+G5AP %audit_record%=False
+P G5AP_66982 n=62 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=151
+G5AP %audit_contract%=False
+P G5AP_66721 n=63 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=151
+G5AP %audit_transfer%=False
+P G5AP_86102 n=64 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=159
+G5AP contract_transfer_audit%=False
+P G5AP_55615 n=65 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=142
+G5AP audit_%=False
+P G5AP_84900 n=66 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=142
+G5AP %_audit=False
+P G5OC_2_d n=67 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=109
+P G5OC_2_u n=68 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=109
+P G5OC_2_109 n=69 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P G5OC_2_116 n=70 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P G5OC_2_113 n=71 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P G5OC_2_115 n=72 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P G5OC_2_114 n=73 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+G5NAME pos=2 ch=r pref=tr
+P G5OC_3_d n=74 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=109
+P G5OC_3_u n=75 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=109
+G5NAME pos=3 ch=_ pref=tr_
+P G5OC_4_d n=76 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=109
+P G5OC_4_u n=77 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=109
+P G5OC_4_109 n=78 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P G5OC_4_103 n=79 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P G5OC_4_100 n=80 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+BUDGET_STOP tag=G5OC_4_98 n=80 t=224
+STOP BUDGET n=80 t=224
+SUMMARY {"run_seq": 6, "n": 80, "t": 224, "g5": {"gate": true, "sp1dk": {"insert": true, "update": true, "transfer": true, "contract": true, "status": false, "amount": false, "bank": false, "account": false, "done": true}, "sp1pt": {"bank": false, "from": false, "to": false, "date": false, "fee": false, "content": false, "note": false, "code": false, "sign": false, "amount": false, "done": true}, "o2tok": {"contract": true, "transfer": true, "audit": true, "log": false, "history": false, "change": false, "track": false, "after": false, "insert": false, "update": false, "delete": false, "record": false, "done": true}, "o2pat": {"t[_]contract[_]transfer%": false, "tr[_]contract[_]transfer%": false, "trg[_]contract[_]transfer%": false, "trigger[_]contract[_]transfer%": false, "t[_]%audit%": false, "tr[_]%audit%": true, "hits": ["tr[_]%audit%"], "trg[_]%audit%": false, "tr[_]%update%": false, "trg[_]%update%": false, "trigger[_]%audit%": false, "%[_]insert[_]update%": false, "%[_]update[_]delete%": false, "%[_]after[_]update%": false, "%[_]after[_]insert%": false, "%[_]audit[_]insert%": false, "%[_]audit[_]update%": false, "done": true}, "audlen": {"lo": 18, "hi": 18, "len": 18, "done": true}, "audpat": {"%contract_transfer_audit%": false, "%contracttransfer_audit%": false, "%audit_log%": false, "%audit_logs%": false, "%audit_history%": false, "%audit_trail%": false, "%audit_change%": false, "%audit_record%": false, "%audit_contract%": false, "%audit_transfer%": false, "contract_transfer_audit%": false, "audit_%": false, "%_audit": false, "done": true}}, "obj2_prefix": "tr_", "obj2_chars_done": null, "sp1_defkw": {"insert": true, "update": true, "transfer": true, "contract": true, "status": false, "amount": false, "bank": false, "account": false, "done": true}}
+ALL_DONE=False
+DONE
