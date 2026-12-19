@@ -1,0 +1,204 @@
+{
+ "run_seq": 1,
+ "gate": {
+  "t": true,
+  "f": false
+ },
+ "tc": {
+  "lo": 99,
+  "hi": 99,
+  "val": 99,
+  "done": true
+ },
+ "user_ex": {
+  "len": {
+   "lo": 1,
+   "hi": 64,
+   "hi_ok": false,
+   "val": null,
+   "done": false
+  },
+  "charset": null,
+  "pos": 1,
+  "prefix": "",
+  "bs": null,
+  "bs_pos": null,
+  "name": "AppUser",
+  "verify": true,
+  "done": true,
+  "fail": null,
+  "cand_idx": 3,
+  "cand_hit": "AppUser",
+  "c_0": false,
+  "c_1": false,
+  "c_2": true
+ },
+ "kw": {},
+ "tables": {
+  "AppUser": {
+   "via": "user_cand",
+   "colkw": {
+    "password": false,
+    "passwd": false,
+    "pwd": false,
+    "salt": false,
+    "hash": false,
+    "token": false,
+    "secret": false,
+    "key": false,
+    "login": false,
+    "email": true,
+    "phone": true,
+    "idcard": false
+   },
+   "biz": {
+    "user": true,
+    "userid": true,
+    "oid": false,
+    "name": true,
+    "status": false,
+    "type": false,
+    "role": false,
+    "permission": false,
+    "email": true,
+    "phone": true,
+    "mobile": false,
+    "idcard": false,
+    "code": false,
+    "account": false,
+    "bank": false,
+    "amount": false,
+    "date": false,
+    "created": true,
+    "updated": false,
+    "app": false,
+    "version": false,
+    "device": false,
+    "config": false,
+    "url": false,
+    "endpoint": false
+   },
+   "colcand": {
+    "email": {
+     "tried": [
+      "Email"
+     ],
+     "hit": "Email",
+     "exh": false
+    },
+    "phone": {
+     "tried": [
+      "Phone"
+     ],
+     "hit": "Phone",
+     "exh": false
+    },
+    "user": {
+     "tried": [
+      "UserId"
+     ],
+     "hit": "UserId",
+     "exh": false
+    },
+    "userid": {
+     "tried": [
+      "UserId"
+     ],
+     "hit": "UserId",
+     "exh": false
+    },
+    "name": {
+     "tried": [
+      "Name",
+      "name",
+      "FullName"
+     ],
+     "hit": "FullName",
+     "exh": false
+    },
+    "created": {
+     "tried": [
+      "Created",
+      "CreatedAt",
+      "CreatedDate",
+      "created_at",
+      "CreatedBy"
+     ],
+     "hit": null,
+     "exh": true
+    }
+   },
+   "colnames": {
+    "email|Email": true,
+    "email": "Email",
+    "phone|Phone": true,
+    "phone": "Phone",
+    "user|UserId": true,
+    "user": "UserId",
+    "userid|UserId": true,
+    "userid": "UserId",
+    "name|Name": false,
+    "name|name": false,
+    "name|FullName": true,
+    "name": "FullName",
+    "created|Created": false,
+    "created|CreatedAt": false,
+    "created|CreatedDate": false,
+    "created|created_at": false,
+    "created|CreatedBy": false
+   },
+   "dread": {
+    "http": 200,
+    "len": 344,
+    "md5": "d8aca7677d",
+    "rt": 13,
+    "sc": 1,
+    "nrows": 5,
+    "rowkeys": [
+     "status"
+    ]
+   },
+   "ncol_gt0": true,
+   "ncol_bs": {
+    "lo": 8,
+    "hi": 8,
+    "hi_ok": true
+   },
+   "ncol": 8,
+   "ncol_done": true,
+   "colkw_done": true,
+   "biz_done": true,
+   "colex": {
+    "created": {
+     "len": {
+      "lo": 1,
+      "hi": 64,
+      "hi_ok": false,
+      "val": null,
+      "done": false
+     },
+     "charset": null,
+     "pos": 1,
+     "prefix": "",
+     "bs": null,
+     "bs_pos": null,
+     "name": null,
+     "verify": null,
+     "done": false,
+     "fail": null
+    }
+   }
+  }
+ },
+ "table_order": [
+  "AppUser"
+ ],
+ "kwcand": {},
+ "more": {
+  "prev": null,
+  "names": [],
+  "done": false,
+  "cur": null
+ },
+ "err500": []
+}
