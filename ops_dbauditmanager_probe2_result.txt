@@ -1,78 +1,8 @@
 CLIENT cid=api_noble_app_backend secret_len=32
-TOKEN http=200 at_len=1911
+TOKEN http=200 at_len=1909
 GATE t=True f=False
-P KBC5_59 n=1 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=112
-P KBC5_57 n=2 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=112
-P KBC5_56 n=3 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=112
-KB_CH pos=5 ch='t' prefix=Audit
-P KBVER n=4 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=72
-KB_VERIFY name='Audit' ok=True
-TABLE_ADDED Audit via=kw_bisect:audit
-KWBIS_TBL=Audit kw=audit
-DREAD Audit {"http": 200, "len": 278, "md5": "bbde72d511", "rt": 0, "sc": 1, "nrows": 0, "rowkeys": []}
-TABLE_DREAD Audit {"http": 200, "len": 278, "md5": "bbde72d511", "rt": 0, "sc": 1, "nrows": 0, "rowkeys": []}
-P NG_Audit n=6 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=106
-P NH_Audit_64 n=7 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=108
-P N_Audit_32 n=8 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=108
-P N_Audit_16 n=9 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=108
-P N_Audit_8 n=10 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=107
-P N_Audit_12 n=11 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=108
-P N_Audit_10 n=12 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=108
-P N_Audit_11 n=13 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=108
-NCOL Audit=11
-P CK_Audit_password n=14 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=141
-P CK_Audit_passwd n=15 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=139
-P CK_Audit_pwd n=16 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=136
-P CK_Audit_salt n=17 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
-P CK_Audit_hash n=18 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
-P CK_Audit_token n=19 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=138
-P CK_Audit_secret n=20 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=139
-P CK_Audit_key n=21 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=136
-P CK_Audit_login n=22 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=138
-P CK_Audit_email n=23 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=138
-P CK_Audit_phone n=24 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=138
-P CK_Audit_idcard n=25 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=139
 COLKW Audit {}
-P BZ_Audit_user n=26 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=137
-P BZ_Audit_userid n=27 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=139
-P BZ_Audit_oid n=28 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=136
-P BZ_Audit_name n=29 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=137
-P BZ_Audit_status n=30 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=139
-P BZ_Audit_type n=31 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
-P BZ_Audit_role n=32 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
-P BZ_Audit_permission n=33 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=143
-P BZ_Audit_mobile n=34 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=139
-P BZ_Audit_code n=35 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
-P BZ_Audit_account n=36 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=140
-P BZ_Audit_bank n=37 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
-P BZ_Audit_amount n=38 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=139
-P BZ_Audit_action n=39 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=139
-P BZ_Audit_event n=40 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=138
-P BZ_Audit_entity n=41 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=139
-P BZ_Audit_table n=42 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=138
-P BZ_Audit_record n=43 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=139
-P BZ_Audit_date n=44 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
-P BZ_Audit_created n=45 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=140
-P BZ_Audit_updated n=46 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=140
-P BZ_Audit_app n=47 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=136
-P BZ_Audit_version n=48 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=140
-P BZ_Audit_device n=49 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=139
-P BZ_Audit_config n=50 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=139
-P BZ_Audit_url n=51 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=136
-P BZ_Audit_endpoint n=52 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=141
-P BZ_Audit_ip n=53 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=135
-P BZ_Audit_request n=54 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=140
-P BZ_Audit_response n=55 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=141
 BIZ Audit {"user": true, "userid": true, "name": true, "action": true, "url": true, "ip": true}
-P CC_Audit_user_UserId n=56 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=125
-COLNAME Audit user=UserId (cand)
-P CC_Audit_userid_UserId n=57 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=125
-COLNAME Audit userid=UserId (cand)
-P CC_Audit_name_Name n=58 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=123
-P CC_Audit_name_name n=59 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=123
-P CC_Audit_name_FullName n=60 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=127
-P CC_Audit_name_Title n=61 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=124
-P CC_Audit_name_DisplayNam n=62 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=130
-SUMMARY {"run_seq": 2, "n": 62, "gate": {"t": true, "f": false}, "tc": {"lo": 4, "hi": 4, "val": 4, "done": true, "hi_ok": true}, "user_ex": {}, "kw_hits": ["audit", "log"], "kw_done": true, "kwcand": {}, "tables": {"Audit": {"via": "kw_bisect:audit", "dread": {"http": 200, "len": 278, "md5": "bbde72d511", "rt": 0, "sc": 1, "nrows": 0, "rowkeys": []}, "ncol": 11, "colkw_hits": [], "biz_hits": ["user", "userid", "name", "action", "url", "ip"], "colnames": {"user|UserId": true, "user": "UserId", "userid|UserId": true, "userid": "UserId", "name|Name": false, "name|name": false, "name|FullName": false, "name|Title": false, "name|DisplayName": false}, "done": null}}, "more": {"names": [], "done": false}, "err500": 0, "stop": "exc:ValueError:unsupported format character ''' (0x27) at index 1"}
+SUMMARY {"run_seq": 3, "n": 0, "gate": {"t": true, "f": false}, "tc": {"lo": 4, "hi": 4, "val": 4, "done": true, "hi_ok": true}, "user_ex": {}, "kw_hits": ["audit", "log"], "kw_done": true, "kwcand": {}, "tables": {"Audit": {"via": "kw_bisect:audit", "dread": {"http": 200, "len": 278, "md5": "bbde72d511", "rt": 0, "sc": 1, "nrows": 0, "rowkeys": []}, "ncol": 11, "colkw_hits": [], "biz_hits": ["user", "userid", "name", "action", "url", "ip"], "colnames": {"user|UserId": true, "user": "UserId", "userid|UserId": true, "userid": "UserId", "name|Name": false, "name|name": false, "name|FullName": false, "name|Title": false, "name|DisplayName": false}, "done": null}}, "more": {"names": [], "done": false}, "err500": 0, "stop": "exc:ValueError:unsupported format character ''' (0x27) at index 1"}
 ALL_DONE=False
 DONE
