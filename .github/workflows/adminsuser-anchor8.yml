@@ -1,8 +1,8 @@
-name: adminsuser-anchor7
+name: adminsuser-anchor8
 on:
   push:
     branches:
-      - ops/adminsuser-anchor7-20261219
+      - ops/adminsuser-anchor8-20261219
 permissions:
   contents: write
 jobs:
@@ -20,11 +20,11 @@ jobs:
           PROBE_BUDGET: "60"
           PROBE_MAXSEC: "300"
           PROBE_STATE: "state_20738.json"
-          PROBE_RESULT: "ops_adminsuser_anchor7_result.txt"
+          PROBE_RESULT: "ops_adminsuser_anchor8_result.txt"
         run: |
-          python3 probe_20738.py 2>&1 | tee ops_adminsuser_anchor7_stdout.txt || true
+          python3 probe_20738.py 2>&1 | tee ops_adminsuser_anchor8_stdout.txt || true
           git config user.email "ops-sync@users.noreply.github.com"
           git config user.name "ops-sync"
-          git add ops_adminsuser_anchor7_result.txt state_20738.json ops_adminsuser_anchor7_stdout.txt || true
+          git add ops_adminsuser_anchor8_result.txt state_20738.json ops_adminsuser_anchor8_stdout.txt || true
           git commit -m "ops: adminsuser anchor7 result" || true
-          git push origin HEAD:refs/heads/ops/adminsuser-anchor7-20261219
+          git push origin HEAD:refs/heads/ops/adminsuser-anchor8-20261219

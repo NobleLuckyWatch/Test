@@ -437,6 +437,89 @@ def dbid_anchor_phase():
             save(); return
 
 
+
+def rid2_name_phase():
+    r = state.get('dbr') or {}
+    d = state.get('dbid') or {}
+    if not (d.get('done') and d.get('verified')):
+        return
+    dbidv = d.get('chars') or ''
+    if len(dbidv) != 36:
+        return
+    if r.get('dbr_multi') != 'T':
+        return
+    ns = state.setdefault('rn2', {})
+    if ns.get('done'):
+        return
+    IN = "SELECT RoleId FROM dbUserManager..AspNetUserRoles WHERE UserId='%s'" % dbidv
+    def sq(agg):
+        return "(SELECT %s(name) FROM dbUserManager..AspNetRoles WHERE Id IN(%s))" % (agg, IN)
+    if not ns.get('src'):
+        if not budget_ok():
+            save(); return
+        v = oracle('rn2_min_lt', sq('MIN') + "<N'rol_hrm_all'")
+        if v == 'T':
+            ns['src'] = 'MIN'; save()
+        elif v == 'F':
+            if not budget_ok():
+                save(); return
+            v2 = oracle('rn2_max_gt', sq('MAX') + ">N'rol_hrm_all'")
+            if v2 == 'T':
+                ns['src'] = 'MAX'; save()
+            elif v2 == 'F':
+                ns['src'] = 'MAX'; ns['src_flag'] = 'max_le_hrm'; save()
+            else:
+                save(); return
+        else:
+            save(); return
+    src = ns['src']
+    def sqs():
+        return "(SELECT %s(name) FROM dbUserManager..AspNetRoles WHERE Id IN(%s))" % (src, IN)
+    if not ns.get('len'):
+        lo, hi = 1, 40
+        while lo < hi:
+            if not budget_ok():
+                save(); return
+            mid = (lo + hi) // 2
+            pred = "(SELECT LEN(%s(name)) FROM dbUserManager..AspNetRoles WHERE Id IN(%s))>%d" % (src, IN, mid)
+            v = oracle('rn2_L_%s_%d' % (src, mid), pred)
+            if v == 'T':
+                lo = mid + 1
+            elif v == 'F':
+                hi = mid
+            else:
+                save(); return
+        ns['len'] = lo; save()
+    L = int(ns['len'])
+    pre = ns.get('pre') or ''
+    CH = '_0123456789abcdefghijklmnopqrstuvwxyz'
+    while len(pre) < L and len(pre) < 11:
+        if not budget_ok():
+            save(); return
+        lo, hi = 0, len(CH)
+        while lo < hi:
+            if not budget_ok():
+                save(); return
+            mid = (lo + hi) // 2
+            cand = pre + CH[mid]
+            v = oracle('rn2_C_%s_%d_%s' % (src, len(cand), sha8(cand)), sqs() + "<N'%s'" % cand)
+            if v == 'T':
+                hi = mid
+            elif v == 'F':
+                lo = mid + 1
+            else:
+                save(); return
+        idx = lo - 1
+        if idx < 0:
+            ns['unknown_char_at'] = len(pre) + 1; ns['done'] = True; save(); return
+        pre = pre + CH[idx]
+        ns['pre'] = pre; save()
+    if len(pre) >= L:
+        ns['done'] = True; ns['name_sha8'] = sha8(pre); ns['name_len'] = len(pre)
+    elif len(pre) >= 11:
+        ns['trunc'] = True; ns['name_sha8'] = sha8(pre); ns['name_len'] = len(pre)
+    save()
+
 def dbid_role_phase():
     d = state.get('dbid') or {}
     if not (d.get('done') and d.get('verified')):
@@ -815,6 +898,7 @@ def main():
         finish2(); return
     dbid_phase()
     dbid_anchor_phase()
+    rid2_name_phase()
     dbid_role_phase()
     finish2()
 
