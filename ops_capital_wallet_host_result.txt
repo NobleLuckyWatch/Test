@@ -1,0 +1,13 @@
+CLIENT cid=api_noble_app_backend secret_len=32
+TOKEN http=200 at_len=1909
+GATE {"t": "T", "f": "F"}
+P wscan_recheck_cap n=1 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=80
+WSCAN_RECHECK dbNobleCapital T
+Traceback (most recent call last):
+  File "/home/runner/work/Test/Test/probe_18323.py", line 738, in <module>
+    stage_whost('dbNobleCapital')
+    ~~~~~~~~~~~^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Test/Test/probe_18323.py", line 556, in stage_whost
+    while hn['lo'] < hn['hi']:
+          ~~^^^^^^
+KeyError: 'lo'
