@@ -1,0 +1,235 @@
+{
+ "run_seq": 3,
+ "gate": {
+  "t": true,
+  "f": false
+ },
+ "kw": {
+  "contract_transfer": {
+   "insert": true,
+   "update": true,
+   "amount": null,
+   "status": null,
+   "acc": null,
+   "account": null,
+   "bank": null,
+   "secret": null
+  }
+ },
+ "d2": {
+  "less": false,
+  "gt1": true,
+  "mode": "larger",
+  "bs": {
+   "lo": 676965537,
+   "hi": 676965538,
+   "oid": 676965538
+  },
+  "oid": 676965538,
+  "is_set": false,
+  "done": true
+ },
+ "obj2": {
+  "c_sp_contract_transfer_get": false,
+  "c_sp_contract_transfer_update": false,
+  "c_sp_contract_transfer_insert": false,
+  "c_sp_contract_transfer_delete": false,
+  "c_sp_contract_transfer_list": false,
+  "c_sp_contract_transfer_save": false,
+  "c_sp_contract_transfer_add": false,
+  "c_sp_contract_transfer_edit": false,
+  "prefix_ok": false,
+  "lenbs": {
+   "lo": 36,
+   "hi": 37
+  },
+  "name_len": 37,
+  "charset": "alnum_",
+  "type": "TR",
+  "pcnt": false,
+  "defkw": {
+   "insert": true,
+   "update": true,
+   "delete": true,
+   "select": true,
+   "amount": false,
+   "status": false,
+   "acc": false,
+   "account": false,
+   "bank": false,
+   "withdraw": false,
+   "commission": false,
+   "user": true,
+   "oid": false,
+   "secret": false,
+   "key": true,
+   "password": false,
+   "credential": false
+  },
+  "defkw_done": true,
+  "done": true,
+  "name_prefix": "t",
+  "name_pos": 1
+ },
+ "caller": {
+  "exists": null,
+  "done": true
+ },
+ "sp1": {
+  "gt2": true,
+  "gt4": true,
+  "done": true,
+  "ext": {
+   "gt5": true,
+   "gt6": true,
+   "gt7": true,
+   "gt8": true,
+   "gt12": true,
+   "gt16": false,
+   "params": {
+    "@bankCode": false,
+    "@bankName": false,
+    "@bankId": false,
+    "@branch": false,
+    "@bankBranch": false,
+    "@fromAcc": false,
+    "@toAcc": false,
+    "@fromAccount": false,
+    "@toAccount": false,
+    "@accNo": false,
+    "@accountNo": false,
+    "@accountNumber": false,
+    "@bankAccountNo": false,
+    "@bankAccountName": false,
+    "@content": false,
+    "@description": true,
+    "@reason": false,
+    "@transferType": false,
+    "@contractCode": false,
+    "@contractNo": true,
+    "@transferNo": true,
+    "@orderId": true,
+    "@orderCode": false,
+    "@custId": false,
+    "@customerId": false,
+    "@salerId": false,
+    "@agencyId": false,
+    "@walletId": false,
+    "@walletAmt": false,
+    "@balance": false,
+    "@fees": false,
+    "@createdAt": false,
+    "@updatedAt": false,
+    "@date": false,
+    "@confirm": false,
+    "@approved": false,
+    "@isDeleted": false,
+    "@total": false,
+    "@userName": false,
+    "@accountId": false,
+    "@cardNo": false,
+    "@refNo": false,
+    "@transactionId": false,
+    "@transferId": false,
+    "@contractTransferNo": false,
+    "@contractTransferId": false,
+    "@key": false,
+    "@sign": false,
+    "@token": false,
+    "@userOid": false,
+    "@transferDate": false,
+    "@payType": false,
+    "@payAmount": false,
+    "@isActive": false,
+    "@seq": false,
+    "@value": false,
+    "@bankOid": false,
+    "@bankAccountId": false
+   }
+  }
+ },
+ "err500": [
+  {
+   "tag": "KW_contract_transfer_amount",
+   "run": 2,
+   "rc": 28,
+   "len": 0,
+   "md5": "d41d8cd98f",
+   "soft": true
+  },
+  {
+   "tag": "KW_contract_transfer_status",
+   "run": 2,
+   "rc": 28,
+   "len": 0,
+   "md5": "d41d8cd98f",
+   "soft": true
+  },
+  {
+   "tag": "KW_contract_transfer_acc",
+   "run": 2,
+   "rc": 28,
+   "len": 0,
+   "md5": "d41d8cd98f",
+   "soft": true
+  },
+  {
+   "tag": "KW_contract_transfer_account",
+   "run": 2,
+   "rc": 28,
+   "len": 0,
+   "md5": "d41d8cd98f",
+   "soft": true
+  },
+  {
+   "tag": "KW_contract_transfer_bank",
+   "run": 2,
+   "rc": 28,
+   "len": 0,
+   "md5": "d41d8cd98f",
+   "soft": true
+  },
+  {
+   "tag": "KW_contract_transfer_secret",
+   "run": 2,
+   "rc": 28,
+   "len": 0,
+   "md5": "d41d8cd98f",
+   "soft": true
+  },
+  {
+   "tag": "CLEX",
+   "run": 2,
+   "rc": 0,
+   "len": 0,
+   "md5": "d41d8cd98f",
+   "soft": false
+  }
+ ],
+ "cf": {
+  "tried": {
+   "sp_contract_transfer_get": false,
+   "sp_contract_transfer_update": false,
+   "sp_contract_transfer_insert": false,
+   "sp_contract_transfer_delete": false,
+   "sp_contract_transfer_list": false,
+   "sp_contract_transfer_save": false,
+   "sp_contract_transfer_add": false,
+   "sp_contract_transfer_edit": false
+  },
+  "done": true
+ },
+ "gate2": {
+  "t": true
+ },
+ "deps": {
+  "obj2": true,
+  "sp1": false,
+  "tbl": false,
+  "entkw": {
+   "log": false,
+   "audit": true
+  },
+  "done": true
+ }
+}

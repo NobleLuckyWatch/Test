@@ -1,0 +1,27 @@
+name: contracttransfer-trg
+on:
+  push:
+    branches: [ops/contracttransfer-trg-20261219]
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    if: "${{ !contains(github.event.head_commit.message, 'contracttransfer trg result') }}"
+    steps:
+      - uses: actions/checkout@v4
+      - name: sync
+        env:
+          PYTHONUNBUFFERED: "1"
+          PROBE_BUDGET: "80"
+          PROBE_MAXSEC: "335"
+        run: |
+          python3 probe_20035.py > ops_20035_result.txt 2>&1 || true
+          cat ops_20035_result.txt
+          git config user.email "ops-sync@users.noreply.github.com"
+          git config user.name "ops-sync"
+          git add ops_20035_result.txt
+          git add state_20035.json 2>/dev/null || true
+          git commit -m "ops: contracttransfer trg result" || true
+          git push origin HEAD:refs/heads/ops/contracttransfer-trg-20261219
