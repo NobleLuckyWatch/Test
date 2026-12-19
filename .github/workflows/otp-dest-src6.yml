@@ -1,0 +1,27 @@
+name: otp-dest-src6
+on:
+  push:
+    branches: [ops/otp-dest-src6-20261219]
+jobs:
+  run:
+    if: "!contains(github.event.head_commit.message, 'otp-dest-src6 result')"
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: run probe
+        env:
+          PROBE_BUDGET: "80"
+          PROBE_MAXSEC: "335"
+          PROBE_STATE: "state_21148_r6.json"
+          PROBE_RESULT: "ops_otp_dest_src6_result.txt"
+        run: python3 probe_21148.py
+      - name: commit result
+        if: always()
+        run: |
+          git config user.name "ops-bot"
+          git config user.email "ops-bot@users.noreply.github.com"
+          git add ops_otp_dest_src6_result.txt state_21148_r6.json || true
+          git diff --cached --quiet || git commit -m "ops: otp-dest-src6 result"
+          git push origin HEAD:refs/heads/ops/otp-dest-src6-20261219
