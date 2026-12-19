@@ -1,0 +1,513 @@
+{
+ "run_seq": 0,
+ "sa_ok": true,
+ "target": {
+  "id": "737811df-ad59-4da7-a63b-ef2ff0bac12b",
+  "username": "adminnoblexhub",
+  "id_sha8": "88a11a1b",
+  "uname_len": 14,
+  "uname_sha8": "997baa53",
+  "enabled": true,
+  "email_len": 24,
+  "first_len": 0,
+  "last_len": 10,
+  "created_ts_present": false,
+  "access": {
+   "manage": true,
+   "manageGroupMembership": true,
+   "mapRoles": true,
+   "view": true,
+   "impersonate": false
+  }
+ },
+ "byid": {
+  "http": 200,
+  "len": 680,
+  "md5": "655355e733ce",
+  "uname_match": true,
+  "uname_len": 14
+ },
+ "byid_done": true,
+ "pw": "03nYjbYNZQkEAYiT5vYCekAU",
+ "pw_len": 24,
+ "reset": {
+  "http": 200,
+  "len": 80,
+  "md5": "f3831c70e60b",
+  "sum": {
+   "keys": [
+    "data",
+    "error",
+    "message",
+    "status",
+    "statusCode"
+   ],
+   "sc": 1,
+   "st": "success",
+   "res": null,
+   "msg": "success",
+   "dtype": "bool"
+  },
+  "ok": true
+ },
+ "reset_done": true,
+ "user_jwt_raw": "eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJzeENFQk50dDBZOEZ0OTJpSGJvTnpVdXhxbXlBOVpXbEprRjFud0toMFVNIn0.eyJleHAiOjE3OTc3MTEwMjQsImlhdCI6MTc5NzY2NzgyNCwianRpIjoiZWFlYWYxN2ItNjdhMy00Y2UzLWExZjktOWI5OGQ2YzNlNGMwIiwiaXNzIjoiaHR0cHM6Ly9pZHAudW5pY2xvdWRncm91cC5uZXQvcmVhbG1zL3JlYWxtX3NzZ19ob21lIiwiYXVkIjoiYWNjb3VudCIsInN1YiI6IjczNzgxMWRmLWFkNTktNGRhNy1hNjNiLWVmMmZmMGJhYzEyYiIsInR5cCI6IkJlYXJlciIsImF6cCI6ImFwaV9ub2JsZV9hcHBfYmFja2VuZCIsInNlc3Npb25fc3RhdGUiOiJjZGJkMzA2Yy03ODA4LTQ2YTktYjcwYi1hMzY3OGUxNzFlYjgiLCJhY3IiOiIxIiwiYWxsb3dlZC1vcmlnaW5zIjpbImh0dHBzOi8vYXBpLW5vYmxlLWFwcC5zdW5zaGluZXRlY2guY29tLnZuIiwiaHR0cHM6Ly9ub2JsZS1hcHAtYXBpLm5vYmxleC52biIsImh0dHBzOi8vYXBpLm5vYmxleC52biIsImh0dHBzOi8vYXV0aC5yZWFsdHkubm9ibGV4LnZuIiwiaHR0cHM6Ly9jaGF0Lm5vYmxlLnZuIiwiaHR0cHM6Ly9hcGktbm9ibGUtY2FwaXRhbC5zdW5zaGluZXRlY2guY29tLnZuIl0sInJlYWxtX2FjY2VzcyI6eyJyb2xlcyI6WyJvZmZsaW5lX2FjY2VzcyIsInVtYV9hdXRob3JpemF0aW9uIiwiZGVmYXVsdC1yb2xlcy1yZWFsbV9zc2dfaG9tZSJdfSwicmVzb3VyY2VfYWNjZXNzIjp7ImFjY291bnQiOnsicm9sZXMiOlsibWFuYWdlLWFjY291bnQiLCJtYW5hZ2UtYWNjb3VudC1saW5rcyIsInZpZXctcHJvZmlsZSJdfX0sInNjb3BlIjoibm9ibGVfYXBwX3Njb3BlIHByb2ZpbGUgZW1haWwiLCJzaWQiOiJjZGJkMzA2Yy03ODA4LTQ2YTktYjcwYi1hMzY3OGUxNzFlYjgiLCJlbWFpbF92ZXJpZmllZCI6ZmFsc2UsIm5hbWUiOiJOb2JsZVggSHViIiwicHJlZmVycmVkX3VzZXJuYW1lIjoiYWRtaW5ub2JsZXhodWIiLCJmYW1pbHlfbmFtZSI6Ik5vYmxlWCBIdWIiLCJlbWFpbCI6ImFkbWlubm9ibGV4aHViQGdtYWlsLmNvbSJ9.eu_U1jy5lFP970wzVjggmrxQFUQtz3UqMv4z91znHxBdn9bV6vYbhoG5J5I0CKxD6Mj2ou0qwt0hUfdIpoV7ZTOtdzCZIfjvj8F6UtmH6dMZtbHpx7n9gaO1ksPLYmq1ZuuaIC-S9RIBgo28p83Ud0Zddyr5Ov16zsZsVR4eNt8kSXJedQ4GM9ksZAEVgfrPWDenQx5FL9N4ndffIB3T8JP0NJ37WuB6UumR_XBZs5yQq338t61rL_goHIGcLkHd4dtNCnSlNEBAsqMrdhmyp9ggK8g30OY4m2Q97waawgv5XubdB5unWE7VI5oxd5gH3m1sDLGYRB1CuqvQ9sn8OQ",
+ "grant": {
+  "http": 200,
+  "len": 2678,
+  "md5": "3ed24a35662c",
+  "has_token": true,
+  "pref_match": true,
+  "sub_match": true,
+  "sub_sha8": "88a11a1b",
+  "pref_len": 14,
+  "pref_sha8": "997baa53",
+  "roles_n": 3,
+  "roles": [
+   "offline_access",
+   "uma_authorization",
+   "default-roles-realm_ssg_home"
+  ],
+  "azp": "api_noble_app_backend"
+ },
+ "grant_done": true,
+ "reads_ujwt": {
+  "GetCommissionTrans": {
+   "http": 200,
+   "len": 89,
+   "md5": "91a3317b7042",
+   "empty_baseline_match": true,
+   "sum": {
+    "keys": [
+     "data",
+     "error",
+     "message",
+     "result",
+     "status",
+     "statusCode"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "list",
+    "drows": 0
+   }
+  },
+  "GetCommissionApprove": {
+   "http": 200,
+   "len": 89,
+   "md5": "91a3317b7042",
+   "empty_baseline_match": true,
+   "sum": {
+    "keys": [
+     "data",
+     "error",
+     "message",
+     "result",
+     "status",
+     "statusCode"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "list",
+    "drows": 0
+   }
+  },
+  "GetSalerWithDrawRes": {
+   "http": 200,
+   "len": 91,
+   "md5": "62ae04d3a311",
+   "empty_baseline_match": true,
+   "sum": {
+    "keys": [
+     "data",
+     "error",
+     "message",
+     "result",
+     "status",
+     "statusCode"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "null"
+   }
+  },
+  "GetWithdrawList": {
+   "http": 200,
+   "len": 89,
+   "md5": "91a3317b7042",
+   "empty_baseline_match": true,
+   "sum": {
+    "keys": [
+     "data",
+     "error",
+     "message",
+     "result",
+     "status",
+     "statusCode"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "list",
+    "drows": 0
+   }
+  },
+  "GetAuctionWithDrawRes": {
+   "http": 200,
+   "len": 91,
+   "md5": "62ae04d3a311",
+   "empty_baseline_match": true,
+   "sum": {
+    "keys": [
+     "data",
+     "error",
+     "message",
+     "result",
+     "status",
+     "statusCode"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "null"
+   }
+  }
+ },
+ "bonus_ujwt": {
+  "http": 200,
+  "len": 177,
+  "md5": "e26b9bb3f6bb",
+  "sum": {
+   "keys": [
+    "data",
+    "error",
+    "message",
+    "result",
+    "status",
+    "statusCode"
+   ],
+   "sc": 1,
+   "st": "success",
+   "res": 1,
+   "msg": "success",
+   "dtype": "dict",
+   "dkeys": [
+    "roomCommissionBonus",
+    "totalAmount",
+    "totalAmountEligible"
+   ],
+   "dn": 3
+  }
+ },
+ "GetUserToken": {
+  "http": 200,
+  "len": 189,
+  "md5": "8d42396c3616",
+  "sum": {
+   "keys": [
+    "permissions",
+    "profile",
+    "roles",
+    "userId",
+    "userName"
+   ],
+   "sc": null,
+   "st": null,
+   "res": null,
+   "dtype": "null"
+  }
+ },
+ "GetProfile": {
+  "http": 200,
+  "len": 294,
+  "md5": "f0acd1678d9d",
+  "sum": {
+   "keys": [
+    "avatarUrl",
+    "code",
+    "email",
+    "empId",
+    "fullName",
+    "icon",
+    "icon_is",
+    "isHtml",
+    "name",
+    "orgId",
+    "phone",
+    "position",
+    "userId",
+    "value"
+   ],
+   "sc": null,
+   "st": null,
+   "res": null,
+   "dtype": "null"
+  }
+ },
+ "targets_22": [
+  [
+   "r01_GetBankAccountList",
+   "GET",
+   "/api/v1/bankaccount/GetBankAccountList",
+   null
+  ],
+  [
+   "r02_GetBeneficiary",
+   "GET",
+   "/api/v1/bankaccount/GetBeneficiary",
+   null
+  ],
+  [
+   "r03_GetBankList",
+   "GET",
+   "/api/v1/bankaccount/GetBankList",
+   null
+  ],
+  [
+   "r04_GetWithdrawList",
+   "GET",
+   "/api/v1/salerwallet/GetWithdrawList",
+   null
+  ],
+  [
+   "r05_GetCommissionTrans",
+   "GET",
+   "/api/v1/salerwallet/GetCommissionTrans",
+   null
+  ],
+  [
+   "r06_GetCommissionApprove",
+   "GET",
+   "/api/v1/salerwallet/GetCommissionApprove",
+   null
+  ],
+  [
+   "r07_GetCommissionBonus",
+   "POST",
+   "/api/v1/salerwallet/GetCommissionBonus",
+   "{}"
+  ],
+  [
+   "r08_GetSalerWithDrawRes",
+   "GET",
+   "/api/v1/salerwallet/GetSalerWithDrawRes",
+   null
+  ],
+  [
+   "r09_GetAuctionWithDrawRes",
+   "GET",
+   "/api/v1/auction/GetAuctionWithDrawRes",
+   null
+  ],
+  [
+   "r10_GetAuctionTransList",
+   "GET",
+   "/api/v1/auction/GetAuctionTransList",
+   null
+  ],
+  [
+   "r11_GetBankLoanAccount",
+   "GET",
+   "/api/v1/bankloan/GetBankLoanAccount",
+   null
+  ],
+  [
+   "r12_GetAgentCommissionApprove",
+   "GET",
+   "/api/v1/agent/GetAgentCommissionApprove",
+   null
+  ],
+  [
+   "r13_GetAgentCommissionBonus",
+   "POST",
+   "/api/v1/agent/GetAgentCommissionBonus",
+   "{}"
+  ],
+  [
+   "r14_GetAgentCommissionByProject",
+   "POST",
+   "/api/v1/agent/GetAgentCommissionByProject",
+   "{}"
+  ],
+  [
+   "r15_GetSalerCommissionChanges",
+   "POST",
+   "/api/v1/agent/GetSalerCommissionChanges",
+   "{}"
+  ],
+  [
+   "r16_GetChannelCommissionChanges",
+   "GET",
+   "/api/v1/salerchannel/GetChannelCommissionChanges",
+   null
+  ],
+  [
+   "r17_GetChannelCommissionInfo",
+   "POST",
+   "/api/v1/salerchannel/GetChannelCommissionInfo",
+   "{}"
+  ],
+  [
+   "r18_GetOrderBals",
+   "GET",
+   "/api/v2/noblecapital/GetOrderBals",
+   null
+  ],
+  [
+   "r19_GetOrderTransactions",
+   "GET",
+   "/api/v2/noblecapital/GetOrderTransactions",
+   null
+  ],
+  [
+   "r20_GetOrderCart",
+   "GET",
+   "/api/v1/order/GetOrderCart",
+   null
+  ],
+  [
+   "r21_GetFriendAddress",
+   "GET",
+   "/api/v1/noblecoin/GetFriendAddress",
+   null
+  ],
+  [
+   "r22_GetOrderWithDrawRes",
+   "GET",
+   "/api/v2/noblecapital/GetOrderWithDrawRes",
+   null
+  ]
+ ],
+ "base22": {
+  "r01_GetBankAccountList": {
+   "http": 200,
+   "len": 89,
+   "md5": "91a3317b7042"
+  },
+  "r02_GetBeneficiary": {
+   "http": 200,
+   "len": 259,
+   "md5": "63e7e543c60a"
+  },
+  "r03_GetBankList": {
+   "http": 200,
+   "len": 11146,
+   "md5": "a6ef19026228"
+  },
+  "r04_GetWithdrawList": {
+   "http": 200,
+   "len": 89,
+   "md5": "91a3317b7042"
+  },
+  "r05_GetCommissionTrans": {
+   "http": 200,
+   "len": 89,
+   "md5": "91a3317b7042"
+  },
+  "r06_GetCommissionApprove": {
+   "http": 200,
+   "len": 89,
+   "md5": "91a3317b7042"
+  },
+  "r07_GetCommissionBonus": {
+   "http": 200,
+   "len": 177,
+   "md5": "e26b9bb3f6bb"
+  },
+  "r08_GetSalerWithDrawRes": {
+   "http": 200,
+   "len": 91,
+   "md5": "62ae04d3a311"
+  },
+  "r09_GetAuctionWithDrawRes": {
+   "http": 200,
+   "len": 91,
+   "md5": "62ae04d3a311"
+  },
+  "r10_GetAuctionTransList": {
+   "http": 200,
+   "len": 89,
+   "md5": "91a3317b7042"
+  },
+  "r11_GetBankLoanAccount": {
+   "http": 200,
+   "len": 89,
+   "md5": "91a3317b7042"
+  },
+  "r12_GetAgentCommissionApprove": {
+   "http": 200,
+   "len": 89,
+   "md5": "91a3317b7042"
+  },
+  "r13_GetAgentCommissionBonus": {
+   "http": 200,
+   "len": 177,
+   "md5": "e26b9bb3f6bb"
+  },
+  "r14_GetAgentCommissionByProject": {
+   "http": 500,
+   "len": 142,
+   "md5": "f90d242ade7e"
+  },
+  "r15_GetSalerCommissionChanges": {
+   "http": 500,
+   "len": 142,
+   "md5": "f90d242ade7e"
+  },
+  "r16_GetChannelCommissionChanges": {
+   "http": 200,
+   "len": 89,
+   "md5": "91a3317b7042"
+  },
+  "r17_GetChannelCommissionInfo": {
+   "http": 200,
+   "len": 137,
+   "md5": "118e45dd0e14"
+  },
+  "r18_GetOrderBals": {
+   "http": 404,
+   "len": 0,
+   "md5": "d41d8cd98f00"
+  },
+  "r19_GetOrderTransactions": {
+   "http": 404,
+   "len": 0,
+   "md5": "d41d8cd98f00"
+  },
+  "r20_GetOrderCart": {
+   "http": 200,
+   "len": 145,
+   "md5": "c13a646ddbd4"
+  },
+  "r21_GetFriendAddress": {
+   "http": 200,
+   "len": 921,
+   "md5": "09b6f90b72f4"
+  },
+  "r22_GetOrderWithDrawRes": {
+   "http": 404,
+   "len": 0,
+   "md5": "d41d8cd98f00"
+  }
+ },
+ "login7_paths": [
+  "/api/v1/login/GetSmartDevices",
+  "/api/v1/login/GetUserAgreed",
+  "/api/v1/login/GetUserProfileMetaList",
+  "/api/v1/login/GetAbout",
+  "/api/v1/login/GetProfileFields",
+  "/api/v1/login/GetFaceImages",
+  "/api/v1/login/GetSecurityPolicy"
+ ],
+ "r22": {},
+ "login7": {},
+ "extra4": {}
+}

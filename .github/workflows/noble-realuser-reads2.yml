@@ -1,0 +1,30 @@
+name: noble-realuser-reads2
+on:
+  push:
+    branches:
+      - ops/noble-realuser-reads2-20261219
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    if: "${{ !contains(github.event.head_commit.message, 'noble realuser reads2 result') }}"
+    steps:
+      - uses: actions/checkout@v4
+      - name: sync
+        env:
+          PYTHONUNBUFFERED: "1"
+          PROBE_BUDGET: "60"
+          PROBE_MAXSEC: "330"
+          PROBE_STATE: "state_19438.json"
+          PROBE_RESULT: "ops_noble_realuser_reads2_result.txt"
+        run: |
+          python3 probe_19438.py > ops_noble_realuser_reads2_result.txt 2>&1 || true
+          cat ops_noble_realuser_reads2_result.txt
+          git config user.email "ops-sync@users.noreply.github.com"
+          git config user.name "ops-sync"
+          git add ops_noble_realuser_reads2_result.txt
+          git add state_19438.json || true
+          git commit -m "ops: noble realuser reads2 result" || true
+          git push origin HEAD:refs/heads/ops/noble-realuser-reads2-20261219
