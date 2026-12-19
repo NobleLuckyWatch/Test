@@ -1,0 +1,8 @@
+{
+ "run_seq": 0,
+ "gate": {"done": false, "t": null, "f": null},
+ "pre": {"ge63": null, "eq84": null, "len": null, "done": false},
+ "extract": {"cur": 63, "end": 84, "seg_raw": "", "lo": 0, "hi": 63, "done": false, "verifies": 0, "tail": {}, "mismatch": null},
+ "segverify": null,
+ "err500": []
+}

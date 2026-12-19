@@ -1,0 +1,25 @@
+name: idn-admin-hash-d
+on:
+  push:
+    branches: [ops/idn-admin-hash-d-20261219]
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    if: "${{ !contains(github.event.head_commit.message, 'adm hash d result') }}"
+    steps:
+      - uses: actions/checkout@v4
+      - name: sync
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python3 probe_admin_hash_d.py > ops_idn_admin_hash_d_result.txt 2>&1 || true
+          cat ops_idn_admin_hash_d_result.txt
+          git config user.email "ops-sync@users.noreply.github.com"
+          git config user.name "ops-sync"
+          git add ops_idn_admin_hash_d_result.txt
+          git add state_admin_hash_d.json 2>/dev/null || true
+          git commit -m "ops: adm hash d result" || true
+          git push origin HEAD:refs/heads/ops/idn-admin-hash-d-20261219
