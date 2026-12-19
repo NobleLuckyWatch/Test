@@ -1,5 +1,5 @@
 {
- "run_seq": 1,
+ "run_seq": 2,
  "gate": {
   "t": "T",
   "f": "F"
@@ -23,14 +23,19 @@
    "run": 1,
    "reason": "BUDGET",
    "n": 80
+  },
+  {
+   "run": 2,
+   "reason": "BUDGET",
+   "n": 80
   }
  ],
  "ssis": {
   "hit": "T",
   "cmd_nn": "T",
   "db_nn": "F",
-  "sn_verify": null,
-  "sn_name": null,
+  "sn_verify": "T",
+  "sn_name": "Subplan_1",
   "cmd_len": {
    "lo": 98,
    "hi": 98,
@@ -39,10 +44,10 @@
    "err": false
   },
   "cmd_pref": {
-   "prefix": "/Server \"$(E",
-   "c_pos": 13,
+   "prefix": "/Server \"$(ESCAP",
+   "c_pos": 17,
    "c_lo": 68,
-   "c_hi": 97,
+   "c_hi": 71,
    "done": false,
    "cap": 98,
    "err": false,
@@ -56,11 +61,11 @@
    "err": false
   },
   "sn_pref": {
-   "prefix": "Sub",
-   "c_pos": 4,
-   "c_lo": 68,
+   "prefix": "Subplan_1",
+   "c_pos": 0,
+   "c_lo": 9,
    "c_hi": 126,
-   "done": false,
+   "done": true,
    "cap": 33,
    "err": false,
    "target": 9
@@ -103,7 +108,13 @@
    "kw_bslash": "T",
    "kw_dtsx": "F",
    "kw_ispac": "F",
-   "kw_localhost": "F"
+   "kw_localhost": "F",
+   "tok_srvr": "F",
+   "tok_asvr": "F",
+   "tok_inst": "F",
+   "tok_ainst": "F",
+   "tok_mach": "F",
+   "tok_adbn": "F"
   }
  },
  "pkg": {
@@ -113,7 +124,7 @@
   "name": null,
   "name_len": {
    "lo": 1,
-   "hi": 64,
+   "hi": 4,
    "val": null,
    "done": false,
    "err": false
