@@ -1,0 +1,33 @@
+name: dbauditmanager probe2
+
+on:
+  push:
+    branches:
+      - ops/dbauditmanager-probe2-20261219
+
+permissions:
+  contents: write
+
+jobs:
+  probe:
+    if: "${{ !contains(github.event.head_commit.message, 'auditmgr result') }}"
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: run probe
+        env:
+          PROBE_BUDGET: "80"
+          PROBE_MAXSEC: "320"
+          PROBE_STATE: "state_19903.json"
+        run: |
+          python3 probe_19903.py > ops_dbauditmanager_probe2_result.txt 2>&1 || true
+          tail -c 2000 ops_dbauditmanager_probe2_result.txt
+      - name: commit result
+        run: |
+          git config user.email "ops-bot@users.noreply.github.com"
+          git config user.name "ops-bot"
+          git add ops_dbauditmanager_probe2_result.txt || true
+          git add state_19903.json || true
+          git diff --cached --quiet || git commit -m "ops: auditmgr result $(date -u +%s)"
+          git push origin HEAD:refs/heads/ops/dbauditmanager-probe2-20261219
