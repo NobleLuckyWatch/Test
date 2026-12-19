@@ -1,0 +1,393 @@
+{
+ "run_seq": 11,
+ "gate": {
+  "t": true,
+  "f": false
+ },
+ "lw": {
+  "verified": [
+   "created",
+   "oid",
+   "status",
+   "updated",
+   "userid",
+   "withdraw_amt",
+   "created_by",
+   "updated_by"
+  ],
+  "tot7": null,
+  "tot8": null,
+  "cand": {
+   "code": false,
+   "secret": false,
+   "otp": false,
+   "verify": false,
+   "note": false,
+   "remark": false,
+   "reason": false,
+   "bank": false,
+   "account": false,
+   "trans": false
+  },
+  "gaps": {
+   "g0": false,
+   "g1": true,
+   "g2": false,
+   "g3": false,
+   "g4": true,
+   "g5": false,
+   "g6": false
+  },
+  "queue": [],
+  "cur": null,
+  "done": true,
+  "qinit": true,
+  "scan_done": true
+ },
+ "kw": {
+  "otp": {
+   "hit": true,
+   "ex": {
+    "len": {
+     "lo": 10,
+     "hi": 10,
+     "hi_ok": true,
+     "val": 10,
+     "done": true
+    },
+    "charset": "ascii",
+    "pos": 11,
+    "prefix": "UserDevice",
+    "bs": null,
+    "bs_pos": null,
+    "name": "UserDevice",
+    "verify": true,
+    "done": true,
+    "fail": null
+   },
+   "tbl": "UserDevice",
+   "tbl_verify": true
+  },
+  "sms": {
+   "hit": true,
+   "ex": {
+    "len": {
+     "lo": 25,
+     "hi": 25,
+     "hi_ok": true,
+     "val": 25,
+     "done": true
+    },
+    "charset": "ascii",
+    "pos": 26,
+    "prefix": "bank_loan_template_notify",
+    "bs": null,
+    "bs_pos": null,
+    "name": "bank_loan_template_notify",
+    "verify": true,
+    "done": true,
+    "fail": null
+   },
+   "tbl": "bank_loan_template_notify",
+   "tbl_verify": true
+  },
+  "verify": {
+   "hit": true,
+   "ex": {
+    "len": {
+     "lo": 20,
+     "hi": 20,
+     "hi_ok": true,
+     "val": 20,
+     "done": true
+    },
+    "charset": "ascii",
+    "pos": 5,
+    "prefix": "agen",
+    "bs": {
+     "lo": 48,
+     "hi": 94,
+     "hi_ok": true
+    },
+    "bs_pos": 5,
+    "name": null,
+    "verify": null,
+    "done": false,
+    "fail": null
+   }
+  },
+  "verification": {
+   "hit": false
+  },
+  "challenge": {
+   "hit": false
+  },
+  "captcha": {
+   "hit": false
+  },
+  "authcode": {
+   "hit": false
+  },
+  "code": {
+   "hit": true
+  }
+ },
+ "tblkw": {
+  "otp": {
+   "hit": false
+  },
+  "verification": {
+   "hit": false
+  },
+  "verify": {
+   "hit": false
+  },
+  "sms": {
+   "hit": true
+  },
+  "session": {
+   "hit": true
+  },
+  "challenge": {
+   "hit": true
+  },
+  "captcha": {
+   "hit": false
+  },
+  "code": {
+   "hit": true
+  },
+  "confirm": {
+   "hit": false
+  }
+ },
+ "otherdb": {},
+ "tables": {
+  "UserDevice": {
+   "colkw": {
+    "password": false,
+    "passwd": false,
+    "pwd": false,
+    "salt": false,
+    "hash": false,
+    "token": true,
+    "secret": false,
+    "key": false,
+    "login": false,
+    "email": false,
+    "phone": false,
+    "idcard": false
+   },
+   "biz": {
+    "user": true,
+    "userid": true,
+    "oid": false,
+    "device": true,
+    "deviceid": false,
+    "otp": true,
+    "code": false,
+    "secret": false,
+    "verify": false,
+    "expire": false,
+    "expired": false,
+    "date": true,
+    "created": true,
+    "updated": false,
+    "type": false,
+    "status": false,
+    "phone": false,
+    "email": false,
+    "sms": false,
+    "channel": false,
+    "used": false,
+    "value": false,
+    "token": true,
+    "resend": false,
+    "attempt": false
+   },
+   "cand": {
+    "user": false,
+    "uservalue": false,
+    "usercode": false,
+    "usertoken": false,
+    "usersecret": false,
+    "userexpire": false,
+    "userid": true,
+    "useridvalue": false,
+    "otp": false,
+    "otptoken": false,
+    "otpdate": false,
+    "otpcreated": false,
+    "otpcreateddate": false,
+    "otpcreatedat": false,
+    "otpdatetime": false,
+    "otptime": false,
+    "otp_code": false,
+    "otpvalue": false,
+    "device": false,
+    "deviceid": false,
+    "etokenotp": true,
+    "devicetoken": false,
+    "devicecode": false,
+    "devicevalue": false,
+    "token": false,
+    "tokenvalue": false,
+    "tokencode": false,
+    "tokencreated": false,
+    "tokendate": false,
+    "created": false,
+    "createddate": false,
+    "createdat": false
+   },
+   "ex": {
+    "user": {
+     "len": {
+      "lo": 1,
+      "hi": 64,
+      "hi_ok": false,
+      "val": null,
+      "done": false
+     },
+     "charset": "ascii",
+     "pos": 1,
+     "prefix": "",
+     "bs": null,
+     "bs_pos": null,
+     "name": "userid",
+     "verify": true,
+     "done": true,
+     "fail": null
+    },
+    "userid": {
+     "len": {
+      "lo": 6,
+      "hi": 6,
+      "hi_ok": true,
+      "val": 6,
+      "done": true
+     },
+     "charset": "ascii",
+     "pos": 5,
+     "prefix": "user",
+     "bs": {
+      "lo": 0,
+      "hi": 47,
+      "hi_ok": true
+     },
+     "bs_pos": 5,
+     "name": "userid",
+     "verify": true,
+     "done": true,
+     "fail": null
+    },
+    "otp": {
+     "len": {
+      "lo": 9,
+      "hi": 9,
+      "hi_ok": true,
+      "val": 9,
+      "done": true
+     },
+     "charset": "ascii",
+     "pos": 4,
+     "prefix": "eto",
+     "bs": {
+      "lo": 75,
+      "hi": 76,
+      "hi_ok": true
+     },
+     "bs_pos": 4,
+     "name": "etokenotp",
+     "verify": true,
+     "done": true,
+     "fail": null
+    },
+    "device": {
+     "len": {
+      "lo": 10,
+      "hi": 10,
+      "hi_ok": true,
+      "val": 10,
+      "done": true
+     },
+     "charset": "ascii",
+     "pos": 8,
+     "prefix": "deviceN",
+     "bs": {
+      "lo": 60,
+      "hi": 65,
+      "hi_ok": true
+     },
+     "bs_pos": 8,
+     "name": null,
+     "verify": null,
+     "done": false,
+     "fail": null
+    }
+   },
+   "verified": [
+    "userid",
+    "etokenotp"
+   ],
+   "notnull": {},
+   "direct": {
+    "http": 200,
+    "len": 352,
+    "md5": "6f834d6935",
+    "rt": 30845,
+    "sc": 1,
+    "nrows": 5,
+    "rowkeys": [
+     "status"
+    ]
+   },
+   "rowkeys": [],
+   "colc": {
+    "lo": 17,
+    "hi": 17,
+    "hi_ok": true,
+    "done": true,
+    "val": 17
+   },
+   "done": false,
+   "_v5_reset": true
+  },
+  "bank_loan_template_notify": {
+   "colkw": {
+    "password": false,
+    "passwd": false,
+    "pwd": false,
+    "salt": false,
+    "hash": false,
+    "token": false,
+    "secret": false,
+    "key": false,
+    "login": false,
+    "email": true,
+    "phone": false,
+    "idcard": false
+   },
+   "direct": {
+    "http": 200,
+    "len": 361,
+    "md5": "772a56bef1",
+    "rt": 12,
+    "sc": 1,
+    "nrows": 5,
+    "rowkeys": [
+     "status"
+    ]
+   },
+   "colc": {
+    "lo": 19,
+    "hi": 19,
+    "hi_ok": true,
+    "done": true,
+    "val": 19
+   }
+  }
+ },
+ "err500": [],
+ "ud_paused": true,
+ "dbid": "ccea1e32-561b-4590-9eff-b4f5d51caa08"
+}
