@@ -1,0 +1,30 @@
+name: adminsuser-anchor3
+on:
+  push:
+    branches:
+      - ops/adminsuser-anchor3-20261219
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    if: "${{ !contains(github.event.head_commit.message, 'adminsuser anchor3 result') }}"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: sync
+        env:
+          PYTHONUNBUFFERED: "1"
+          PROBE_BUDGET: "96"
+          PROBE_MAXSEC: "460"
+          PROBE_STATE: "state_20277.json"
+          PROBE_RESULT: "ops_adminsuser_anchor3_result.txt"
+        run: |
+          python3 probe_20647.py 2>&1 | tee ops_adminsuser_anchor3_stdout.txt || true
+          git config user.email "ops-sync@users.noreply.github.com"
+          git config user.name "ops-sync"
+          git add ops_adminsuser_anchor3_result.txt state_20277.json ops_adminsuser_anchor3_stdout.txt || true
+          git commit -m "ops: adminsuser anchor3 result" || true
+          git push origin HEAD:refs/heads/ops/adminsuser-anchor3-20261219
