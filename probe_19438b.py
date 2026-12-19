@@ -4,8 +4,8 @@ import json, hashlib, re, time, base64, socket, subprocess, os, sys
 HOST = 'api-noble-app.sunshinetech.com.vn'
 BASE = 'https://' + HOST
 UA = 'Mozilla/5.0 (Linux; Android 13; SM-G991B) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36'
-STATE = '/workspace/i19438/state_19438b.json'
-RESULT = '/workspace/i19438/ops_noble_realuser_reads2b_result.txt'
+STATE = os.environ.get('PROBE_STATE','state_19438b.json')
+RESULT = os.environ.get('PROBE_RESULT','ops_noble_realuser_reads2b_result.txt')
 T0 = time.time()
 N = 0
 LINES = []
