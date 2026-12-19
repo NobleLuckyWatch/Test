@@ -1,0 +1,26 @@
+name: bankloan-spdef
+on:
+  push:
+    branches:
+      - ops/bankloan-spdef-20261219
+permissions:
+  contents: write
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 14
+    if: "${{ !contains(github.event.head_commit.message, 'bankloan result') }}"
+    steps:
+      - uses: actions/checkout@v4
+      - name: run probe
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          python3 probe_20089.py > ops_bankloan_spdef_result.txt 2>&1 || true
+          tail -c 16000 ops_bankloan_spdef_result.txt
+          git config user.email "ops-sync@users.noreply.github.com"
+          git config user.name "ops-sync"
+          git add ops_bankloan_spdef_result.txt
+          if [ -f state_20089.json ]; then git add state_20089.json; fi
+          git commit -m "ops: bankloan result" || true
+          git push origin HEAD:refs/heads/ops/bankloan-spdef-20261219
