@@ -14,7 +14,7 @@ def _p(name, default):
 
 
 STATE_PATH = _p('PROBE_STATE', 'state_20277.json')
-RESULT_PATH = _p('PROBE_RESULT', 'ops_adminsuser_anchor3_result.txt')
+RESULT_PATH = _p('PROBE_RESULT', 'ops_adminsuser_anchor4_result.txt')
 BUDGET = int(os.environ.get('PROBE_BUDGET', '60'))
 MAXSEC = int(os.environ.get('PROBE_MAXSEC', '320'))
 T0 = time.time()
