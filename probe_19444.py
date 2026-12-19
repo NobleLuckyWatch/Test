@@ -930,7 +930,7 @@ UC_CANDS = ['Id','Guid','Avatar','Address','Gender','Birthday','BirthDate','Age'
             'NickName','UserName','FirstName','LastName','CompanyId','Department','DepartmentId',
             'Position','TenantId','OrgId','ManagerId','StaffId','EmployeeId','Sex','Tel','Mail','Zip',
             'City','Province','Country','Signature','Memo','Extra','Json']
-UC_GAPS = [('g0', None, 'createdDt'), ('g1', 'createdDt', 'Email'), ('g2', 'Email', 'FullName'),
+UC_GAPS = [('g1', 'createdDt', 'Email'), ('g0', None, 'createdDt'), ('g2', 'Email', 'FullName'),
            ('g3', 'FullName', 'Phone'), ('g4', 'Phone', 'UserId'), ('g5', 'UserId', None)]
 UC_MAX = int(os.environ.get('UC_BUDGET', '30'))
 
@@ -1010,14 +1010,32 @@ def phase_ucols():
                 uc['found'].append(c)
             print('UC_CAND_HIT=%s' % c)
     if uc.get('ex_done'):
-        uc['done'] = True
+        gk0 = uc.get('ex_gap')
+        if gk0 and gk0 not in uc.setdefault('gap_ex', []):
+            uc['gap_ex'].append(gk0)
+        uc['ex_done'] = False
+        uc['ex'] = None
         save_state()
-        return
     tgt = None
     for gk, lo, hi in UC_GAPS:
-        if uc['gap'].get(gk) is True:
-            tgt = (gk, lo, hi)
-            break
+        if uc['gap'].get(gk) is not True:
+            continue
+        if gk in uc.get('gap_ex', []):
+            continue
+        fg = sorted([f for f in uc['found'] if (lo is None or f.lower() > lo.lower()) and (hi is None or f.lower() < hi.lower())])
+        if fg:
+            lo = fg[-1]
+            sk = 'sh_' + gk
+            if sk not in uc.get('shrink', {}):
+                uc.setdefault('shrink', {})
+                uc['shrink'][sk] = probe_bool(uc_gap_exists(lo, hi), 'UCGS_' + gk)
+                save_state()
+            if uc['shrink'][sk] is not True:
+                if gk not in uc['gap_ex']:
+                    uc['gap_ex'].append(gk)
+                continue
+        tgt = (gk, lo, hi)
+        break
     if tgt is None:
         if all(g in uc['gap'] for g in [g[0] for g in UC_GAPS]):
             uc['done'] = True
