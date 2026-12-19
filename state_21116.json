@@ -1,5 +1,5 @@
 {
- "run_seq": 14,
+ "run_seq": 15,
  "gate": {
   "t": true,
   "f": false
@@ -511,17 +511,13 @@
      "done": true
     },
     "charset": "ascii",
-    "pos": 16,
-    "prefix": "inv_order_room_",
-    "bs": {
-     "lo": 72,
-     "hi": 94,
-     "hi_ok": true
-    },
-    "bs_pos": 16,
-    "name": null,
-    "verify": null,
-    "done": false,
+    "pos": 20,
+    "prefix": "inv_order_room_lock",
+    "bs": null,
+    "bs_pos": null,
+    "name": "inv_order_room_lock",
+    "verify": true,
+    "done": true,
     "fail": null
    },
    "cands2": {
@@ -537,7 +533,46 @@
     "inv_order_otp_token": false,
     "inv_bank_otp_verify": false
    },
-   "cand2_done": true
+   "cand2_done": true,
+   "tbl": "inv_order_room_lock",
+   "tbl_verify": true,
+   "direct": {
+    "http": 200,
+    "len": 362,
+    "md5": "3e615b4561",
+    "rt": 1090,
+    "sc": 1,
+    "nrows": 5,
+    "rowkeys": [
+     "status"
+    ]
+   },
+   "colc": {
+    "lo": 31,
+    "hi": 31,
+    "hi_ok": false,
+    "val": 31,
+    "done": true
+   },
+   "colkw": {
+    "password": false,
+    "passwd": false,
+    "pwd": false,
+    "salt": false,
+    "hash": false,
+    "token": false,
+    "secret": false,
+    "key": false,
+    "login": false,
+    "email": false,
+    "phone": false,
+    "idcard": false
+   },
+   "biz": {
+    "otp": true,
+    "code": true,
+    "user": false
+   }
   }
  }
 }
