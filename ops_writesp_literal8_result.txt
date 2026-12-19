@@ -1,0 +1,75 @@
+CLIENT cid=api_noble_app_backend secret_len=32
+TOKEN http=200 at_len=1909
+P pr1_pcb_34 n=1 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=82
+P pr1_pcb_19 n=2 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=82
+P pr1_pcb_11 n=3 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=82
+P pr1_pcb_7 n=4 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=81
+P pr1_pcb_5 n=5 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=81
+P pr2_pc_withDrawAmt n=6 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=106
+P pr2_pc_accOid n=7 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=101
+P pr2_pc_userId n=8 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=101
+P pr2_pc_ordOids n=9 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=102
+P pr2_pc_secret_cd n=10 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=104
+P pr2_pc_code n=11 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P pr2_pc_isRegBidOne n=12 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=106
+P pr2_pc_commissionT n=13 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=113
+P pr2_pct_1 n=14 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=81
+P pr2_pct_2 n=15 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=81
+P pr2_pct_4 n=16 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=81
+P pr2_pcb_34 n=17 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=82
+P pr2_pcb_19 n=18 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=82
+P pr2_pcb_11 n=19 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=82
+P pr2_pcb_7 n=20 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=81
+P pr2_pcb_5 n=21 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=81
+P pr2_pcb_6 n=22 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=81
+P pr1_x_ordOid n=23 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=101
+P pr1_x_orderOids n=24 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=104
+P pr1_x_orderOid n=25 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=103
+P pr1_x_withdrawO n=26 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=106
+P pr1_x_withdrawI n=27 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=105
+P pr1_x_code n=28 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=99
+P pr1_x_otp n=29 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=98
+P pr1_x_otpCode n=30 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=102
+P pr1_x_secret_cd n=31 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=104
+P pr1_x_amount n=32 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=101
+P pr1_x_acceptLan n=33 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=109
+P pr2_x_amount n=34 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=101
+P pr2_x_acceptLan n=35 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=109
+P oc_455008702_28 n=36 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=119
+P oc_471008759_38 n=37 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=129
+P oc_471008759_37 n=38 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=128
+P oc_471008759_37 n=39 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=128
+P oc_471008759_34 n=40 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+P onl_471008759_42 n=41 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=81
+P onl_471008759_28 n=42 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=81
+P onl_471008759_35 n=43 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=81
+P onl_471008759_31 n=44 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=81
+P onl_471008759_29 n=45 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=81
+P onl_471008759_30 n=46 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=81
+P opfx_471008759_31 n=47 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=131
+P opfx_471008759_21 n=48 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=121
+P ona_471008759_1_79 n=49 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=98
+P ona_471008759_1_102 n=50 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=99
+P ona_471008759_1_114 n=51 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=99
+P ona_471008759_1_120 n=52 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P ona_471008759_1_117 n=53 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P ona_471008759_1_115 n=54 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P ona_471008759_2_79 n=55 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=98
+P ona_471008759_2_102 n=56 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=99
+P ona_471008759_2_114 n=57 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P ona_471008759_2_108 n=58 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=99
+P ona_471008759_2_111 n=59 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=99
+P ona_471008759_2_112 n=60 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+BUDGET_STOP n=60 t=157
+SUMMARY_RUN_SEQ 10 n=60 slow=0 t=157
+GATE {"T": true, "F": false}
+PSWEEP {"done": true, "res": {"dbNobleHome|withdrawamt": true, "dbNobleHome|isregbidone": true, "dbNobleHome|ordoids": true, "dbNobleHome|secret_cd": true, "dbNobleCapital|withdrawamt": false, "dbNobleCapital|isregbidone": false, "dbNobleCapital|ordoids": false, "dbNobleCapital|secret_cd": false, "dbSPortal|withdrawamt": false, "dbSPortal|isregbidone": false, "dbSPortal|ordoids": false, "dbSPortal|secret_cd": false, "dbKsgCore|withdrawamt": false, "dbKsgCore|isregbidone": false, "dbKsgCore|ordoids": false, "dbKsgCore|secret_cd": false, "dbSsgConfig|withdrawamt": false, "dbSsgConfig|isregbidone": false, "dbSsgConfig|ordoids": false, "dbSsgConfig|secret_cd": false, "dbUniHRM|withdrawamt": false, "dbUniHRM|isregbidone": false, "dbUniHRM|ordoids": false, "dbUniHRM|secret_cd": true, "dbUniHrmConfig|withdrawamt": false, "dbUniHrmConfig|isregbidone": false, "dbUniHrmConfig|ordoids": false, "dbUniHrmConfig|secret_cd": false, "dbUniAdmin|withdrawamt": false, "dbUniAdmin|isregbidone": false, "dbUniAdmin|ordoids": false, "dbUniAdmin|secret_cd": false, "dbUserManager|withdrawamt": false, "dbUserManager|isregbidone": false, "dbUserManager|ordoids": false, "dbUserManager|secret_cd": false}}
+HITS {"dbNobleHome|withdrawamt": {"db": "dbNobleHome", "kw": "withdrawamt", "oids": [308248203, 324248260], "done": true}, "dbNobleHome|isregbidone": {"db": "dbNobleHome", "kw": "isregbidone", "oids": [455008702, 471008759], "done": true}, "dbNobleHome|ordoids": {"db": "dbNobleHome", "kw": "ordoids", "oids": [308248203], "done": true, "same_oid": 308248203}, "dbNobleHome|secret_cd": {"db": "dbNobleHome", "kw": "secret_cd", "oids": [296388125, 706817580], "done": true}, "dbUniHRM|secret_cd": {"db": "dbUniHRM", "kw": "secret_cd", "oids": [394536539], "done": true}}
+OBJS {"dbNobleHome|308248203": {"db": "dbNobleHome", "oid": 308248203, "kw": "withdrawamt", "src": "param", "kind": "procedures", "type": {"procedures": true, "views": false, "triggers": false}, "onode": {"len": 34, "pos": 33, "prefix": "sp_app_order_capital_with_draw_set", "name": "sp_app_order_capital_with_draw_set", "verify": true, "done": true}, "pcand_i": 16, "pcands_done": false, "pnames": ["@withDrawAmt", "@withdrawAmt", "@ordOids", "@accOid", "@userId", "@acceptLanguage"], "pcnt": {"1": true, "2": true, "4": true}, "pdone": false, "pnode": {"len": null, "pos": null, "prefix": null, "name": null, "verify": null, "done": null, "after": null}, "defkw": {"insert": false, "update": false, "status": false, "acc": true, "commission": false, "confirm": false, "verify": true, "withdraw": true, "secret": false, "code": false, "user": true, "amount": false}, "dtried": [], "dp": {"len": null, "pos": 1, "raw": "", "done": false, "started": false}, "npref": 0, "done": false, "dp_done": true, "ocand": [], "pcnt_bs": {"lo": 4, "hi": 5}, "pcount": 5, "pcnt_bs_done": true, "xpc": {"i": 11, "res": {"@ordOid": false, "@orderOids": false, "@orderOid": false, "@withdrawOid": false, "@withdrawId": false, "@code": false, "@otp": false, "@otpCode": false, "@secret_cd": false, "@amount": false, "@acceptLanguage": true}}}, "dbNobleHome|324248260": {"db": "dbNobleHome", "oid": 324248260, "kw": "withdrawamt", "src": "param", "kind": "procedures", "type": {"procedures": true}, "onode": {"len": 37, "pos": 1, "prefix": "sp_app_order_capital_with_draw_verify", "name": "sp_app_order_capital_with_draw_verify", "verify": true, "done": true}, "pcand_i": 8, "pcands_done": false, "pnames": ["@withDrawAmt", "@accOid", "@userId", "@ordOids", "@code", "@acceptLanguage"], "pcnt": {"1": true, "2": true, "4": true}, "pdone": false, "pnode": {"len": null, "pos": null, "prefix": null, "name": null, "verify": null, "done": null, "after": null}, "defkw": {"insert": true, "update": true, "status": false, "acc": true, "commission": false, "confirm": false, "verify": true, "withdraw": true, "secret": false, "code": true, "user": true, "amount": true}, "dtried": [], "dp": {"len": null, "pos": 1, "raw": "", "done": false, "started": false}, "npref": 0, "done": false, "dp_done": true, "ocand": [], "pfxq": ["sp_app_order_capital_with_draw_", "sp_app_order_capital_"], "pcnt_bs": {"lo": 5, "hi": 6}, "pcount": 6, "pcnt_bs_done": true, "xpc": {"i": 2, "res": {"@amount": false, "@acceptLanguage": true}}}, "dbNobleHome|455008702": {"db": "dbNobleHome", "oid": 455008702, "kw": "isregbidone", "src": "param", "kind": "procedures", "type": {"procedures": true}, "onode": {"len": 28, "pos": 13, "prefix": "sp_app_auction_with_draw_set", "name": "sp_app_auction_with_draw_set", "verify": true, "done": true}, "pcand_i": 0, "pcands_done": false, "pnames": [], "pcnt": {}, "pdone": false, "pnode": {"len": null, "pos": null, "prefix": null, "name": null, "verify": null, "done": null, "after": null}, "defkw": {"insert": false, "update": true, "status": false, "acc": true, "commission": false, "confirm": false, "verify": true, "withdraw": true, "secret": false, "code": false, "user": true, "amount": false}, "dtried": [], "dp": {"len": null, "pos": 1, "raw": "", "done": false, "started": false}, "npref": 0, "done": false, "dp_done": true, "ocand": [], "pfxq": []}, "dbNobleHome|471008759": {"db": "dbNobleHome", "oid": 471008759, "kw": "isregbidone", "src": "param", "kind": "procedures", "type": {"procedures": true}, "onode": {"len": 31, "pos": 2, "prefix": "s", "name": null, "verify": null, "done": false}, "pcand_i": 0, "pcands_done": false, "pnames": [], "pcnt": {}, "pdone": false, "pnode": {"len": null, "pos": null, "prefix": null, "name": null, "verify": null, "done": null, "after": null}, "defkw": {"insert": true, "update": true, "status": true, "acc": true, "commission": false, "confirm": false, "verify": true, "withdraw": true, "secret": false, "code": true, "user": true, "amount": true}, "dtried": [], "dp": {"len": null, "pos": 1, "raw": "", "done": false, "started": false}, "npref": 0, "done": false, "dp_done": true, "ocand": [], "pfxq": []}, "dbNobleHome|296388125": {"db": "dbNobleHome", "oid": 296388125, "kw": "secret_cd", "src": "param", "kind": "procedures", "type": {"procedures": true}, "onode": {"len": null, "pos": 1, "prefix": "", "name": null, "verify": null, "done": false}, "pcand_i": 0, "pcands_done": false, "pnames": [], "pcnt": {}, "pdone": false, "pnode": {"len": null, "pos": null, "prefix": null, "name": null, "verify": null, "done": null, "after": null}, "defkw": {"insert": true, "update": true, "status": false, "acc": true, "commission": false, "confirm": false, "verify": true, "withdraw": false, "secret": true, "code": true, "user": true, "amount": true}, "dtried": [], "dp": {"len": null, "pos": 1, "raw": "", "done": false, "started": false}, "npref": 0, "done": false, "dp_done": true, "ocand": ["sp_app_order_capital_with_draw_confirm", "sp_app_order_capital_with_draw_verify", "sp_app_order_capital_with_draw_update", "sp_app_order_capital_with_draw_set"], "pfxq": ["sp_app_order_capital_with_draw_", "sp_app_order_capital_"]}, "dbNobleHome|706817580": {"db": "dbNobleHome", "oid": 706817580, "kw": "secret_cd", "src": "param", "kind": "procedures", "type": {"procedures": true}, "onode": {"len": null, "pos": 1, "prefix": "", "name": null, "verify": null, "done": false}, "pcand_i": 0, "pcands_done": false, "pnames": [], "pcnt": {}, "pdone": false, "pnode": {"len": null, "pos": null, "prefix": null, "name": null, "verify": null, "done": null, "after": null}, "defkw": {"insert": false, "update": true, "status": false, "acc": true, "commission": false, "confirm": true, "verify": true, "withdraw": false, "secret": true, "code": true, "user": true, "amount": false}, "dtried": [], "dp": {"len": null, "pos": 1, "raw": "", "done": false, "started": false}, "npref": 0, "done": false, "dp_done": true, "ocand": ["sp_app_order_capital_with_draw_confirm", "sp_app_order_capital_with_draw_verify", "sp_app_order_capital_with_draw_update", "sp_app_order_capital_with_draw_set"], "pfxq": ["sp_app_order_capital_with_draw_", "sp_app_order_capital_"]}, "dbUniHRM|394536539": {"db": "dbUniHRM", "oid": 394536539, "kw": "secret_cd", "src": "param", "kind": "procedures", "type": {"procedures": true}, "onode": {"len": null, "pos": 1, "prefix": "", "name": null, "verify": null, "done": false}, "pcand_i": 0, "pcands_done": false, "pnames": [], "pcnt": {}, "pdone": false, "pnode": {"len": null, "pos": null, "prefix": null, "name": null, "verify": null, "done": null, "after": null}, "defkw": {"insert": false, "update": true, "status": false, "acc": false, "commission": false, "confirm": false, "verify": true, "withdraw": false, "secret": true, "code": true, "user": true, "amount": false}, "dtried": [], "dp": {"len": null, "pos": 1, "raw": "", "done": false, "started": false}, "npref": 0, "done": false, "dp_done": true, "ocand": ["sp_app_order_capital_with_draw_verify", "sp_app_order_capital_with_draw_confirm"], "pfxq": ["sp_app_", "sp_app_order_capital_with_draw_"]}}
+SQS {"done": true, "res": {}}
+SQHITS {}
+SQOBJS {}
+ERR500_N 0
+FINISHED False
+STATE_JSON {"run_seq": 10, "ok": true, "n": 60, "slow": 0, "t": 157, "finished": false}
+DONE
