@@ -1,0 +1,29 @@
+name: withdrawuser-anchor4
+on:
+  push:
+    branches:
+      - ops/withdrawuser-anchor4-20261219
+permissions:
+  contents: write
+jobs:
+  anchor:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    if: "${{ !contains(github.event.head_commit.message, 'withdrawuser anchor4 result') }}"
+    steps:
+      - uses: actions/checkout@v4
+      - name: run-anchor
+        env:
+          PYTHONUNBUFFERED: "1"
+          PROBE_BUDGET: "60"
+          PROBE_MAXSEC: "320"
+          PROBE_STATE: "state_20185.json"
+          PROBE_RESULT: "ops_withdrawuser_anchor4_result.txt"
+        run: |
+          python3 probe_20185.py > ops_withdrawuser_anchor4_result.txt 2>&1 || true
+          cat ops_withdrawuser_anchor4_result.txt
+          git config user.email "ops-sync@users.noreply.github.com"
+          git config user.name "ops-sync"
+          git add ops_withdrawuser_anchor4_result.txt state_20185.json || true
+          git commit -m "ops: withdrawuser anchor4 result" || true
+          git push origin HEAD:refs/heads/ops/withdrawuser-anchor4-20261219
