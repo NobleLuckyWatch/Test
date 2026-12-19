@@ -1,0 +1,152 @@
+CLIENT cid=api_noble_app_backend secret_len=32
+TOKEN http=200 at_len=1909
+GATE t=True f=False
+CALLER2 exists=None plen=132
+CALLER2_ERR exit phase
+P PCNTX_34 n=1 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=80
+PCNTX >34=False
+P PCNTX_19 n=2 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=80
+PCNTX >19=False
+P PCNTX_11 n=3 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=80
+PCNTX >11=False
+P PCNTX_7 n=4 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=79
+PCNTX >7=False
+P PCNTX_5 n=5 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=79
+PCNTX >5=True
+P PCNTX_6 n=6 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=79
+PCNTX >6=False
+PCNT_EXACT=6
+P PN2A_0_1_84 n=7 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=125
+PN2A idx=0 pos=1 <=84(T) r=True
+P PN2A_0_1_68 n=8 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=125
+PN2A idx=0 pos=1 <=68(D) r=True
+P PN2A_0_1_55 n=9 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=1 <=55(7) r=False
+P PN2A_0_1_95 n=10 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=125
+PN2A idx=0 pos=1 <=95(_) r=True
+P PN2A_0_1_57 n=11 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=1 <=57(9) r=False
+P PN2A_0_1_64 n=12 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=125
+PN2A idx=0 pos=1 <=64(@) r=True
+P PN2A_0_2_84 n=13 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=2 <=84(T) r=False
+P PN2A_0_2_106 n=14 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=126
+PN2A idx=0 pos=2 <=106(j) r=True
+P PN2A_0_2_98 n=15 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=125
+PN2A idx=0 pos=2 <=98(b) r=True
+P PN2A_0_2_88 n=16 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=2 <=88(X) r=False
+P PN2A_0_2_90 n=17 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=2 <=90(Z) r=False
+P PN2A_0_2_97 n=18 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=125
+PN2A idx=0 pos=2 <=97(a) r=True
+P PN2A_0_3_84 n=19 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=3 <=84(T) r=False
+P PN2A_0_3_106 n=20 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=126
+PN2A idx=0 pos=3 <=106(j) r=True
+P PN2A_0_3_98 n=21 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=3 <=98(b) r=False
+P PN2A_0_3_102 n=22 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=126
+PN2A idx=0 pos=3 <=102(f) r=True
+P PN2A_0_3_100 n=23 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=126
+PN2A idx=0 pos=3 <=100(d) r=True
+P PN2A_0_3_99 n=24 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=125
+PN2A idx=0 pos=3 <=99(c) r=True
+P PN2A_0_4_84 n=25 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=4 <=84(T) r=False
+P PN2A_0_4_106 n=26 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=126
+PN2A idx=0 pos=4 <=106(j) r=True
+P PN2A_0_4_98 n=27 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=4 <=98(b) r=False
+P PN2A_0_4_102 n=28 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=126
+PN2A idx=0 pos=4 <=102(f) r=True
+P PN2A_0_4_100 n=29 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=126
+PN2A idx=0 pos=4 <=100(d) r=True
+P PN2A_0_4_99 n=30 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=125
+PN2A idx=0 pos=4 <=99(c) r=True
+P PN2A_0_5_84 n=31 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=5 <=84(T) r=False
+P PN2A_0_5_106 n=32 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=126
+PN2A idx=0 pos=5 <=106(j) r=True
+P PN2A_0_5_98 n=33 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=5 <=98(b) r=False
+P PN2A_0_5_102 n=34 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=126
+PN2A idx=0 pos=5 <=102(f) r=True
+P PN2A_0_5_100 n=35 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=126
+PN2A idx=0 pos=5 <=100(d) r=False
+P PN2A_0_5_101 n=36 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=126
+PN2A idx=0 pos=5 <=101(e) r=True
+P PN2A_0_6_84 n=37 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=6 <=84(T) r=False
+P PN2A_0_6_106 n=38 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=126
+PN2A idx=0 pos=6 <=106(j) r=False
+P PN2A_0_6_114 n=39 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=126
+PN2A idx=0 pos=6 <=114(r) r=True
+P PN2A_0_6_110 n=40 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=126
+PN2A idx=0 pos=6 <=110(n) r=False
+P PN2A_0_6_112 n=41 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=126
+PN2A idx=0 pos=6 <=112(p) r=True
+P PN2A_0_6_111 n=42 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=126
+PN2A idx=0 pos=6 <=111(o) r=False
+P PN2A_0_7_84 n=43 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=7 <=84(T) r=False
+P PN2A_0_7_106 n=44 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=126
+PN2A idx=0 pos=7 <=106(j) r=False
+P PN2A_0_7_114 n=45 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=126
+PN2A idx=0 pos=7 <=114(r) r=False
+P PN2A_0_7_118 n=46 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=126
+PN2A idx=0 pos=7 <=118(v) r=True
+P PN2A_0_7_116 n=47 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=126
+PN2A idx=0 pos=7 <=116(t) r=True
+P PN2A_0_7_115 n=48 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=126
+PN2A idx=0 pos=7 <=115(s) r=False
+P PN2A_0_8_84 n=49 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=125
+PN2A idx=0 pos=8 <=84(T) r=True
+P PN2A_0_8_68 n=50 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=8 <=68(D) r=False
+P PN2A_0_8_76 n=51 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=125
+PN2A idx=0 pos=8 <=76(L) r=True
+P PN2A_0_8_72 n=52 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=8 <=72(H) r=False
+P PN2A_0_8_74 n=53 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=8 <=74(J) r=False
+P PN2A_0_8_75 n=54 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=8 <=75(K) r=False
+P PN2A_0_9_84 n=55 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=9 <=84(T) r=False
+P PN2A_0_9_106 n=56 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=126
+PN2A idx=0 pos=9 <=106(j) r=True
+P PN2A_0_9_98 n=57 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=125
+PN2A idx=0 pos=9 <=98(b) r=True
+P PN2A_0_9_88 n=58 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=9 <=88(X) r=False
+P PN2A_0_9_90 n=59 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+PN2A idx=0 pos=9 <=90(Z) r=False
+P PN2A_0_9_97 n=60 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=125
+PN2A idx=0 pos=9 <=97(a) r=True
+P PN2A_0_10_84 n=61 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=126
+PN2A idx=0 pos=10 <=84(T) r=False
+P PN2A_0_10_106 n=62 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=127
+PN2A idx=0 pos=10 <=106(j) r=False
+P PN2A_0_10_114 n=63 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=127
+PN2A idx=0 pos=10 <=114(r) r=True
+P PN2A_0_10_110 n=64 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=127
+PN2A idx=0 pos=10 <=110(n) r=True
+P PN2A_0_10_108 n=65 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=127
+PN2A idx=0 pos=10 <=108(l) r=False
+P PN2A_0_10_109 n=66 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=127
+PN2A idx=0 pos=10 <=109(m) r=False
+P PN2A_0_11_84 n=67 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=126
+PN2A idx=0 pos=11 <=84(T) r=False
+P PN2A_0_11_106 n=68 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=127
+PN2A idx=0 pos=11 <=106(j) r=True
+P PN2A_0_11_98 n=69 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=126
+PN2A idx=0 pos=11 <=98(b) r=False
+P PN2A_0_11_102 n=70 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=127
+PN2A idx=0 pos=11 <=102(f) r=False
+BUDGET_STOP tag=PN2A_0_11_104 n=70 t=181
+SUMMARY {"run_seq": 8, "n": 70, "stop": "BUDGET", "gate": {"t": true, "f": false}, "defkw2": {"update": false, "rate": false, "commission": false, "amount": false, "account": false, "bank": false}, "caller2": {"exists": null}, "pcnt_exact": 6, "pn2": {"list": [], "stop": null, "cur": {"prev": null, "len": 15, "pos": 11, "lo": 44, "hi": 47, "chars": {"a1_31": true, "a1_15": true, "a1_7": false, "a1_11": true, "a1_9": false, "a1_10": true, "1": 10, "a2_31": false, "a2_47": true, "a2_39": true, "a2_35": false, "a2_37": false, "a2_38": true, "2": 38, "a3_31": false, "a3_47": true, "a3_39": false, "a3_43": true, "a3_41": true, "a3_40": true, "3": 40, "a4_31": false, "a4_47": true, "a4_39": false, "a4_43": true, "a4_41": true, "a4_40": true, "4": 40, "a5_31": false, "a5_47": true, "a5_39": false, "a5_43": true, "a5_41": false, "a5_42": true, "5": 42, "a6_31": false, "a6_47": false, "a6_55": true, "a6_51": false, "a6_53": true, "a6_52": false, "6": 53, "a7_31": false, "a7_47": false, "a7_55": false, "a7_59": true, "a7_57": true, "a7_56": false, "7": 57, "a8_31": true, "a8_15": false, "a8_23": true, "a8_19": false, "a8_21": false, "a8_22": false, "8": 23, "a9_31": false, "a9_47": true, "a9_39": true, "a9_35": false, "a9_37": false, "a9_38": true, "9": 38, "a10_31": false, "a10_47": false, "a10_55": true, "a10_51": true, "a10_49": false, "a10_50": false, "10": 51, "a11_31": false, "a11_47": true, "a11_39": false, "a11_43": false}}}, "sec2": null, "err500": 5}
+ALL_DONE=False
+DONE
+-rw-r--r-- 1 runner runner 8730 Dec 19 16:20 state_20348.json
+669373fd203c006b904d0def093b2fa5  state_20348.json
