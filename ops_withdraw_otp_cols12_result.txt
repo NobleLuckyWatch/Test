@@ -1,0 +1,105 @@
+CLIENT cid=api_noble_app_backend secret_len=32
+TOKEN http=200 at_len=1911
+P OCC_eCapital_userotp n=1 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=75
+OCH_CAND dbNobleCapital user_otp=False
+P OCC_eCapital_userotp n=2 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=74
+OCH_CAND dbNobleCapital userotp=False
+P OCC_eCapital_otpcode n=3 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=75
+OCH_CAND dbNobleCapital otp_code=False
+P OCC_eCapital_otpcode n=4 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=74
+OCH_CAND dbNobleCapital otpcode=False
+P OCC_eCapital_userotpcod n=5 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=80
+OCH_CAND dbNobleCapital user_otp_code=False
+P OCC_eCapital_otpverify n=6 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=77
+OCH_CAND dbNobleCapital otp_verify=False
+P OCC_eCapital_userdevice n=7 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=77
+OCH_CAND dbNobleCapital userdevice=False
+P OCC_eCapital_userdevice n=8 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=78
+OCH_CAND dbNobleCapital user_device=False
+P OCC_eCapital_otpcodes n=9 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=76
+OCH_CAND dbNobleCapital otp_codes=False
+P OCC_eCapital_userotps n=10 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=76
+OCH_CAND dbNobleCapital user_otps=False
+P OCO_eCapital_1073741823 n=11 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=111
+P OCO_eCapital_536870911 n=12 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P OCO_eCapital_268435455 n=13 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P OCO_eCapital_402653183 n=14 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P OCO_eCapital_469762047 n=15 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P OCO_eCapital_436207615 n=16 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P OCO_eCapital_419430399 n=17 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P OCO_eCapital_427819007 n=18 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P OCO_eCapital_432013311 n=19 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P OCO_eCapital_434110463 n=20 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P OCO_eCapital_435159039 n=21 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P OCO_eCapital_434634751 n=22 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P OCO_eCapital_434896895 n=23 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P OCO_eCapital_434765823 n=24 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P OCO_eCapital_434831359 n=25 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P OCO_eCapital_434798591 n=26 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P OCO_eCapital_434814975 n=27 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P OCO_eCapital_434823167 n=28 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P OCO_eCapital_434819071 n=29 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P OCO_eCapital_434817023 n=30 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P OCO_eCapital_434815999 n=31 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P OCO_eCapital_434816511 n=32 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P OCO_eCapital_434816767 n=33 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P OCO_eCapital_434816639 n=34 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P OCO_eCapital_434816575 n=35 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P OCO_eCapital_434816607 n=36 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P OCO_eCapital_434816623 n=37 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P OCO_eCapital_434816615 n=38 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P OCO_eCapital_434816611 n=39 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P OCO_eCapital_434816609 n=40 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P OCO_eCapital_434816610 n=41 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+OCH_OID dbNobleCapital=434816611
+P OCM_eCapital n=42 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=78
+OCH_MEMBER dbNobleCapital oid=434816611 is_tbl=True
+P OCHNeCapitalLH64 n=43 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=81
+P OCHNeCapitalL32 n=44 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=81
+P OCHNeCapitalL16 n=45 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=81
+P OCHNeCapitalL24 n=46 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=81
+P OCHNeCapitalL20 n=47 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=81
+P OCHNeCapitalL18 n=48 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=81
+P OCHNeCapitalL19 n=49 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=81
+OCHNeCapital_LEN=19
+P OCHNeCapitalC1H n=50 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P OCHNeCapitalC1_47 n=51 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=98
+P OCHNeCapitalC1_71 n=52 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=99
+P OCHNeCapitalC1_83 n=53 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P OCHNeCapitalC1_77 n=54 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P OCHNeCapitalC1_74 n=55 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P OCHNeCapitalC1_73 n=56 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P OCHNeCapitalC1_72 n=57 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=99
+OCHNeCapital_CH pos=1 ch='i' prefix=i
+P OCHNeCapitalC2H n=58 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P OCHNeCapitalC2_47 n=59 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=98
+P OCHNeCapitalC2_71 n=60 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=99
+P OCHNeCapitalC2_83 n=61 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P OCHNeCapitalC2_77 n=62 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=99
+P OCHNeCapitalC2_80 n=63 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P OCHNeCapitalC2_79 n=64 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P OCHNeCapitalC2_78 n=65 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+OCHNeCapital_CH pos=2 ch='n' prefix=in
+P OCHNeCapitalC3H n=66 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P OCHNeCapitalC3_47 n=67 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=98
+P OCHNeCapitalC3_71 n=68 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=99
+P OCHNeCapitalC3_83 n=69 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=99
+P OCHNeCapitalC3_89 n=70 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P OCHNeCapitalC3_86 n=71 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P OCHNeCapitalC3_85 n=72 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=99
+OCHNeCapital_CH pos=3 ch='v' prefix=inv
+P OCHNeCapitalC4H n=73 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P OCHNeCapitalC4_47 n=74 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=98
+P OCHNeCapitalC4_71 n=75 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=99
+P OCHNeCapitalC4_59 n=76 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=98
+P OCHNeCapitalC4_65 n=77 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=98
+P OCHNeCapitalC4_62 n=78 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=98
+P OCHNeCapitalC4_64 n=79 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=98
+P OCHNeCapitalC4_63 n=80 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=98
+OCHNeCapital_CH pos=4 ch='_' prefix=inv_
+BUDGET_STOP tag=OCHNeCapitalC5H n=80 t=230
+STOPRUN BUDGET
+OCH_SUMMARY {"otp_hosts": {"dbNobleCapital": {"cand_hits": [], "oid": 434816611, "oid_done": true, "member": {"is_tbl": true}, "tbl": null, "tbl_verify": null, "name_pos": 5, "name_prefix": "inv_", "direct": null, "colc": null, "colkw_hits": [], "biz_hits": [], "biz_cols": {}, "done": null, "note": null, "namefail": null}}, "err500": 0}
+SUMMARY {"run_seq": 13, "probes": 80, "sec": 230, "gate": {"t": true, "f": false}, "lw_verified": ["created", "oid", "status", "updated", "userid", "withdraw_amt", "created_by", "updated_by"], "lw_done": true, "lw_queue": [], "kw_hits": ["otp", "sms", "verify", "code"], "kw_tbls": {"otp": "UserDevice", "sms": "bank_loan_template_notify"}, "tblkw_hits": ["sms", "session", "challenge", "code"], "tblkw_tbls": {}, "tables": {"UserDevice": {"direct": {"http": 200, "len": 352, "md5": "6f834d6935", "rt": 30845, "sc": 1, "nrows": 5, "rowkeys": ["status"]}, "colc": {"lo": 17, "hi": 17, "hi_ok": true, "done": true, "val": 17}, "colkw_hits": ["token"]}, "bank_loan_template_notify": {"direct": {"http": 200, "len": 361, "md5": "772a56bef1", "rt": 12, "sc": 1, "nrows": 5, "rowkeys": ["status"]}, "colc": {"lo": 19, "hi": 19, "hi_ok": true, "done": true, "val": 19}, "colkw_hits": ["email"]}}, "ud_extra": {"UserDevice": {"rowkeys": [], "colc": {"lo": 17, "hi": 17, "hi_ok": true, "done": true, "val": 17}, "biz_hits": ["user", "userid", "device", "otp", "date", "created", "token"], "cand_hits": ["userid", "etokenotp"], "verified": ["userid", "etokenotp", "devicename"], "notnull": {}, "ex": {"user": {"name": "userid", "verify": true, "done": true, "pos": 1, "prefix": ""}, "userid": {"name": "userid", "verify": true, "done": true, "pos": 5, "prefix": "user"}, "otp": {"name": "etokenotp", "verify": true, "done": true, "pos": 4, "prefix": "eto"}, "device": {"name": "devicename", "verify": true, "done": true, "pos": 8, "prefix": "deviceN"}, "token": {"name": "etokenotp", "verify": true, "done": true, "pos": 1, "prefix": ""}, "created": {"name": null, "verify": null, "done": false, "pos": 2, "prefix": "c"}}}}, "otp_row": {"notnull": false, "user_row": false, "done": true}, "ud_quick": {"devicename": true}, "ud_paused": true, "otherdb": {"dbNobleCapital": {"otp": true, "verification": false}, "dbSPortal": {"otp": false, "verification": false}, "dbKsgCore": {"otp": true, "verification": false}, "dbSsgConfig": {"otp": false, "verification": false}, "dbUniHRM": {"otp": true, "verification": false}, "dbUniHrmConfig": {"otp": true, "verification": false}, "dbUniAdmin": {"otp": false, "verification": false}, "dbUserManager": {"otp": false, "verification": false}}, "err500": 0}
+ALL_DONE=True
+DONE

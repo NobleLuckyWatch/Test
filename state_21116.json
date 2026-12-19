@@ -1,5 +1,5 @@
 {
- "run_seq": 12,
+ "run_seq": 13,
  "gate": {
   "t": true,
   "f": false
@@ -476,5 +476,54 @@
  },
  "ud_quick": {
   "devicename": true
+ },
+ "otp_hosts": {
+  "dbNobleCapital": {
+   "cands": {
+    "user_otp": false,
+    "userotp": false,
+    "otp_code": false,
+    "otpcode": false,
+    "user_otp_code": false,
+    "otp_verify": false,
+    "userdevice": false,
+    "user_device": false,
+    "otp_codes": false,
+    "user_otps": false
+   },
+   "cand_done": true,
+   "oid": {
+    "lo": 434816611,
+    "hi": 434816611,
+    "hi_ok": false,
+    "val": 434816611,
+    "done": true
+   },
+   "member": {
+    "is_tbl": true
+   },
+   "ex": {
+    "len": {
+     "lo": 19,
+     "hi": 19,
+     "hi_ok": true,
+     "val": 19,
+     "done": true
+    },
+    "charset": "ascii",
+    "pos": 5,
+    "prefix": "inv_",
+    "bs": {
+     "lo": 0,
+     "hi": 94,
+     "hi_ok": false
+    },
+    "bs_pos": 5,
+    "name": null,
+    "verify": null,
+    "done": false,
+    "fail": null
+   }
+  }
  }
 }
