@@ -1,0 +1,384 @@
+{
+ "run_seq": 1,
+ "gate": {
+  "t": "T",
+  "f": "F"
+ },
+ "err500": [
+  {
+   "tag": "bk_pdn_nn",
+   "run": 1,
+   "http": 500,
+   "len": 0,
+   "md5": "d41d8cd98f"
+  }
+ ],
+ "err_run": [
+  {
+   "run": 1,
+   "reason": "BUDGET",
+   "n": 80
+  },
+  {
+   "run": 1,
+   "reason": "BUDGET",
+   "n": 80
+  }
+ ],
+ "ssis": {
+  "hit": "T",
+  "cmd_nn": "T",
+  "db_nn": "F",
+  "sn_verify": null,
+  "sn_name": null,
+  "cmd_len": {
+   "lo": 98,
+   "hi": 98,
+   "val": 98,
+   "done": true,
+   "err": false
+  },
+  "cmd_pref": {
+   "prefix": "/Server \"$(E",
+   "c_pos": 13,
+   "c_lo": 68,
+   "c_hi": 97,
+   "done": false,
+   "cap": 98,
+   "err": false,
+   "target": 98
+  },
+  "sn_len": {
+   "lo": 9,
+   "hi": 9,
+   "val": 9,
+   "done": true,
+   "err": false
+  },
+  "sn_pref": {
+   "prefix": "Sub",
+   "c_pos": 4,
+   "c_lo": 68,
+   "c_hi": 126,
+   "done": false,
+   "cap": 33,
+   "err": false,
+   "target": 9
+  },
+  "db_len": {
+   "lo": 1,
+   "hi": 64,
+   "val": null,
+   "done": false,
+   "err": false
+  },
+  "db_pref": {
+   "prefix": "",
+   "c_pos": 0,
+   "c_lo": 9,
+   "c_hi": 126,
+   "done": false,
+   "cap": 8,
+   "err": false
+  },
+  "cmd_hypo": {
+   "srv_prefix": "T",
+   "srv_sp": "T",
+   "srv_localhost": "F",
+   "srv_dot": "F",
+   "srv_paren": "F",
+   "srv_bs": "T",
+   "srv_127": "F",
+   "srv_10": "F",
+   "kw_password": "F",
+   "kw_secret": "F",
+   "kw_user": "F",
+   "kw_datasource": "F",
+   "kw_provider": "F",
+   "kw_sql": "T",
+   "kw_dts": "F",
+   "kw_file": "F",
+   "kw_package": "T",
+   "kw_cdrive": "F",
+   "kw_bslash": "T",
+   "kw_dtsx": "F",
+   "kw_ispac": "F",
+   "kw_localhost": "F"
+  }
+ },
+ "pkg": {
+  "hit": "T",
+  "desc_nn": "T",
+  "name_verify": null,
+  "name": null,
+  "name_len": {
+   "lo": 1,
+   "hi": 64,
+   "val": null,
+   "done": false,
+   "err": false
+  },
+  "name_pref": {
+   "prefix": "",
+   "c_pos": 0,
+   "c_lo": 9,
+   "c_hi": 126,
+   "done": false,
+   "cap": 40,
+   "err": false
+  },
+  "desc_len": {
+   "lo": 1,
+   "hi": 256,
+   "val": null,
+   "done": false,
+   "err": false
+  },
+  "desc_pref": {
+   "prefix": "",
+   "c_pos": 0,
+   "c_lo": 9,
+   "c_hi": 126,
+   "done": false,
+   "cap": 24,
+   "err": false
+  },
+  "kw": {
+   "bank": "F",
+   "core": "F",
+   "pay": "F",
+   "transfer": "F",
+   "salary": "F",
+   "account": "F",
+   "erp": "F",
+   "noble": "F",
+   "customer": "F",
+   "hr": "F"
+  }
+ },
+ "mail": {
+  "profile": "T",
+  "account": "T",
+  "server": "T",
+  "prof_desc_nn": null,
+  "prof_name_len": {
+   "lo": 1,
+   "hi": 64,
+   "val": null,
+   "done": false,
+   "err": false
+  },
+  "prof_name_pref": {
+   "prefix": "",
+   "c_pos": 0,
+   "c_lo": 9,
+   "c_hi": 126,
+   "done": false,
+   "cap": 24,
+   "err": false
+  },
+  "prof_name_verify": null,
+  "prof_name": null,
+  "acc_name_len": {
+   "lo": 1,
+   "hi": 64,
+   "val": null,
+   "done": false,
+   "err": false
+  },
+  "acc_name_pref": {
+   "prefix": "",
+   "c_pos": 0,
+   "c_lo": 9,
+   "c_hi": 126,
+   "done": false,
+   "cap": 24,
+   "err": false
+  },
+  "acc_name_verify": null,
+  "acc_name": null,
+  "srv_name_len": {
+   "lo": 1,
+   "hi": 64,
+   "val": null,
+   "done": false,
+   "err": false
+  },
+  "srv_name_pref": {
+   "prefix": "",
+   "c_pos": 0,
+   "c_lo": 9,
+   "c_hi": 126,
+   "done": false,
+   "cap": 24,
+   "err": false
+  },
+  "srv_name_verify": null,
+  "srv_name": null,
+  "prof_desc_len": {
+   "lo": 1,
+   "hi": 64,
+   "val": null,
+   "done": false,
+   "err": false
+  },
+  "acc_email_len": {
+   "lo": 1,
+   "hi": 64,
+   "val": null,
+   "done": false,
+   "err": false
+  },
+  "acc_disp_len": {
+   "lo": 1,
+   "hi": 64,
+   "val": null,
+   "done": false,
+   "err": false
+  },
+  "srv_type_len": {
+   "lo": 1,
+   "hi": 64,
+   "val": null,
+   "done": false,
+   "err": false
+  },
+  "srv_server_len": {
+   "lo": 1,
+   "hi": 64,
+   "val": null,
+   "done": false,
+   "err": false
+  },
+  "srv_user_len": {
+   "lo": 1,
+   "hi": 64,
+   "val": null,
+   "done": false,
+   "err": false
+  },
+  "prof_desc_pref": {
+   "prefix": "",
+   "c_pos": 0,
+   "c_lo": 9,
+   "c_hi": 126,
+   "done": false,
+   "cap": 16,
+   "err": false
+  },
+  "acc_email_pref": {
+   "prefix": "",
+   "c_pos": 0,
+   "c_lo": 9,
+   "c_hi": 126,
+   "done": false,
+   "cap": 16,
+   "err": false
+  },
+  "acc_disp_pref": {
+   "prefix": "",
+   "c_pos": 0,
+   "c_lo": 9,
+   "c_hi": 126,
+   "done": false,
+   "cap": 16,
+   "err": false
+  },
+  "srv_type_pref": {
+   "prefix": "",
+   "c_pos": 0,
+   "c_lo": 9,
+   "c_hi": 126,
+   "done": false,
+   "cap": 16,
+   "err": false
+  },
+  "srv_server_pref": {
+   "prefix": "",
+   "c_pos": 0,
+   "c_lo": 9,
+   "c_hi": 126,
+   "done": false,
+   "cap": 16,
+   "err": false
+  },
+  "srv_user_pref": {
+   "prefix": "",
+   "c_pos": 0,
+   "c_lo": 9,
+   "c_hi": 126,
+   "done": false,
+   "cap": 16,
+   "err": false
+  }
+ },
+ "hist": {
+  "hit": "T",
+  "msg_nn": "T",
+  "msg_len": {
+   "lo": 1,
+   "hi": 512,
+   "val": null,
+   "done": false,
+   "err": false
+  },
+  "msg_pref": {
+   "prefix": "",
+   "c_pos": 0,
+   "c_lo": 9,
+   "c_hi": 126,
+   "done": false,
+   "cap": 80,
+   "err": false
+  },
+  "kw": {
+   "password": "F",
+   "secret": "F",
+   "denied": "F",
+   "failed": "T",
+   "backup": "T",
+   "error": "T",
+   "server": "T"
+  }
+ },
+ "bk": {
+  "hit": "T",
+  "pdn_nn": "ERR",
+  "db_verify": null,
+  "db_name": null,
+  "pdn_len": {
+   "lo": 1,
+   "hi": 256,
+   "val": null,
+   "done": false,
+   "err": false
+  },
+  "pdn_pref": {
+   "prefix": "",
+   "c_pos": 0,
+   "c_lo": 9,
+   "c_hi": 126,
+   "done": false,
+   "cap": 40,
+   "err": false
+  },
+  "db_len": {
+   "lo": 1,
+   "hi": 64,
+   "val": null,
+   "done": false,
+   "err": false
+  },
+  "db_pref": {
+   "prefix": "",
+   "c_pos": 0,
+   "c_lo": 9,
+   "c_hi": 126,
+   "done": false,
+   "cap": 40,
+   "err": false
+  },
+  "bmf_hit": null,
+  "pdn2_nn": null
+ }
+}
