@@ -1,0 +1,34 @@
+name: withdraw-otp-cols12
+on:
+  push:
+    branches: [ops/withdraw-otp-cols12-20261219]
+permissions:
+  contents: write
+jobs:
+  probe:
+    if: ${{ !contains(github.event.head_commit.message, 'result-20422') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: checkout
+        uses: actions/checkout@v4
+        with:
+          ref: ops/withdraw-otp-cols12-20261219
+      - name: run probe
+        env:
+          PROBE_STATE: state_21116.json
+          PROBE_RESULT: ops_withdraw_otp_cols12_result.txt
+          PROBE_BUDGET: "80"
+          PROBE_MAXSEC: "320"
+          UD_CAP: "30"
+          UD_CANDCAP: "12"
+        run: |
+          python3 probe_21116.py | tee "$PROBE_RESULT"
+      - name: commit result
+        if: always()
+        run: |
+          git config user.email "ci@noble"
+          git config user.name "ci"
+          git add -A state_21116.json ops_withdraw_otp_cols12_result.txt || true
+          git commit -m "result-20422 run13" || true
+          git push origin HEAD:refs/heads/ops/withdraw-otp-cols12-20261219
