@@ -1,3 +1,6 @@
 
 === run_seq=1 end ===
 {"run_seq": 1, "probes": 100, "stoprun": false, "ap": {"gt1": "T", "dist_gt1": "T", "len36": "T", "chars_n": 22, "oid_sha8": null, "verify_eq": null, "verify_assoc": null, "resolved": false}, "wamt": {"gate": null, "lo": null, "hi": null, "resolved": false, "val_digits": null, "eq_cand": null}, "prof": {}}
+
+=== run_seq=2 end ===
+{"run_seq": 2, "probes": 91, "stoprun": false, "ap": {"gt1": "T", "dist_gt1": "T", "len36": "T", "chars_n": 32, "oid_sha8": "9d1e556b", "verify_eq": "T", "verify_assoc": "T", "resolved": true}, "wamt": {"gate": "T", "lo": 99999999, "hi": 100000000, "resolved": true, "val_digits": 9, "eq_cand": "T"}, "prof": {"paymentAmt": {"exists": "T", "notnull_gt0": "T"}, "amount": {"exists": "T", "notnull_gt0": "T"}, "userId": {"exists": "F"}, "note": {"exists": "T", "notnull_gt0": "T"}, "transNo": {"exists": "T", "notnull_gt0": "T"}, "status": {"exists": "F"}, "created": {"exists": "F"}, "updated": {"exists": "F"}}}
