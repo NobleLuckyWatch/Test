@@ -1,0 +1,110 @@
+CLIENT cid=api_noble_app_backend secret_len=32
+TOKEN http=200 at_len=1911
+GATE t=True f=False
+PC2_HITS []
+CALLER_OID_FAIL
+P MP_HAS n=1 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=77
+MP_HAS True
+P MP_userId n=2 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=97
+MP @userId True
+P MP_acceptLanguage n=3 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=105
+MP @acceptLanguage True
+P MP_openSaleOid n=4 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=102
+MP @openSaleOid False
+P MP_policyAgentOid n=5 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=105
+MP @policyAgentOid False
+P MP_active n=6 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=97
+MP @active False
+P MP_oid n=7 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=94
+MP @oid False
+P MP_status n=8 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=97
+MP @status False
+P MP_amount n=9 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=97
+MP @amount False
+P MP_accOid n=10 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=97
+MP @accOid False
+P MP_id n=11 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=93
+MP @id False
+P MP_salePolicyOid n=12 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=104
+MP @salePolicyOid False
+P MP_policyId n=13 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=99
+MP @policyId False
+P CALLER_EN n=14 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
+CALLER_EN False
+P OKW_bank_1120059076 n=15 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=111
+OKW 1120059076 bank False
+P OKW_secret_1120059076 n=16 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=113
+OKW 1120059076 secret False
+P OKW_amount_1120059076 n=17 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=113
+OKW 1120059076 amount False
+P OKW_status_1120059076 n=18 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=113
+OKW 1120059076 status False
+P OKW_account_1120059076 n=19 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=114
+OKW 1120059076 account False
+P OKW_bank_9819147 n=20 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=108
+OKW 9819147 bank True
+P OKW_account_9819147 n=21 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=111
+OKW 9819147 account False
+P MULTIN_CAND_list n=22 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=115
+P MULTIN_CAND_info n=23 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=115
+P MULTIN_CAND_page n=24 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=115
+P MULTIN_CAND_user n=25 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=115
+P MULTIN_CAND_view n=26 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=115
+P MULTIN_CAND_data n=27 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=115
+P MULTIN_CAND_find n=28 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=115
+P MULTIN_CAND_main n=29 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=115
+P MULTIN_CAND_accs n=30 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=115
+P MULTIN_CAND_item n=31 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=115
+P MULTIN_CAND_read n=32 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=115
+P MULTIN_CAND_licy n=33 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=115
+P MULTIN_CAND_sale n=34 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=115
+P MULTIN_C5_79 n=35 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=94
+P MULTIN_C5_103 n=36 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=95
+P MULTIN_C5_115 n=37 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=95
+P MULTIN_C5_109 n=38 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=95
+P MULTIN_C5_112 n=39 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=95
+P MULTIN_C5_111 n=40 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=95
+P MULTIN_C6_79 n=41 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=94
+P MULTIN_C6_103 n=42 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=95
+P MULTIN_C6_115 n=43 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=95
+P MULTIN_C6_109 n=44 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=95
+P MULTIN_C6_112 n=45 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=95
+P MULTIN_C6_111 n=46 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=95
+P MULTIN_C7_79 n=47 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=94
+P MULTIN_C7_103 n=48 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=95
+P MULTIN_C7_91 n=49 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=94
+P MULTIN_C7_97 n=50 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=94
+P MULTIN_C7_94 n=51 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=94
+P MULTIN_C7_96 n=52 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=94
+P MULTIN_C7_95 n=53 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=94
+P MULTIN_C8_79 n=54 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=94
+P MULTIN_C8_103 n=55 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=95
+P MULTIN_C8_115 n=56 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=95
+P MULTIN_C8_109 n=57 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=95
+P MULTIN_C8_112 n=58 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=95
+P MULTIN_C8_111 n=59 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=95
+P MULTIN_C9_79 n=60 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=94
+P MULTIN_C9_103 n=61 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=95
+P MULTIN_C9_115 n=62 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=95
+P MULTIN_C9_109 n=63 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=95
+P MULTIN_C9_112 n=64 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=95
+P MULTIN_C9_114 n=65 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=95
+P MULTIN_C9_113 n=66 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=95
+P MULTIN_C10_79 n=67 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=95
+P MULTIN_C10_103 n=68 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=96
+P MULTIN_C10_115 n=69 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=96
+P MULTIN_C10_109 n=70 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=96
+P MULTIN_C10_112 n=71 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=96
+P MULTIN_C10_111 n=72 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=96
+P MULTIN_C10_110 n=73 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=96
+P MULTIN_C11_79 n=74 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=95
+P MULTIN_C11_103 n=75 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=96
+P MULTIN_C11_115 n=76 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=96
+P MULTIN_C11_109 n=77 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=96
+P MULTIN_C11_106 n=78 rc=0 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=96
+P MULTIN_C11_105 n=79 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=96
+P MULTIN_C12_79 n=80 rc=0 len=259 md5=8aa7610281 rt=0 sc=1 plen=95
+BUDGET_STOP tag=MULTIN_C12_103 n=80 t=211
+SUMMARY {"run_seq": 13, "n": 80, "stop": "BUDGET", "gate": {"t": true, "f": false}, "sp_cnt": {"gt2": true, "gt3": true, "gt4": true, "total": 6}, "sp_cands": [], "sp_oid": {"ob": {"lo": 1120059076, "hi": 1120059076}, "oid": 1120059076}, "sp_ext": {"items": ["@acceptLanguage", "@active", "@openSaleOid", "@policyAgentOid"], "prev": "@policyAgentOid", "done": true}, "caller": {"exists": null, "exists_done": true, "err": true, "ext": {"dep_r": false, "fail": true}, "exists_en": false}, "caller_ext": {"dep_r": false, "fail": true}, "kw": {"open_sale_policy_commission": {"insert": true, "update": true, "amount": null, "status": null, "acc": true, "account": null, "bank": null, "secret": null}}, "multi2": {"exists": true, "done": true, "probe": "sys.sql_modules definition LIKE '%open_sale_policy_commission%' AND object_id<>1120059076", "ext": {"dep_r": true, "lo": 9819147, "hi": 9819147, "oid": 9819147, "oid_src": "dep_ne", "type": {"procedures": true, "views": false, "triggers": false}, "kw": {"insert": false, "update": false, "select": true, "commission": false, "policy": true, "acc": true, "user": true, "oid": true, "amount": true, "status": true, "secret": false, "password": false, "credential": false}, "len": 28, "prefix": "sp_app_proj", "param_cand": {"has": true, "@userId": true, "@acceptLanguage": true, "@openSaleOid": false, "@policyAgentOid": false, "@active": false, "@oid": false, "@status": false, "@amount": false, "@accOid": false, "@id": false, "@salePolicyOid": false, "@policyId": false}, "canddone": true}}, "multi2_ext": {"dep_r": true, "lo": 9819147, "hi": 9819147, "oid": 9819147, "oid_src": "dep_ne", "type": {"procedures": true, "views": false, "triggers": false}, "kw": {"insert": false, "update": false, "select": true, "commission": false, "policy": true, "acc": true, "user": true, "oid": true, "amount": true, "status": true, "secret": false, "password": false, "credential": false}, "len": 28, "prefix": "sp_app_proj", "param_cand": {"has": true, "@userId": true, "@acceptLanguage": true, "@openSaleOid": false, "@policyAgentOid": false, "@active": false, "@oid": false, "@status": false, "@amount": false, "@accOid": false, "@id": false, "@salePolicyOid": false, "@policyId": false}, "canddone": true}, "spcand2_hits": [], "cross": {"dbNobleCapital": false, "dbSPortal": false, "dbKsgCore": false, "dbSsgConfig": false, "dbUniHRM": null, "dbUniHrmConfig": false, "dbUniAdmin": false, "dbUserManager": false}, "err500": 8}
+ALL_DONE=True
+DONE

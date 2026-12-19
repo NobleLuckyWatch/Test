@@ -1,1 +1,236 @@
-{"run_seq": 12, "gate": {"t": true, "f": false}, "err500": [{"tag": "KW_amount", "run": 1, "rc": 0, "len": 0, "md5": "d41d8cd98f"}, {"tag": "KW_status", "run": 1, "rc": 0, "len": 0, "md5": "d41d8cd98f"}, {"tag": "KW_account", "run": 1, "rc": 0, "len": 0, "md5": "d41d8cd98f"}, {"tag": "KW_bank", "run": 10, "rc": 0, "len": 0, "md5": "d41d8cd98f"}, {"tag": "KW_secret", "run": 10, "rc": 0, "len": 0, "md5": "d41d8cd98f"}, {"tag": "CALLER_EX2", "run": 10, "rc": 0, "len": 0, "md5": "d41d8cd98f"}, {"tag": "CALLER_EX2", "run": 11, "rc": 0, "len": 0, "md5": "d41d8cd98f"}, {"tag": "CROSS_dbUniHRM", "run": 11, "rc": 0, "len": 0, "md5": "d41d8cd98f"}], "kw": {"open_sale_policy_commission": {"insert": true, "update": true, "amount": null, "status": null, "acc": true, "account": null, "bank": null, "secret": null}}, "multi2": {"exists": true, "done": true, "probe": "sys.sql_modules definition LIKE '%open_sale_policy_commission%' AND object_id<>1120059076", "ext": {"dep_r": true, "lo": 9819147, "hi": 9819147, "oid": 9819147, "oid_src": "dep_ne", "type": {"procedures": true, "views": false, "triggers": false}, "kw": {"insert": false, "update": false, "select": true, "commission": false, "policy": true, "acc": true, "user": true, "oid": true, "amount": true, "status": true, "secret": false, "password": false, "credential": false}, "len": 28, "prefix": "sp_a"}}, "sp": {"cnt": {"gt2": true, "gt3": true, "gt4": true, "total": 6}, "cands": {"@agencyId": false, "@salerId": false, "@code": false}, "ext": {"items": ["@acceptLanguage", "@active", "@openSaleOid", "@policyAgentOid"], "cur": {}, "prev": "@policyAgentOid", "done": true}}, "sp_oid": {"ob": {"lo": 1120059076, "hi": 1120059076}, "oid": 1120059076}, "caller": {"exists": null, "exists_done": true, "err": true, "ext": {"dep_r": false, "fail": true}}, "cross": {"dbNobleCapital": false, "dbSPortal": false, "dbKsgCore": false, "dbSsgConfig": false, "dbUniHRM": null, "dbUniHrmConfig": false, "dbUniAdmin": false, "dbUserManager": false}, "spcand2": {"@salerOid": false, "@agencyOid": false, "@custId": false, "@customerId": false, "@rate": false, "@interest": false, "@commission": false, "@amount": false, "@status": false, "@policyOid": false, "@policyId": false, "@policyCode": false, "@startDate": false, "@endDate": false, "@name": false, "@no": false, "@seq": false, "@type": false, "@value": false, "@percent": false, "@ratio": false, "@id": false, "@userOid": false, "@accOid": false, "@accId": false, "@accNo": false, "@accType": false, "@accName": false, "@accCode": false, "@policyType": false, "@policyName": false, "@userName": false, "@commissionOid": false, "@commissionId": false, "@commissionType": false, "@commissionName": false, "@commissionCode": false, "@saleOid": false, "@openSalePolicyOid": false, "@openSalePolicyId": false}, "kw_obj": {"9819147": {"secret": false, "amount": true, "status": true}}}
+{
+ "run_seq": 13,
+ "gate": {
+  "t": true,
+  "f": false
+ },
+ "err500": [
+  {
+   "tag": "KW_amount",
+   "run": 1,
+   "rc": 0,
+   "len": 0,
+   "md5": "d41d8cd98f"
+  },
+  {
+   "tag": "KW_status",
+   "run": 1,
+   "rc": 0,
+   "len": 0,
+   "md5": "d41d8cd98f"
+  },
+  {
+   "tag": "KW_account",
+   "run": 1,
+   "rc": 0,
+   "len": 0,
+   "md5": "d41d8cd98f"
+  },
+  {
+   "tag": "KW_bank",
+   "run": 10,
+   "rc": 0,
+   "len": 0,
+   "md5": "d41d8cd98f"
+  },
+  {
+   "tag": "KW_secret",
+   "run": 10,
+   "rc": 0,
+   "len": 0,
+   "md5": "d41d8cd98f"
+  },
+  {
+   "tag": "CALLER_EX2",
+   "run": 10,
+   "rc": 0,
+   "len": 0,
+   "md5": "d41d8cd98f"
+  },
+  {
+   "tag": "CALLER_EX2",
+   "run": 11,
+   "rc": 0,
+   "len": 0,
+   "md5": "d41d8cd98f"
+  },
+  {
+   "tag": "CROSS_dbUniHRM",
+   "run": 11,
+   "rc": 0,
+   "len": 0,
+   "md5": "d41d8cd98f"
+  }
+ ],
+ "kw": {
+  "open_sale_policy_commission": {
+   "insert": true,
+   "update": true,
+   "amount": null,
+   "status": null,
+   "acc": true,
+   "account": null,
+   "bank": null,
+   "secret": null
+  }
+ },
+ "multi2": {
+  "exists": true,
+  "done": true,
+  "probe": "sys.sql_modules definition LIKE '%open_sale_policy_commission%' AND object_id<>1120059076",
+  "ext": {
+   "dep_r": true,
+   "lo": 9819147,
+   "hi": 9819147,
+   "oid": 9819147,
+   "oid_src": "dep_ne",
+   "type": {
+    "procedures": true,
+    "views": false,
+    "triggers": false
+   },
+   "kw": {
+    "insert": false,
+    "update": false,
+    "select": true,
+    "commission": false,
+    "policy": true,
+    "acc": true,
+    "user": true,
+    "oid": true,
+    "amount": true,
+    "status": true,
+    "secret": false,
+    "password": false,
+    "credential": false
+   },
+   "len": 28,
+   "prefix": "sp_app_proj",
+   "param_cand": {
+    "has": true,
+    "@userId": true,
+    "@acceptLanguage": true,
+    "@openSaleOid": false,
+    "@policyAgentOid": false,
+    "@active": false,
+    "@oid": false,
+    "@status": false,
+    "@amount": false,
+    "@accOid": false,
+    "@id": false,
+    "@salePolicyOid": false,
+    "@policyId": false
+   },
+   "canddone": true
+  }
+ },
+ "sp": {
+  "cnt": {
+   "gt2": true,
+   "gt3": true,
+   "gt4": true,
+   "total": 6
+  },
+  "cands": {
+   "@agencyId": false,
+   "@salerId": false,
+   "@code": false
+  },
+  "ext": {
+   "items": [
+    "@acceptLanguage",
+    "@active",
+    "@openSaleOid",
+    "@policyAgentOid"
+   ],
+   "cur": {},
+   "prev": "@policyAgentOid",
+   "done": true
+  }
+ },
+ "sp_oid": {
+  "ob": {
+   "lo": 1120059076,
+   "hi": 1120059076
+  },
+  "oid": 1120059076
+ },
+ "caller": {
+  "exists": null,
+  "exists_done": true,
+  "err": true,
+  "ext": {
+   "dep_r": false,
+   "fail": true
+  },
+  "exists_en": false
+ },
+ "cross": {
+  "dbNobleCapital": false,
+  "dbSPortal": false,
+  "dbKsgCore": false,
+  "dbSsgConfig": false,
+  "dbUniHRM": null,
+  "dbUniHrmConfig": false,
+  "dbUniAdmin": false,
+  "dbUserManager": false
+ },
+ "spcand2": {
+  "@salerOid": false,
+  "@agencyOid": false,
+  "@custId": false,
+  "@customerId": false,
+  "@rate": false,
+  "@interest": false,
+  "@commission": false,
+  "@amount": false,
+  "@status": false,
+  "@policyOid": false,
+  "@policyId": false,
+  "@policyCode": false,
+  "@startDate": false,
+  "@endDate": false,
+  "@name": false,
+  "@no": false,
+  "@seq": false,
+  "@type": false,
+  "@value": false,
+  "@percent": false,
+  "@ratio": false,
+  "@id": false,
+  "@userOid": false,
+  "@accOid": false,
+  "@accId": false,
+  "@accNo": false,
+  "@accType": false,
+  "@accName": false,
+  "@accCode": false,
+  "@policyType": false,
+  "@policyName": false,
+  "@userName": false,
+  "@commissionOid": false,
+  "@commissionId": false,
+  "@commissionType": false,
+  "@commissionName": false,
+  "@commissionCode": false,
+  "@saleOid": false,
+  "@openSalePolicyOid": false,
+  "@openSalePolicyId": false
+ },
+ "kw_obj": {
+  "9819147": {
+   "secret": false,
+   "amount": true,
+   "status": true,
+   "bank": true,
+   "account": false
+  },
+  "1120059076": {
+   "bank": false,
+   "secret": false,
+   "amount": false,
+   "status": false,
+   "account": false
+  }
+ }
+}
