@@ -1,1 +1,1 @@
-{}
+{"run_seq": 1, "gate": {"t": true, "f": false, "done": true}, "agg": {}, "num": {}, "ct": {"pos": 0, "chars": [], "done": false, "verify": null}, "acc": {"pos": 0, "chars": [], "done": false, "verify": null}, "accnz": {"pos": 0, "chars": [], "done": false, "verify": null}, "extra": {}, "api": {}, "err500": [], "row": {"exists": true, "multi": false, "nz": true, "done": true}, "uid": {"pos": 21, "chars": ["D", "F", "3", "7", "8", "3", "4", "9", "-", "F", "7", "2", "C", "-", "4", "3", "2", "0", "-", "8", "9"], "done": false, "verify": null}}
