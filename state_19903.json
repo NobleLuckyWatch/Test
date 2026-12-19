@@ -1,5 +1,5 @@
 {
- "run_seq": 1,
+ "run_seq": 2,
  "gate": {
   "t": true,
   "f": false
@@ -37,8 +37,140 @@
   "group": false,
   "session": false
  },
- "tables": {},
- "table_order": [],
+ "tables": {
+  "Audit": {
+   "via": "kw_bisect:audit",
+   "colkw": {
+    "password": false,
+    "passwd": false,
+    "pwd": false,
+    "salt": false,
+    "hash": false,
+    "token": false,
+    "secret": false,
+    "key": false,
+    "login": false,
+    "email": false,
+    "phone": false,
+    "idcard": false
+   },
+   "biz": {
+    "user": true,
+    "userid": true,
+    "oid": false,
+    "name": true,
+    "status": false,
+    "type": false,
+    "role": false,
+    "permission": false,
+    "email": false,
+    "phone": false,
+    "mobile": false,
+    "idcard": false,
+    "code": false,
+    "account": false,
+    "bank": false,
+    "amount": false,
+    "action": true,
+    "event": false,
+    "entity": false,
+    "table": false,
+    "record": false,
+    "date": false,
+    "created": false,
+    "updated": false,
+    "app": false,
+    "version": false,
+    "device": false,
+    "config": false,
+    "url": true,
+    "endpoint": false,
+    "ip": true,
+    "request": false,
+    "response": false
+   },
+   "colcand": {
+    "user": {
+     "tried": [
+      "UserId"
+     ],
+     "hit": "UserId",
+     "exh": false
+    },
+    "userid": {
+     "tried": [
+      "UserId"
+     ],
+     "hit": "UserId",
+     "exh": false
+    },
+    "name": {
+     "tried": [
+      "Name",
+      "name",
+      "FullName",
+      "Title",
+      "DisplayName"
+     ],
+     "hit": null,
+     "exh": true
+    }
+   },
+   "colnames": {
+    "user|UserId": true,
+    "user": "UserId",
+    "userid|UserId": true,
+    "userid": "UserId",
+    "name|Name": false,
+    "name|name": false,
+    "name|FullName": false,
+    "name|Title": false,
+    "name|DisplayName": false
+   },
+   "dread": {
+    "http": 200,
+    "len": 278,
+    "md5": "bbde72d511",
+    "rt": 0,
+    "sc": 1,
+    "nrows": 0,
+    "rowkeys": []
+   },
+   "ncol_gt0": true,
+   "ncol_bs": {
+    "lo": 11,
+    "hi": 11,
+    "hi_ok": true
+   },
+   "ncol": 11,
+   "ncol_done": true,
+   "colkw_done": true,
+   "biz_done": true,
+   "colex": {
+    "name": {
+     "len": {
+      "lo": 1,
+      "hi": 64,
+      "hi_ok": false,
+      "val": null,
+      "done": false
+     },
+     "charset": null,
+     "pos": 1,
+     "prefix": "",
+     "bs": null,
+     "bs_pos": null,
+     "name": null,
+     "verify": null,
+     "done": false,
+     "fail": null
+    }
+   }
+  }
+ },
+ "table_order": [
+  "Audit"
+ ],
  "kwcand": {
   "audit": {
    "tried": [
@@ -79,30 +211,15 @@
  "kw_done": true,
  "kwbis": {
   "audit": {
-   "ex": {
-    "len": {
-     "lo": 5,
-     "hi": 5,
-     "hi_ok": true,
-     "val": 5,
-     "done": true
-    },
-    "charset": "alnum",
-    "pos": 5,
-    "prefix": "Audi",
-    "bs": {
-     "lo": 56,
-     "hi": 62,
-     "hi_ok": true
-    },
-    "bs_pos": 5,
-    "name": null,
-    "verify": null,
-    "done": false,
-    "fail": null
-   },
+   "ex": null,
+   "name": "Audit",
+   "done": true
+  },
+  "log": {
+   "ex": null,
    "name": null,
    "done": false
   }
- }
+ },
+ "kwbis_done": true
 }
