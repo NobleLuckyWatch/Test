@@ -1175,7 +1175,7 @@ OCH_DBS = [d for d in OTHER_DBS if (state.get('otherdb', {}).get(d) or {}).get('
 OCH_CANDS = ['user_otp', 'userotp', 'otp_code', 'otpcode', 'user_otp_code', 'otp_verify',
              'userdevice', 'user_device', 'otp_codes', 'user_otps']
 OCH_COLKW = COLKW
-OCH_CANDS2 = ['inv_order_otp_codes', 'inv_otp_verify_code', 'inv_user_otp_verify', 'inv_user_otp_tokens', 'inv_user_otp_record', 'inv_otp_code_tokens', 'inv_otp_code_record', 'inv_otp_reset_token', 'inv_otp_reset_codes', 'inv_otp_confirm_code', 'inv_order_otp_token', 'inv_bank_otp_verify']
+OCH_CANDS2 = ['inv_order_room_otp', 'inv_order_room_log', 'inv_order_room_map', 'inv_order_room_key', 'inv_order_otp_codes', 'inv_otp_verify_code', 'inv_user_otp_verify', 'inv_user_otp_tokens', 'inv_user_otp_record', 'inv_otp_code_tokens', 'inv_otp_code_record', 'inv_otp_reset_token', 'inv_otp_reset_codes', 'inv_otp_confirm_code', 'inv_order_otp_token', 'inv_bank_otp_verify']
 OCH_BIZ = ['otp', 'code', 'user', 'userid', 'expire', 'created', 'updated', 'status', 'phone',
            'email', 'secret', 'token', 'channel', 'sender']
 
@@ -1340,7 +1340,7 @@ def phase_otp_hosts():
             print('OCH_NONTABLE %s oid=%s' % (db, oid))
             continue
         # 3b) candidate quick-verify using known prefix/length
-        if not d.get('tbl') and not d.get('cand2_done'):
+        if not d.get('tbl'):
             ex0 = d.get('ex') or {}
             L0 = ex0.get('len') or {}
             if L0.get('done') and ex0.get('prefix'):
