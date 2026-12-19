@@ -1,5 +1,5 @@
 {
- "run_seq": 9,
+ "run_seq": 10,
  "gate": {
   "t": "T",
   "f": "F"
@@ -54,26 +54,36 @@
   "len": 10,
   "lo": 10,
   "hi": 10,
-  "prefix": "db",
+  "prefix": "dbIdentit",
   "prefix_checked": true,
-  "fam_done": false,
+  "fam_done": true,
   "fam_tested": [
    "dbNoble",
    "dbSsg",
    "dbUni",
    "dbKsg",
    "dbSPortal",
-   "dbUser"
+   "dbUser",
+   "dbAdmin",
+   "dbBank",
+   "dbWallet",
+   "dbPayment",
+   "dbAuction",
+   "dbLoan",
+   "dbContract",
+   "dbBond"
   ],
   "suf_done": false,
   "suf_tested": [],
-  "c_pos": 0,
-  "c_lo": 32,
-  "c_hi": 126,
+  "c_pos": 10,
+  "c_lo": 60,
+  "c_hi": 61,
   "name": null,
   "verify": null,
   "err": false,
-  "known_tested": true
+  "known_tested": true,
+  "cset_mode": "alpha",
+  "part_done": true
  },
  "checks": {
   "dbAppManager": {
@@ -251,7 +261,7 @@
    "c_pos": 0,
    "c_lo": 0,
    "c_hi": 62,
-   "prefix": "bank"
+   "prefix": "bank_lis"
   }
  }
 }

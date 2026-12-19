@@ -1,0 +1,95 @@
+CLIENT cid=api_noble_app_backend secret_len=32
+TOKEN http=200 at_len=1909
+GATE t=T f=F
+P hit_alp n=1 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=109
+P hit_alp n=2 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P hit_alp n=3 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=109
+P hit_alp n=4 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=109
+P hit_alp n=5 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=109
+P hit_alp n=6 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=109
+HIT dbKInvestPlus|bank pos=5 ch='_' prefix='bank_'
+P hit_alp n=7 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=109
+P hit_alp n=8 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P hit_alp n=9 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P hit_alp n=10 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P hit_alp n=11 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P hit_alp n=12 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+HIT dbKInvestPlus|bank pos=6 ch='l' prefix='bank_l'
+P hit_alp n=13 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=109
+P hit_alp n=14 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P hit_alp n=15 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=109
+P hit_alp n=16 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P hit_alp n=17 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P hit_alp n=18 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+HIT dbKInvestPlus|bank pos=7 ch='i' prefix='bank_li'
+P hit_alp n=19 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=109
+P hit_alp n=20 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P hit_alp n=21 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=110
+P hit_alp n=22 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P hit_alp n=23 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+P hit_alp n=24 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=110
+HIT dbKInvestPlus|bank pos=8 ch='s' prefix='bank_lis'
+HITS_CAP
+CUR prev='dbHanoiHcc' len=10 prefix='db'
+P db_fam n=25 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=97
+P db_fam n=26 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=96
+P db_fam n=27 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=98
+P db_fam n=28 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=99
+P db_fam n=29 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=99
+P db_fam n=30 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=96
+P db_fam n=31 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+P db_fam n=32 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=96
+CUR after fam prefix='db'
+P db_cset n=33 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=104
+P db_alp n=34 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=106
+P db_alp n=35 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=106
+P db_alp n=36 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=106
+P db_alp n=37 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=106
+P db_alp n=38 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=106
+P db_alp n=39 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=106
+P db_alp n=40 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=106
+P db_alp n=41 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P db_alp n=42 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=106
+P db_alp n=43 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P db_alp n=44 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P db_alp n=45 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P db_alp n=46 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=106
+P db_alp n=47 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P db_alp n=48 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=106
+P db_alp n=49 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P db_alp n=50 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P db_alp n=51 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=107
+P db_alp n=52 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=106
+P db_alp n=53 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=107
+P db_alp n=54 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P db_alp n=55 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P db_alp n=56 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=107
+P db_alp n=57 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P db_alp n=58 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=106
+P db_alp n=59 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=107
+P db_alp n=60 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=107
+P db_alp n=61 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P db_alp n=62 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P db_alp n=63 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P db_alp n=64 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=106
+P db_alp n=65 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P db_alp n=66 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=106
+P db_alp n=67 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=107
+P db_alp n=68 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P db_alp n=69 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=107
+P db_alp n=70 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=106
+P db_alp n=71 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=107
+P db_alp n=72 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=107
+P db_alp n=73 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P db_alp n=74 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P db_alp n=75 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P db_alp n=76 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=107
+P db_alp n=77 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=108
+P db_alp n=78 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=108
+P db_alp n=79 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=108
+P db_alp n=80 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=108
+BUDGET_STOP tag=db_alp n=80 t=224
+STOPRUN BUDGET
+SUMMARY {"run_seq": 10, "gate": {"t": "T", "f": "F"}, "kw": {"bank": "F", "pay": "F", "transfer": "F", "withdraw": "F", "credential": "F", "secret": "F", "admin": "T", "backup": "F", "wallet": "F", "auction": "F", "auth": "F", "sso": "F", "mobile": "F", "crm": "F", "invest": "T", "device": "F", "finance": "F", "credit": "F", "ebank": "F", "login": "F", "order": "F", "deposit": "F", "loan": "F", "refund": "F", "salary": "F", "employee": "F", "audit": "T", "notify": "F", "smart": "F", "service": "F", "data": "F", "message": "F", "fund": "F", "log": "F", "report": "F"}, "prev": "dbHanoiHcc", "processed": ["dbAppManager", "dbAuditManager", "dbKInvestPlus", "dbClientManager", "dbHanoiHcc"], "checks": {"dbAppManager": {"tables": "T", "objs": {"database_scoped_credentials": "F", "symmetric_keys": "F", "certificates": "F", "asymmetric_keys": "F"}, "kw": {"credential": "F", "secret": "F", "token": "F", "account": "F", "payment": "F", "transfer": "F", "withdraw": "F", "bank": "F", "user": "T"}, "kw_done": true, "done": true}, "dbAuditManager": {"tables": "T", "objs": {"database_scoped_credentials": "F", "symmetric_keys": "F", "certificates": "F", "asymmetric_keys": "F"}, "kw": {"credential": "F", "secret": "F", "token": "F", "account": "F", "payment": "F", "transfer": "F", "withdraw": "F", "bank": "F", "user": "F"}, "kw_done": true, "done": true}, "dbKInvestPlus": {"tables": "T", "objs": {"database_scoped_credentials": "F", "symmetric_keys": "F", "certificates": "F", "asymmetric_keys": "F"}, "kw": {"credential": "F", "secret": "F", "token": "F", "account": "F", "payment": "F", "transfer": "F", "withdraw": "F", "bank": "T", "user": "T"}, "kw_done": true, "done": true}, "dbClientManager": {"tables": "T", "objs": {"database_scoped_credentials": "F", "symmetric_keys": "F", "certificates": "F", "asymmetric_keys": "F"}, "kw": {"credential": "F", "secret": "T", "token": "F", "account": "F", "payment": "F", "transfer": "F", "withdraw": "F", "bank": "F", "user": "F"}, "kw_done": true, "done": true}, "dbHanoiHcc": {"tables": "T", "objs": {"database_scoped_credentials": "F", "symmetric_keys": "F", "certificates": "F", "asymmetric_keys": "F"}, "kw": {"credential": "F", "secret": "F", "token": "F", "account": "F", "payment": "F", "transfer": "F", "withdraw": "F", "bank": "T", "user": "T"}, "kw_done": true, "done": true}}, "finished": false, "verify_fail": [], "err500": 0, "n": 80, "t": 224}
+STATE_JSON {"run_seq": 10, "n": 80, "t": 224, "finished": false, "processed": 5}
+DONE
