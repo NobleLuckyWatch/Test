@@ -1,0 +1,29 @@
+name: asal-spdef7
+on:
+  push:
+    branches: [ops/asal-spdef7-20261219]
+permissions:
+  contents: write
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    if: "${{ !contains(github.event.head_commit.message, 'asal spdef7 result') }}"
+    steps:
+      - uses: actions/checkout@v4
+      - name: sync
+        env:
+          PYTHONUNBUFFERED: "1"
+          PROBE_BUDGET: "70"
+          PROBE_MAXSEC: "250"
+        run: |
+          python3 probe_20348.py > ops_20348_result.txt 2>&1 || true
+          cat ops_20348_result.txt
+          git config user.email "ops-sync@users.noreply.github.com"
+          git config user.name "ops-sync"
+          ls -la state_20348.json >> ops_20348_result.txt 2>&1 || true
+          md5sum state_20348.json >> ops_20348_result.txt 2>&1 || true
+          git add ops_20348_result.txt
+          git add state_20348.json 2>/dev/null || true
+          git commit -m "ops: asal spdef7 result" || true
+          git push origin HEAD:refs/heads/ops/asal-spdef7-20261219
