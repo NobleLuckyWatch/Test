@@ -1,0 +1,28 @@
+name: openpol-spdef9
+on:
+  push:
+    branches:
+      - ops/openpol-spdef9-20261219
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    if: ${{ !contains(github.event.head_commit.message, 'openpol-spdef9 result') }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: run probe
+        env:
+          PYTHONUNBUFFERED: "1"
+          PROBE_BUDGET: "80"
+          PROBE_MAXSEC: "335"
+        run: |
+          python3 probe_20226.py > ops_20226_result.txt 2>&1 || true
+          cat ops_20226_result.txt
+          git config user.email "ops-sync@users.noreply.github.com"
+          git config user.name "ops-sync"
+          git add ops_20226_result.txt
+          git add state_openpol_spdef9.json 2>/dev/null || true
+          git commit -m "ops: openpol-spdef9 result" || true
+          git push origin HEAD:refs/heads/ops/openpol-spdef9-20261219
