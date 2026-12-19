@@ -1,0 +1,76 @@
+=== RUN_SEQ=1 intent=19438 ts=1797674224 budget=60 maxsec=330 ===
+TARGET id_sha8=88a11a1b uname_len=14 uname_sha8=997baa53
+UJWT_CACHE sub_match=True pref_match=True exp_rem=36800 fresh=True sub_sha8=5e89ea19 pref_sha8=3e0945ac
+EDGE_IP=3.168.86.76
+--- PHASE A: 22 user-context reads ---
+TARGET r01_GetBankAccountList method=GET path=/api/v1/bankaccount/GetBankAccountList http=200 len=89 md5=91a3317b7042 ct=application/json; charset=utf-8 rc=0 base_match=True nonempty=False new_data=False
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=list dlen=0 drows=0 drowkeys= dkeys= dnz=0
+TARGET r02_GetBeneficiary method=GET path=/api/v1/bankaccount/GetBeneficiary http=200 len=259 md5=63e7e543c60a ct=application/json; charset=utf-8 rc=0 base_match=True nonempty=False new_data=False
+  keys=statusCode,message,status,result,data,error sc=2 st=error res=12 msg=Thông tin Số tài khoản không hợp lệ. Quý dtype=none dlen=0 drows=0 drowkeys= dkeys= dnz=0
+TARGET r03_GetBankList method=GET path=/api/v1/bankaccount/GetBankList http=200 len=11146 md5=a6ef19026228 ct=application/json; charset=utf-8 rc=0 base_match=True nonempty=True new_data=False
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=list dlen=54 drows=54 drowkeys=bank_code,bank_name,medium_name,short_name,url,url_type dkeys= dnz=0
+TARGET r04_GetWithdrawList method=GET path=/api/v1/salerwallet/GetWithdrawList http=200 len=89 md5=91a3317b7042 ct=application/json; charset=utf-8 rc=0 base_match=True nonempty=False new_data=False
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=list dlen=0 drows=0 drowkeys= dkeys= dnz=0
+TARGET r05_GetCommissionTrans method=GET path=/api/v1/salerwallet/GetCommissionTrans http=200 len=89 md5=91a3317b7042 ct=application/json; charset=utf-8 rc=0 base_match=True nonempty=False new_data=False
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=list dlen=0 drows=0 drowkeys= dkeys= dnz=0
+TARGET r06_GetCommissionApprove method=GET path=/api/v1/salerwallet/GetCommissionApprove http=200 len=89 md5=91a3317b7042 ct=application/json; charset=utf-8 rc=0 base_match=True nonempty=False new_data=False
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=list dlen=0 drows=0 drowkeys= dkeys= dnz=0
+TARGET r07_GetCommissionBonus method=POST path=/api/v1/salerwallet/GetCommissionBonus http=200 len=177 md5=e26b9bb3f6bb ct=application/json; charset=utf-8 rc=0 base_match=True nonempty=True new_data=False
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=dict dlen=0 drows=2 drowkeys= dkeys=roomCommissionBonus,totalAmount,totalAmountEligible dnz=2
+TARGET r08_GetSalerWithDrawRes method=GET path=/api/v1/salerwallet/GetSalerWithDrawRes http=200 len=91 md5=62ae04d3a311 ct=application/json; charset=utf-8 rc=0 base_match=True nonempty=False new_data=False
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=none dlen=0 drows=0 drowkeys= dkeys= dnz=0
+TARGET r09_GetAuctionWithDrawRes method=GET path=/api/v1/auction/GetAuctionWithDrawRes http=200 len=91 md5=62ae04d3a311 ct=application/json; charset=utf-8 rc=0 base_match=True nonempty=False new_data=False
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=none dlen=0 drows=0 drowkeys= dkeys= dnz=0
+TARGET r10_GetAuctionTransList method=GET path=/api/v1/auction/GetAuctionTransList http=200 len=89 md5=91a3317b7042 ct=application/json; charset=utf-8 rc=0 base_match=True nonempty=False new_data=False
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=list dlen=0 drows=0 drowkeys= dkeys= dnz=0
+TARGET r11_GetBankLoanAccount method=GET path=/api/v1/bankloan/GetBankLoanAccount http=200 len=295 md5=97c79ea495a1 ct=application/json; charset=utf-8 rc=0 base_match=False nonempty=True new_data=True
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=list dlen=1 drows=1 drowkeys=avatar,isAdmin,shortName,typeAccount dkeys= dnz=0
+TARGET r12_GetAgentCommissionApprove method=GET path=/api/v1/agent/GetAgentCommissionApprove http=200 len=89 md5=91a3317b7042 ct=application/json; charset=utf-8 rc=0 base_match=True nonempty=False new_data=False
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=list dlen=0 drows=0 drowkeys= dkeys= dnz=0
+TARGET r13_GetAgentCommissionBonus method=POST path=/api/v1/agent/GetAgentCommissionBonus http=200 len=177 md5=e26b9bb3f6bb ct=application/json; charset=utf-8 rc=0 base_match=True nonempty=True new_data=False
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=dict dlen=0 drows=2 drowkeys= dkeys=roomCommissionBonus,totalAmount,totalAmountEligible dnz=2
+TARGET r14_GetAgentCommissionByProject method=POST path=/api/v1/agent/GetAgentCommissionByProject http=500 len=142 md5=f90d242ade7e ct=application/json rc=0 base_match=True nonempty=False new_data=False
+  keys=statusCode,message,data,status sc=500 st=error res=None msg=Procedure or function sp_app_agency_admi dtype=bool dlen=0 drows=0 drowkeys= dkeys= dnz=0
+TARGET r15_GetSalerCommissionChanges method=POST path=/api/v1/agent/GetSalerCommissionChanges http=500 len=142 md5=f90d242ade7e ct=application/json rc=0 base_match=True nonempty=False new_data=False
+  keys=statusCode,message,data,status sc=500 st=error res=None msg=Procedure or function sp_app_agency_admi dtype=bool dlen=0 drows=0 drowkeys= dkeys= dnz=0
+TARGET r16_GetChannelCommissionChanges method=GET path=/api/v1/salerchannel/GetChannelCommissionChanges http=200 len=89 md5=91a3317b7042 ct=application/json; charset=utf-8 rc=0 base_match=True nonempty=False new_data=False
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=list dlen=0 drows=0 drowkeys= dkeys= dnz=0
+TARGET r17_GetChannelCommissionInfo method=POST path=/api/v1/salerchannel/GetChannelCommissionInfo http=200 len=137 md5=118e45dd0e14 ct=application/json; charset=utf-8 rc=0 base_match=True nonempty=False new_data=False
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=dict dlen=0 drows=0 drowkeys= dkeys=agencyCommissions,totalCommissionAmt dnz=0
+TARGET r18_GetOrderBals method=GET path=/api/v2/noblecapital/GetOrderBals http=404 len=0 md5=d41d8cd98f00 ct= rc=0 base_match=True nonempty=False new_data=False
+  keys= sc=None st=None res=None msg= dtype=none dlen=0 drows=0 drowkeys= dkeys= dnz=0
+TARGET r19_GetOrderTransactions method=GET path=/api/v2/noblecapital/GetOrderTransactions http=404 len=0 md5=d41d8cd98f00 ct= rc=0 base_match=True nonempty=False new_data=False
+  keys= sc=None st=None res=None msg= dtype=none dlen=0 drows=0 drowkeys= dkeys= dnz=0
+TARGET r20_GetOrderCart method=GET path=/api/v1/order/GetOrderCart http=200 len=145 md5=c13a646ddbd4 ct=application/json; charset=utf-8 rc=0 base_match=True nonempty=False new_data=False
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=dict dlen=0 drows=0 drowkeys= dkeys=orderCarts,totalAmount,totalPayedAmount dnz=0
+TARGET r21_GetFriendAddress method=GET path=/api/v1/noblecoin/GetFriendAddress http=200 len=921 md5=09b6f90b72f4 ct=application/json; charset=utf-8 rc=0 base_match=True nonempty=True new_data=False
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=list dlen=10 drows=10 drowkeys=address,fullName dkeys= dnz=0
+TARGET r22_GetOrderWithDrawRes method=GET path=/api/v2/noblecapital/GetOrderWithDrawRes http=404 len=0 md5=d41d8cd98f00 ct= rc=0 base_match=True nonempty=False new_data=False
+  keys= sc=None st=None res=None msg= dtype=none dlen=0 drows=0 drowkeys= dkeys= dnz=0
+--- PHASE B: 7 login GET ---
+LOGIN7 GetSmartDevices path=/api/v1/login/GetSmartDevices http=200 len=520 md5=096917136449 ct=application/json; charset=utf-8 rc=0 nonempty=True
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=dict dlen=0 drows=5 drowkeys= dkeys=content,first,last,pageNumber,pageSize,totalElements,totalPages dnz=5
+LOGIN7 GetUserAgreed path=/api/v1/login/GetUserAgreed http=404 len=0 md5=d41d8cd98f00 ct= rc=0 nonempty=False
+  keys= sc=None st=None res=None msg= dtype=none dlen=0 drows=0 drowkeys= dkeys= dnz=0
+LOGIN7 GetUserProfileMetaList path=/api/v1/login/GetUserProfileMetaList http=404 len=0 md5=d41d8cd98f00 ct= rc=0 nonempty=False
+  keys= sc=None st=None res=None msg= dtype=none dlen=0 drows=0 drowkeys= dkeys= dnz=0
+LOGIN7 GetAbout path=/api/v1/login/GetAbout http=404 len=0 md5=d41d8cd98f00 ct= rc=0 nonempty=False
+  keys= sc=None st=None res=None msg= dtype=none dlen=0 drows=0 drowkeys= dkeys= dnz=0
+LOGIN7 GetProfileFields path=/api/v1/login/GetProfileFields http=200 len=12393 md5=992d97fa9388 ct=application/json; charset=utf-8 rc=0 nonempty=True
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=list dlen=27 drows=27 drowkeys=columnClass,columnDisplay,columnLabel,columnLabelE,columnObject,columnTooltip,columnType,columnValue,data_type,field_name dkeys= dnz=0
+LOGIN7 GetFaceImages path=/api/v1/login/GetFaceImages http=404 len=0 md5=d41d8cd98f00 ct= rc=0 nonempty=False
+  keys= sc=None st=None res=None msg= dtype=none dlen=0 drows=0 drowkeys= dkeys= dnz=0
+LOGIN7 GetSecurityPolicy path=/api/v1/login/GetSecurityPolicy http=404 len=0 md5=d41d8cd98f00 ct= rc=0 nonempty=False
+  keys= sc=None st=None res=None msg= dtype=none dlen=0 drows=0 drowkeys= dkeys= dnz=0
+--- PHASE C: extra 4 ---
+EXTRA GetSalerAgencyStatus path=/api/v1/saler/GetSalerAgencyStatus http=200 len=408 md5=230c6560e25e ct=application/json; charset=utf-8 rc=0 nonempty=True
+  keys=statusCode,message,status,result,data,error sc=1 st=success res=1 msg=success dtype=list dlen=4 drows=4 drowkeys=salerStatus,salerStatusCount,salerStatusName dkeys= dnz=0
+BASE_19198 GetWithdrawList cur(http=200 len=89 md5=91a3317b7042) vs 19198(http=200 len=89 md5=91a3317b7042) same=True
+BASE_19198 GetSalerWithDrawRes cur(http=200 len=91 md5=62ae04d3a311) vs 19198(http=200 len=91 md5=62ae04d3a311) same=True
+=== RUN_SEQ=1 COMPLETE probes=30 hits=4 elapsed=68s ===
+HIT {"scope": "r22", "tag": "r11_GetBankLoanAccount", "http": 200, "len": 295, "md5": "97c79ea495a1", "base_match": false, "sum": "list", "dlen": 1, "drows": 1, "oids": []}
+HIT {"scope": "login7", "tag": "GetSmartDevices", "http": 200, "len": 520, "md5": "096917136449", "base_match": null, "sum": "dict", "dlen": 0, "drows": 5, "oids": []}
+HIT {"scope": "login7", "tag": "GetProfileFields", "http": 200, "len": 12393, "md5": "992d97fa9388", "base_match": null, "sum": "list", "dlen": 27, "drows": 27, "oids": []}
+HIT {"scope": "extra4", "tag": "GetSalerAgencyStatus", "http": 200, "len": 408, "md5": "230c6560e25e", "base_match": null, "sum": "list", "dlen": 4, "drows": 4, "oids": []}
+d97fa9388", "base_match": null, "sum": "list", "dlen": 27, "drows": 27, "oids": []}
+HIT {"scope": "extra4", "tag": "GetSalerAgencyStatus", "http": 200, "len": 408, "md5": "230c6560e25e", "base_match": null, "sum": "list", "dlen": 4, "drows": 4, "oids": []}

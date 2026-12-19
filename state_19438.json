@@ -1,5 +1,5 @@
 {
- "run_seq": 0,
+ "run_seq": 1,
  "sa_ok": true,
  "target": {
   "id": "737811df-ad59-4da7-a63b-ef2ff0bac12b",
@@ -507,7 +507,1003 @@
   "/api/v1/login/GetFaceImages",
   "/api/v1/login/GetSecurityPolicy"
  ],
- "r22": {},
- "login7": {},
- "extra4": {}
+ "r22": {
+  "r01_GetBankAccountList": {
+   "http": 200,
+   "len": 89,
+   "md5": "91a3317b7042",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": false,
+   "new_data": false,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "list",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "oids": []
+  },
+  "r02_GetBeneficiary": {
+   "http": 200,
+   "len": 259,
+   "md5": "63e7e543c60a",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": false,
+   "new_data": false,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 2,
+    "st": "error",
+    "res": 12,
+    "msg": "Thông tin Số tài khoản không hợp lệ.\nQuý khách vui lòng kiểm",
+    "dtype": "none",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "oids": []
+  },
+  "r03_GetBankList": {
+   "http": 200,
+   "len": 11146,
+   "md5": "a6ef19026228",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": true,
+   "new_data": false,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "list",
+    "dlen": 54,
+    "drows": 54,
+    "drowkeys": [
+     "bank_code",
+     "bank_name",
+     "medium_name",
+     "short_name",
+     "url",
+     "url_type"
+    ],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0,
+    "drownz": 5
+   },
+   "oids": []
+  },
+  "r04_GetWithdrawList": {
+   "http": 200,
+   "len": 89,
+   "md5": "91a3317b7042",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": false,
+   "new_data": false,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "list",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "oids": []
+  },
+  "r05_GetCommissionTrans": {
+   "http": 200,
+   "len": 89,
+   "md5": "91a3317b7042",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": false,
+   "new_data": false,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "list",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "oids": []
+  },
+  "r06_GetCommissionApprove": {
+   "http": 200,
+   "len": 89,
+   "md5": "91a3317b7042",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": false,
+   "new_data": false,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "list",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "oids": []
+  },
+  "r07_GetCommissionBonus": {
+   "http": 200,
+   "len": 177,
+   "md5": "e26b9bb3f6bb",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": true,
+   "new_data": false,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "dict",
+    "dlen": 0,
+    "drows": 2,
+    "drowkeys": [],
+    "dkeys": [
+     "roomCommissionBonus",
+     "totalAmount",
+     "totalAmountEligible"
+    ],
+    "dnz": 2,
+    "dn": 3
+   },
+   "oids": []
+  },
+  "r08_GetSalerWithDrawRes": {
+   "http": 200,
+   "len": 91,
+   "md5": "62ae04d3a311",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": false,
+   "new_data": false,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "none",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "oids": []
+  },
+  "r09_GetAuctionWithDrawRes": {
+   "http": 200,
+   "len": 91,
+   "md5": "62ae04d3a311",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": false,
+   "new_data": false,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "none",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "oids": []
+  },
+  "r10_GetAuctionTransList": {
+   "http": 200,
+   "len": 89,
+   "md5": "91a3317b7042",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": false,
+   "new_data": false,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "list",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "oids": []
+  },
+  "r11_GetBankLoanAccount": {
+   "http": 200,
+   "len": 295,
+   "md5": "97c79ea495a1",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "base_match": false,
+   "nonempty": true,
+   "new_data": true,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "list",
+    "dlen": 1,
+    "drows": 1,
+    "drowkeys": [
+     "avatar",
+     "isAdmin",
+     "shortName",
+     "typeAccount"
+    ],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0,
+    "drownz": 3
+   },
+   "oids": []
+  },
+  "r12_GetAgentCommissionApprove": {
+   "http": 200,
+   "len": 89,
+   "md5": "91a3317b7042",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": false,
+   "new_data": false,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "list",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "oids": []
+  },
+  "r13_GetAgentCommissionBonus": {
+   "http": 200,
+   "len": 177,
+   "md5": "e26b9bb3f6bb",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": true,
+   "new_data": false,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "dict",
+    "dlen": 0,
+    "drows": 2,
+    "drowkeys": [],
+    "dkeys": [
+     "roomCommissionBonus",
+     "totalAmount",
+     "totalAmountEligible"
+    ],
+    "dnz": 2,
+    "dn": 3
+   },
+   "oids": []
+  },
+  "r14_GetAgentCommissionByProject": {
+   "http": 500,
+   "len": 142,
+   "md5": "f90d242ade7e",
+   "ct": "application/json",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": false,
+   "new_data": false,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "data",
+     "status"
+    ],
+    "sc": 500,
+    "st": "error",
+    "res": null,
+    "msg": "Procedure or function sp_app_agency_admin_check has too many",
+    "dtype": "bool",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "oids": []
+  },
+  "r15_GetSalerCommissionChanges": {
+   "http": 500,
+   "len": 142,
+   "md5": "f90d242ade7e",
+   "ct": "application/json",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": false,
+   "new_data": false,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "data",
+     "status"
+    ],
+    "sc": 500,
+    "st": "error",
+    "res": null,
+    "msg": "Procedure or function sp_app_agency_admin_check has too many",
+    "dtype": "bool",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "oids": []
+  },
+  "r16_GetChannelCommissionChanges": {
+   "http": 200,
+   "len": 89,
+   "md5": "91a3317b7042",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": false,
+   "new_data": false,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "list",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "oids": []
+  },
+  "r17_GetChannelCommissionInfo": {
+   "http": 200,
+   "len": 137,
+   "md5": "118e45dd0e14",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": false,
+   "new_data": false,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "dict",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [
+     "agencyCommissions",
+     "totalCommissionAmt"
+    ],
+    "dnz": 0,
+    "dn": 2
+   },
+   "oids": []
+  },
+  "r18_GetOrderBals": {
+   "http": 404,
+   "len": 0,
+   "md5": "d41d8cd98f00",
+   "ct": "",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": false,
+   "new_data": false,
+   "sum": {
+    "keys": [],
+    "sc": null,
+    "st": null,
+    "res": null,
+    "msg": null,
+    "dtype": "none",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "oids": []
+  },
+  "r19_GetOrderTransactions": {
+   "http": 404,
+   "len": 0,
+   "md5": "d41d8cd98f00",
+   "ct": "",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": false,
+   "new_data": false,
+   "sum": {
+    "keys": [],
+    "sc": null,
+    "st": null,
+    "res": null,
+    "msg": null,
+    "dtype": "none",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "oids": []
+  },
+  "r20_GetOrderCart": {
+   "http": 200,
+   "len": 145,
+   "md5": "c13a646ddbd4",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": false,
+   "new_data": false,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "dict",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [
+     "orderCarts",
+     "totalAmount",
+     "totalPayedAmount"
+    ],
+    "dnz": 0,
+    "dn": 3
+   },
+   "oids": []
+  },
+  "r21_GetFriendAddress": {
+   "http": 200,
+   "len": 921,
+   "md5": "09b6f90b72f4",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": true,
+   "new_data": false,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "list",
+    "dlen": 10,
+    "drows": 10,
+    "drowkeys": [
+     "address",
+     "fullName"
+    ],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0,
+    "drownz": 1
+   },
+   "oids": []
+  },
+  "r22_GetOrderWithDrawRes": {
+   "http": 404,
+   "len": 0,
+   "md5": "d41d8cd98f00",
+   "ct": "",
+   "rc": 0,
+   "base_match": true,
+   "nonempty": false,
+   "new_data": false,
+   "sum": {
+    "keys": [],
+    "sc": null,
+    "st": null,
+    "res": null,
+    "msg": null,
+    "dtype": "none",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "oids": []
+  }
+ },
+ "login7": {
+  "GetSmartDevices": {
+   "http": 200,
+   "len": 520,
+   "md5": "096917136449",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "nonempty": true,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "dict",
+    "dlen": 0,
+    "drows": 5,
+    "drowkeys": [],
+    "dkeys": [
+     "content",
+     "first",
+     "last",
+     "pageNumber",
+     "pageSize",
+     "totalElements",
+     "totalPages"
+    ],
+    "dnz": 5,
+    "dn": 7
+   },
+   "probe_level_err": false
+  },
+  "GetUserAgreed": {
+   "http": 404,
+   "len": 0,
+   "md5": "d41d8cd98f00",
+   "ct": "",
+   "rc": 0,
+   "nonempty": false,
+   "sum": {
+    "keys": [],
+    "sc": null,
+    "st": null,
+    "res": null,
+    "msg": null,
+    "dtype": "none",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "probe_level_err": false
+  },
+  "GetUserProfileMetaList": {
+   "http": 404,
+   "len": 0,
+   "md5": "d41d8cd98f00",
+   "ct": "",
+   "rc": 0,
+   "nonempty": false,
+   "sum": {
+    "keys": [],
+    "sc": null,
+    "st": null,
+    "res": null,
+    "msg": null,
+    "dtype": "none",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "probe_level_err": false
+  },
+  "GetAbout": {
+   "http": 404,
+   "len": 0,
+   "md5": "d41d8cd98f00",
+   "ct": "",
+   "rc": 0,
+   "nonempty": false,
+   "sum": {
+    "keys": [],
+    "sc": null,
+    "st": null,
+    "res": null,
+    "msg": null,
+    "dtype": "none",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "probe_level_err": false
+  },
+  "GetProfileFields": {
+   "http": 200,
+   "len": 12393,
+   "md5": "992d97fa9388",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "nonempty": true,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "list",
+    "dlen": 27,
+    "drows": 27,
+    "drowkeys": [
+     "columnClass",
+     "columnDisplay",
+     "columnLabel",
+     "columnLabelE",
+     "columnObject",
+     "columnTooltip",
+     "columnType",
+     "columnValue",
+     "data_type",
+     "field_name"
+    ],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0,
+    "drownz": 10
+   },
+   "probe_level_err": false
+  },
+  "GetFaceImages": {
+   "http": 404,
+   "len": 0,
+   "md5": "d41d8cd98f00",
+   "ct": "",
+   "rc": 0,
+   "nonempty": false,
+   "sum": {
+    "keys": [],
+    "sc": null,
+    "st": null,
+    "res": null,
+    "msg": null,
+    "dtype": "none",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "probe_level_err": false
+  },
+  "GetSecurityPolicy": {
+   "http": 404,
+   "len": 0,
+   "md5": "d41d8cd98f00",
+   "ct": "",
+   "rc": 0,
+   "nonempty": false,
+   "sum": {
+    "keys": [],
+    "sc": null,
+    "st": null,
+    "res": null,
+    "msg": null,
+    "dtype": "none",
+    "dlen": 0,
+    "drows": 0,
+    "drowkeys": [],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0
+   },
+   "probe_level_err": false
+  }
+ },
+ "extra4": {
+  "GetSalerAgencyStatus": {
+   "http": 200,
+   "len": 408,
+   "md5": "230c6560e25e",
+   "ct": "application/json; charset=utf-8",
+   "rc": 0,
+   "nonempty": true,
+   "sum": {
+    "keys": [
+     "statusCode",
+     "message",
+     "status",
+     "result",
+     "data",
+     "error"
+    ],
+    "sc": 1,
+    "st": "success",
+    "res": 1,
+    "msg": "success",
+    "dtype": "list",
+    "dlen": 4,
+    "drows": 4,
+    "drowkeys": [
+     "salerStatus",
+     "salerStatusCount",
+     "salerStatusName"
+    ],
+    "dkeys": [],
+    "dnz": 0,
+    "dn": 0,
+    "drownz": 2
+   }
+  }
+ },
+ "notes": {},
+ "hits": [
+  {
+   "scope": "r22",
+   "tag": "r11_GetBankLoanAccount",
+   "http": 200,
+   "len": 295,
+   "md5": "97c79ea495a1",
+   "base_match": false,
+   "sum": "list",
+   "dlen": 1,
+   "drows": 1,
+   "oids": []
+  },
+  {
+   "scope": "login7",
+   "tag": "GetSmartDevices",
+   "http": 200,
+   "len": 520,
+   "md5": "096917136449",
+   "base_match": null,
+   "sum": "dict",
+   "dlen": 0,
+   "drows": 5,
+   "oids": []
+  },
+  {
+   "scope": "login7",
+   "tag": "GetProfileFields",
+   "http": 200,
+   "len": 12393,
+   "md5": "992d97fa9388",
+   "base_match": null,
+   "sum": "list",
+   "dlen": 27,
+   "drows": 27,
+   "oids": []
+  },
+  {
+   "scope": "extra4",
+   "tag": "GetSalerAgencyStatus",
+   "http": 200,
+   "len": 408,
+   "md5": "230c6560e25e",
+   "base_match": null,
+   "sum": "list",
+   "dlen": 4,
+   "drows": 4,
+   "oids": []
+  }
+ ],
+ "done_ts": 1797674293
 }
