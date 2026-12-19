@@ -1,1 +1,89 @@
-{"run_seq": 1, "gate": {"t": "T", "f": "F"}, "dbscan": {"dbNobleHome": "T"}, "hit_db": "dbNobleHome", "obj": {"type": {"procedures": "T"}, "cands": {"@userId": "ERR", "@oid": "ERR"}, "defkw": {}, "m": {"len_lo": 1, "len_hi": 64, "len": null, "pos": 0, "clo": 32, "chi": 126, "pref": "", "name": null, "verified": null}, "cnt_gt0": "T", "clo": 3, "chi": 3, "count": 3}, "famkw": {}, "sib": {}, "tblscan": {}, "err500": [{"tag": "cand_userId", "run": 1, "http": 500, "len": 0, "md5": "d41d8cd98f"}, {"tag": "cand_oid", "run": 1, "http": 500, "len": 0, "md5": "d41d8cd98f"}, {"tag": "cand_bankLoanRegOid", "run": 1, "http": 500, "len": 0, "md5": "d41d8cd98f"}], "hit_all": ["dbNobleHome"], "r2_seed": 1797694735}
+{
+ "run_seq": 2,
+ "gate": {
+  "t": "T",
+  "f": "F"
+ },
+ "dbscan": {
+  "dbNobleHome": "T"
+ },
+ "hit_db": "dbNobleHome",
+ "obj": {
+  "type": {
+   "procedures": "T"
+  },
+  "cands": {
+   "@userId": "ERR",
+   "@oid": "ERR",
+   "@bankLoanRegOid": "ERR",
+   "@loanNo": "ERR"
+  },
+  "defkw": {},
+  "m": {
+   "len_lo": 1,
+   "len_hi": 64,
+   "len": null,
+   "pos": 0,
+   "clo": 32,
+   "chi": 126,
+   "pref": "",
+   "name": null,
+   "verified": null
+  },
+  "cnt_gt0": "T",
+  "clo": 3,
+  "chi": 3,
+  "count": 3
+ },
+ "famkw": {},
+ "sib": {},
+ "tblscan": {},
+ "err500": [
+  {
+   "tag": "cand_userId",
+   "run": 1,
+   "http": 500,
+   "len": 0,
+   "md5": "d41d8cd98f"
+  },
+  {
+   "tag": "cand_oid",
+   "run": 1,
+   "http": 500,
+   "len": 0,
+   "md5": "d41d8cd98f"
+  },
+  {
+   "tag": "cand_bankLoanRegOid",
+   "run": 1,
+   "http": 500,
+   "len": 0,
+   "md5": "d41d8cd98f"
+  },
+  {
+   "tag": "cand_bankLoanRegOid",
+   "run": 2,
+   "http": 500,
+   "len": 0,
+   "md5": "d41d8cd98f"
+  },
+  {
+   "tag": "cand_loanNo",
+   "run": 2,
+   "http": 500,
+   "len": 0,
+   "md5": "d41d8cd98f"
+  },
+  {
+   "tag": "cand_custId",
+   "run": 2,
+   "http": 500,
+   "len": 0,
+   "md5": "d41d8cd98f"
+  }
+ ],
+ "hit_all": [
+  "dbNobleHome"
+ ],
+ "r2_seed": 1797694735
+}
