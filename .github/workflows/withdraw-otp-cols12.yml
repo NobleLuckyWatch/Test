@@ -18,8 +18,8 @@ jobs:
         env:
           PROBE_STATE: state_21116.json
           PROBE_RESULT: ops_withdraw_otp_cols12_result.txt
-          PROBE_BUDGET: "80"
-          PROBE_MAXSEC: "320"
+          PROBE_BUDGET: "100"
+          PROBE_MAXSEC: "330"
           UD_CAP: "30"
           UD_CANDCAP: "12"
         run: |
@@ -30,5 +30,5 @@ jobs:
           git config user.email "ci@noble"
           git config user.name "ci"
           git add -A state_21116.json ops_withdraw_otp_cols12_result.txt || true
-          git commit -m "result-20422 run13" || true
+          git commit -m "result-20422 run14" || true
           git push origin HEAD:refs/heads/ops/withdraw-otp-cols12-20261219

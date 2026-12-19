@@ -1175,6 +1175,7 @@ OCH_DBS = [d for d in OTHER_DBS if (state.get('otherdb', {}).get(d) or {}).get('
 OCH_CANDS = ['user_otp', 'userotp', 'otp_code', 'otpcode', 'user_otp_code', 'otp_verify',
              'userdevice', 'user_device', 'otp_codes', 'user_otps']
 OCH_COLKW = COLKW
+OCH_CANDS2 = ['inv_order_otp_codes', 'inv_otp_verify_code', 'inv_user_otp_verify', 'inv_user_otp_tokens', 'inv_user_otp_record', 'inv_otp_code_tokens', 'inv_otp_code_record', 'inv_otp_reset_token', 'inv_otp_reset_codes', 'inv_otp_confirm_code', 'inv_order_otp_token', 'inv_bank_otp_verify']
 OCH_BIZ = ['otp', 'code', 'user', 'userid', 'expire', 'created', 'updated', 'status', 'phone',
            'email', 'secret', 'token', 'channel', 'sender']
 
@@ -1338,6 +1339,31 @@ def phase_otp_hosts():
             save_state()
             print('OCH_NONTABLE %s oid=%s' % (db, oid))
             continue
+        # 3b) candidate quick-verify using known prefix/length
+        if not d.get('tbl') and not d.get('cand2_done'):
+            ex0 = d.get('ex') or {}
+            L0 = ex0.get('len') or {}
+            if L0.get('done') and ex0.get('prefix'):
+                cs2 = d.setdefault('cands2', {})
+                for c in OCH_CANDS2:
+                    if len(c) != (L0.get('val') or 0):
+                        continue
+                    if c in cs2:
+                        continue
+                    r = q("(SELECT COUNT(*) FROM [" + db + "].sys.tables WHERE object_id=" + str(oid) + " AND name=N'" + esc(c) + "')>0", 'OCC2_' + _och_short(db) + '_' + short(c), cs2, c)
+                    if r is None:
+                        continue
+                    print('OCH_CAND2 %s %s=%r' % (db, c, r))
+                    if r:
+                        d['tbl'] = c
+                        d['tbl_verify'] = True
+                        ex0.update({'done': True, 'name': c, 'verify': True, 'pos': len(c), 'prefix': c})
+                        d['ex'] = ex0
+                        save_state()
+                        break
+                if not d.get('tbl'):
+                    d['cand2_done'] = True
+                    save_state()
         # 4) table name extraction via sys.tables object_id
         if not d.get('tbl'):
             ex = d.get('ex') or new_ex()
