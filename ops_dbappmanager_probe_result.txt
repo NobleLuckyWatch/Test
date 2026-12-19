@@ -1,0 +1,96 @@
+CLIENT cid=api_noble_app_backend secret_len=32
+TOKEN http=200 at_len=1914
+GATE t=True f=False
+P UCNN_Avatar n=1 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=78
+UC_NN Avatar=True
+P UCGS_g0 n=2 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=145
+P N_AppModules_32 n=3 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=109
+P N_AppModules_16 n=4 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=109
+P N_AppModules_8 n=5 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=108
+P N_AppModules_4 n=6 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=108
+P N_AppModules_2 n=7 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=108
+P N_AppModules_3 n=8 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=108
+NCOL AppModules=4
+P CK_AppModules_password n=9 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=142
+P CK_AppModules_passwd n=10 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=140
+P CK_AppModules_pwd n=11 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
+P CK_AppModules_salt n=12 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=138
+P CK_AppModules_hash n=13 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=138
+P CK_AppModules_token n=14 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=139
+P CK_AppModules_secret n=15 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=140
+P CK_AppModules_key n=16 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
+P CK_AppModules_login n=17 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=139
+P CK_AppModules_email n=18 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=139
+P CK_AppModules_phone n=19 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=139
+P CK_AppModules_idcard n=20 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=140
+COLKW AppModules {}
+P BZ_AppModules_user n=21 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=138
+P BZ_AppModules_userid n=22 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=140
+P BZ_AppModules_oid n=23 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
+P BZ_AppModules_name n=24 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=138
+P BZ_AppModules_status n=25 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=140
+P BZ_AppModules_type n=26 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=138
+P BZ_AppModules_role n=27 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=138
+P BZ_AppModules_permission n=28 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=144
+P BZ_AppModules_mobile n=29 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=140
+P BZ_AppModules_code n=30 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=138
+P BZ_AppModules_account n=31 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=141
+P BZ_AppModules_bank n=32 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=138
+P BZ_AppModules_amount n=33 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=140
+P BZ_AppModules_date n=34 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=138
+P BZ_AppModules_created n=35 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=141
+P BZ_AppModules_updated n=36 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=141
+P BZ_AppModules_app n=37 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=137
+P BZ_AppModules_version n=38 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=141
+P BZ_AppModules_device n=39 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=140
+P BZ_AppModules_config n=40 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=140
+P BZ_AppModules_url n=41 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
+P BZ_AppModules_endpoint n=42 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=142
+BIZ AppModules {"name": true, "app": true, "version": true}
+P CC_AppModules_name_Name n=43 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=124
+P CC_AppModules_name_name n=44 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=124
+P CC_AppModules_name_FullName n=45 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=128
+P CC_AppModules_name_Title n=46 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=125
+P CC_AppModules_name_DisplayNam n=47 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=131
+P CX_nameLH64 n=48 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=146
+P CX_nameL32 n=49 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=146
+P CX_nameL16 n=50 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=146
+P CX_nameL8 n=51 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=145
+P CX_nameL4 n=52 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=145
+P CX_nameL6 n=53 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=145
+P CX_nameL7 n=54 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=145
+CX_name_LEN=8
+P CX_nameCS n=55 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=171
+CX_name_CSET=alnum
+P CX_nameC1H n=56 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=164
+P CX_nameC1_31 n=57 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=163
+P CX_nameC1_47 n=58 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=164
+P CX_nameC1_55 n=59 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=164
+P CX_nameC1_51 n=60 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=164
+P CX_nameC1_49 n=61 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=164
+P CX_nameC1_48 n=62 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=164
+CX_name_CH pos=1 ch='m' prefix=m
+P CX_nameC2H n=63 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=164
+P CX_nameC2_31 n=64 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=163
+P CX_nameC2_47 n=65 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=164
+P CX_nameC2_55 n=66 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=164
+P CX_nameC2_51 n=67 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=164
+P CX_nameC2_49 n=68 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=164
+P CX_nameC2_50 n=69 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=164
+CX_name_CH pos=2 ch='o' prefix=mo
+P CX_nameC3H n=70 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=164
+P CX_nameC3_31 n=71 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=163
+P CX_nameC3_47 n=72 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=164
+P CX_nameC3_39 n=73 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=163
+P CX_nameC3_43 n=74 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=164
+P CX_nameC3_41 n=75 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=164
+P CX_nameC3_40 n=76 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=164
+CX_name_CH pos=3 ch='d' prefix=mod
+P CX_nameC4H n=77 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=164
+P CX_nameC4_31 n=78 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=163
+P CX_nameC4_47 n=79 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=164
+P CX_nameC4_39 n=80 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=163
+BUDGET_STOP tag=CX_nameC4_35 n=80 t=227
+SUMMARY {"run_seq": 5, "n": 80, "gate": {"t": true, "f": false}, "tc": {"lo": 99, "hi": 99, "val": 99, "done": true}, "user_ex": {"charset": null, "pos": 1, "prefix": "", "name": "AppUser", "verify": true, "done": true, "fail": null, "cand_hit": "AppUser"}, "kw_hits": ["role", "menu", "module", "app", "config", "log", "device", "push", "notify", "message", "client", "error"], "kw_done": true, "kwcand": {"module": "AppModules", "app": "Applications"}, "tables": {"AppUser": {"via": "user_cand", "dread": {"http": 200, "len": 344, "md5": "d8aca7677d", "rt": 13, "sc": 1, "nrows": 5, "rowkeys": ["status"]}, "ncol": 8, "colkw_hits": ["email", "phone"], "biz_hits": ["user", "userid", "name", "email", "phone", "created"], "colnames": {"email|Email": true, "email": "Email", "phone|Phone": true, "phone": "Phone", "user|UserId": true, "user": "UserId", "userid|UserId": true, "userid": "UserId", "name|Name": false, "name|name": false, "name|FullName": true, "name": "FullName", "created|Created": false, "created|CreatedAt": false, "created|CreatedDate": false, "created|created_at": false, "created|CreatedBy": false, "created": "createdDt"}, "done": true}, "AppModules": {"via": "kw_cand:module", "dread": {"http": 200, "len": 345, "md5": "d8097c7adb", "rt": 6, "sc": 1, "nrows": 5, "rowkeys": ["status"]}, "ncol": 4, "colkw_hits": [], "biz_hits": ["name", "app", "version"], "colnames": {"name|Name": false, "name|name": false, "name|FullName": false, "name|Title": false, "name|DisplayName": false}, "done": null}, "Applications": {"via": "kw_cand:app", "dread": null, "ncol": null, "colkw_hits": [], "biz_hits": [], "colnames": null, "done": null}}, "more": {"names": [], "done": false}, "err500": 0, "ucols": {"gap": {"g0": true, "g1": true, "g2": false, "g3": false, "g4": false, "g5": false}, "cand": {"Avatar": true}, "nn": {"Email": true, "Phone": true, "UserId": true, "FullName": true, "createdDt": true, "Avatar": true}, "found": ["Avatar", "createdId"], "ex_gap": "g1", "ex_done": false}, "stop": "BUDGET"}
+ALL_DONE=False
+DONE

@@ -1,5 +1,5 @@
 {
- "run_seq": 4,
+ "run_seq": 5,
  "gate": {
   "t": true,
   "f": false
@@ -219,10 +219,67 @@
   },
   "AppModules": {
    "via": "kw_cand:module",
-   "colkw": {},
-   "biz": {},
-   "colcand": {},
-   "colnames": {},
+   "colkw": {
+    "password": false,
+    "passwd": false,
+    "pwd": false,
+    "salt": false,
+    "hash": false,
+    "token": false,
+    "secret": false,
+    "key": false,
+    "login": false,
+    "email": false,
+    "phone": false,
+    "idcard": false
+   },
+   "biz": {
+    "user": false,
+    "userid": false,
+    "oid": false,
+    "name": true,
+    "status": false,
+    "type": false,
+    "role": false,
+    "permission": false,
+    "email": false,
+    "phone": false,
+    "mobile": false,
+    "idcard": false,
+    "code": false,
+    "account": false,
+    "bank": false,
+    "amount": false,
+    "date": false,
+    "created": false,
+    "updated": false,
+    "app": true,
+    "version": true,
+    "device": false,
+    "config": false,
+    "url": false,
+    "endpoint": false
+   },
+   "colcand": {
+    "name": {
+     "tried": [
+      "Name",
+      "name",
+      "FullName",
+      "Title",
+      "DisplayName"
+     ],
+     "hit": null,
+     "exh": true
+    }
+   },
+   "colnames": {
+    "name|Name": false,
+    "name|name": false,
+    "name|FullName": false,
+    "name|Title": false,
+    "name|DisplayName": false
+   },
    "dread": {
     "http": 200,
     "len": 345,
@@ -236,9 +293,37 @@
    },
    "ncol_gt0": true,
    "ncol_bs": {
-    "lo": 1,
-    "hi": 64,
+    "lo": 4,
+    "hi": 4,
     "hi_ok": true
+   },
+   "ncol": 4,
+   "ncol_done": true,
+   "colkw_done": true,
+   "biz_done": true,
+   "colex": {
+    "name": {
+     "len": {
+      "lo": 8,
+      "hi": 8,
+      "hi_ok": true,
+      "val": 8,
+      "done": true
+     },
+     "charset": "alnum",
+     "pos": 4,
+     "prefix": "mod",
+     "bs": {
+      "lo": 32,
+      "hi": 39,
+      "hi_ok": true
+     },
+     "bs_pos": 4,
+     "name": null,
+     "verify": null,
+     "done": false,
+     "fail": null
+    }
    }
   },
   "Applications": {
@@ -438,36 +523,28 @@
    "Phone": true,
    "UserId": true,
    "FullName": true,
-   "createdDt": true
+   "createdDt": true,
+   "Avatar": true
   },
   "found": [
    "Avatar",
    "createdId"
   ],
-  "ex": {
-   "len": {
-    "lo": 9,
-    "hi": 9,
-    "hi_ok": true,
-    "val": 9,
-    "done": true
-   },
-   "charset": "alnum",
-   "pos": 10,
-   "prefix": "createdId",
-   "bs": null,
-   "bs_pos": null,
-   "name": "createdId",
-   "verify": true,
-   "done": true,
-   "fail": null
-  },
+  "ex": null,
   "ex_gap": "g1",
   "ex_bounds": [
    "createdDt",
    "Email"
   ],
-  "ex_done": true
+  "ex_done": false,
+  "gap_ex": [
+   "g1",
+   "g0"
+  ],
+  "shrink": {
+   "sh_g0": false
+  },
+  "done": true
  },
  "kw_done": true
 }
