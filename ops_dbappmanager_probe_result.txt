@@ -1,88 +1,101 @@
 CLIENT cid=api_noble_app_backend secret_len=32
-TOKEN http=200 at_len=1909
-P GATE_T n=1 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=50
-P GATE_F n=2 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=53
+TOKEN http=200 at_len=1911
 GATE t=True f=False
-P TC_H64 n=3 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=52
-P TC_64 n=4 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=52
-P TC_96 n=5 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=52
-P TC_112 n=6 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=53
-P TC_104 n=7 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=53
-P TC_100 n=8 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=53
-P TC_98 n=9 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=52
-P TC_99 n=10 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=52
-TC=99
-P UC_Users n=11 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=70
-UCAND Users=False
-P UC_User n=12 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=69
-UCAND User=False
-P UC_AppUser n=13 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=72
-UCAND AppUser=True
-TABLE_ADDED AppUser via=user_cand
-DREAD AppUser {"http": 200, "len": 344, "md5": "d8aca7677d", "rt": 13, "sc": 1, "nrows": 5, "rowkeys": ["status"]}
-TABLE_DREAD AppUser {"http": 200, "len": 344, "md5": "d8aca7677d", "rt": 13, "sc": 1, "nrows": 5, "rowkeys": ["status"]}
-P NG_AppUser n=15 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=104
-P NH_AppUser_64 n=16 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=106
-P N_AppUser_32 n=17 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=106
-P N_AppUser_16 n=18 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=106
-P N_AppUser_8 n=19 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=105
-P N_AppUser_4 n=20 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=105
-P N_AppUser_6 n=21 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=105
-P N_AppUser_7 n=22 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=105
-NCOL AppUser=8
-P CK_AppUser_password n=23 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=139
-P CK_AppUser_passwd n=24 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
-P CK_AppUser_pwd n=25 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=134
-P CK_AppUser_salt n=26 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=135
-P CK_AppUser_hash n=27 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=135
-P CK_AppUser_token n=28 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=136
-P CK_AppUser_secret n=29 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
-P CK_AppUser_key n=30 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=134
-P CK_AppUser_login n=31 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=136
-P CK_AppUser_email n=32 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=136
-P CK_AppUser_phone n=33 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=136
-P CK_AppUser_idcard n=34 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
-COLKW AppUser {"email": true, "phone": true}
-P BZ_AppUser_user n=35 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=135
-P BZ_AppUser_userid n=36 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=137
-P BZ_AppUser_oid n=37 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=134
-P BZ_AppUser_name n=38 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=135
-P BZ_AppUser_status n=39 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
-P BZ_AppUser_type n=40 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=135
-P BZ_AppUser_role n=41 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=135
-P BZ_AppUser_permission n=42 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=141
-P BZ_AppUser_mobile n=43 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
-P BZ_AppUser_code n=44 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=135
-P BZ_AppUser_account n=45 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=138
-P BZ_AppUser_bank n=46 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=135
-P BZ_AppUser_amount n=47 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
-P BZ_AppUser_date n=48 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=135
-P BZ_AppUser_created n=49 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=138
-P BZ_AppUser_updated n=50 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=138
-P BZ_AppUser_app n=51 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=134
-P BZ_AppUser_version n=52 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=138
-P BZ_AppUser_device n=53 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
-P BZ_AppUser_config n=54 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=137
-P BZ_AppUser_url n=55 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=134
-P BZ_AppUser_endpoint n=56 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=139
-BIZ AppUser {"user": true, "userid": true, "name": true, "email": true, "phone": true, "created": true}
-P CC_AppUser_email_Email n=57 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=122
-COLNAME AppUser email=Email (cand)
-P CC_AppUser_phone_Phone n=58 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=122
-COLNAME AppUser phone=Phone (cand)
-P CC_AppUser_user_UserId n=59 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=123
-COLNAME AppUser user=UserId (cand)
-P CC_AppUser_userid_UserId n=60 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=123
-COLNAME AppUser userid=UserId (cand)
-P CC_AppUser_name_Name n=61 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=121
-P CC_AppUser_name_name n=62 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=121
-P CC_AppUser_name_FullName n=63 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=125
-COLNAME AppUser name=FullName (cand)
-P CC_AppUser_created_Created n=64 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=124
-P CC_AppUser_created_CreatedAt n=65 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=126
-P CC_AppUser_created_CreatedDat n=66 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=128
-P CC_AppUser_created_createdat n=67 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=127
-P CC_AppUser_created_CreatedBy n=68 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=126
-SUMMARY {"run_seq": 1, "n": 68, "gate": {"t": true, "f": false}, "tc": {"lo": 99, "hi": 99, "val": 99, "done": true}, "user_ex": {"charset": null, "pos": 1, "prefix": "", "name": "AppUser", "verify": true, "done": true, "fail": null, "cand_hit": "AppUser"}, "kw_hits": [], "kw_done": null, "kwcand": {}, "tables": {"AppUser": {"via": "user_cand", "dread": {"http": 200, "len": 344, "md5": "d8aca7677d", "rt": 13, "sc": 1, "nrows": 5, "rowkeys": ["status"]}, "ncol": 8, "colkw_hits": ["email", "phone"], "biz_hits": ["user", "userid", "name", "email", "phone", "created"], "colnames": {"email|Email": true, "email": "Email", "phone|Phone": true, "phone": "Phone", "user|UserId": true, "user": "UserId", "userid|UserId": true, "userid": "UserId", "name|Name": false, "name|name": false, "name|FullName": true, "name": "FullName", "created|Created": false, "created|CreatedAt": false, "created|CreatedDate": false, "created|created_at": false, "created|CreatedBy": false}, "done": null}}, "more": {"names": [], "done": false}, "err500": 0, "stop": "exc:ValueError:unsupported format character ''' (0x27) at index 1"}
+P UCC_CompanyId n=1 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=126
+P UCC_Department n=2 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=127
+P UCC_Department n=3 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=129
+P UCC_City n=4 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=121
+P UCC_Country n=5 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=124
+P UCXLH64 n=6 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=152
+P UCXL32 n=7 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=152
+P UCXL16 n=8 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=152
+P UCXL8 n=9 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=151
+P UCXL12 n=10 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=152
+P UCXL10 n=11 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=152
+P UCXL9 n=12 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=151
+UCX_LEN=9
+P UCXCS n=13 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=177
+UCX_CSET=alnum
+P UCXC1H n=14 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC1_31 n=15 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+P UCXC1_47 n=16 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC1_39 n=17 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=169
+P UCXC1_35 n=18 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+P UCXC1_37 n=19 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+P UCXC1_38 n=20 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+UCX_CH pos=1 ch='c' prefix=c
+P UCXC2H n=21 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC2_31 n=22 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+P UCXC2_47 n=23 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=170
+P UCXC2_55 n=24 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC2_51 n=25 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=170
+P UCXC2_53 n=26 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=170
+P UCXC2_54 n=27 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+UCX_CH pos=2 ch='r' prefix=cr
+P UCXC3H n=28 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC3_31 n=29 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+P UCXC3_47 n=30 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC3_39 n=31 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+P UCXC3_43 n=32 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC3_41 n=33 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC3_40 n=34 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=170
+UCX_CH pos=3 ch='e' prefix=cre
+P UCXC4H n=35 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC4_31 n=36 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+P UCXC4_47 n=37 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC4_39 n=38 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=169
+P UCXC4_35 n=39 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+P UCXC4_37 n=40 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=169
+P UCXC4_36 n=41 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+UCX_CH pos=4 ch='a' prefix=crea
+P UCXC5H n=42 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC5_31 n=43 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+P UCXC5_47 n=44 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=170
+P UCXC5_55 n=45 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=170
+P UCXC5_59 n=46 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC5_57 n=47 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC5_56 n=48 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+UCX_CH pos=5 ch='t' prefix=creat
+P UCXC6H n=49 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC6_31 n=50 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+P UCXC6_47 n=51 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC6_39 n=52 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+P UCXC6_43 n=53 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC6_41 n=54 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC6_40 n=55 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=170
+UCX_CH pos=6 ch='e' prefix=create
+P UCXC7H n=56 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC7_31 n=57 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+P UCXC7_47 n=58 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC7_39 n=59 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+P UCXC7_43 n=60 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC7_41 n=61 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC7_40 n=62 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+UCX_CH pos=7 ch='d' prefix=created
+P UCXC8H n=63 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC8_31 n=64 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=169
+P UCXC8_15 n=65 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+P UCXC8_23 n=66 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=169
+P UCXC8_19 n=67 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=169
+P UCXC8_17 n=68 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+P UCXC8_18 n=69 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=169
+UCX_CH pos=8 ch='I' prefix=createdI
+P UCXC9H n=70 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC9_31 n=71 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+P UCXC9_47 n=72 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC9_39 n=73 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=169
+P UCXC9_43 n=74 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC9_41 n=75 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+P UCXC9_40 n=76 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=170
+UCX_CH pos=9 ch='d' prefix=createdId
+P UCXVER n=77 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=126
+UCX_VERIFY name='createdId' ok=True
+UC_EXTRACT=createdId
+DREAD AppModules {"http": 200, "len": 345, "md5": "d8097c7adb", "rt": 6, "sc": 1, "nrows": 5, "rowkeys": ["status"]}
+TABLE_DREAD AppModules {"http": 200, "len": 345, "md5": "d8097c7adb", "rt": 6, "sc": 1, "nrows": 5, "rowkeys": ["status"]}
+P NG_AppModules n=79 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=107
+P NH_AppModules_64 n=80 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=109
+BUDGET_STOP tag=N_AppModules_32 n=80 t=231
+SUMMARY {"run_seq": 4, "n": 80, "gate": {"t": true, "f": false}, "tc": {"lo": 99, "hi": 99, "val": 99, "done": true}, "user_ex": {"charset": null, "pos": 1, "prefix": "", "name": "AppUser", "verify": true, "done": true, "fail": null, "cand_hit": "AppUser"}, "kw_hits": ["role", "menu", "module", "app", "config", "log", "device", "push", "notify", "message", "client", "error"], "kw_done": true, "kwcand": {"module": "AppModules", "app": "Applications"}, "tables": {"AppUser": {"via": "user_cand", "dread": {"http": 200, "len": 344, "md5": "d8aca7677d", "rt": 13, "sc": 1, "nrows": 5, "rowkeys": ["status"]}, "ncol": 8, "colkw_hits": ["email", "phone"], "biz_hits": ["user", "userid", "name", "email", "phone", "created"], "colnames": {"email|Email": true, "email": "Email", "phone|Phone": true, "phone": "Phone", "user|UserId": true, "user": "UserId", "userid|UserId": true, "userid": "UserId", "name|Name": false, "name|name": false, "name|FullName": true, "name": "FullName", "created|Created": false, "created|CreatedAt": false, "created|CreatedDate": false, "created|created_at": false, "created|CreatedBy": false, "created": "createdDt"}, "done": true}, "AppModules": {"via": "kw_cand:module", "dread": {"http": 200, "len": 345, "md5": "d8097c7adb", "rt": 6, "sc": 1, "nrows": 5, "rowkeys": ["status"]}, "ncol": null, "colkw_hits": [], "biz_hits": [], "colnames": {}, "done": null}, "Applications": {"via": "kw_cand:app", "dread": null, "ncol": null, "colkw_hits": [], "biz_hits": [], "colnames": null, "done": null}}, "more": {"names": [], "done": false}, "err500": 0, "ucols": {"gap": {"g0": true, "g1": true, "g2": false, "g3": false, "g4": false, "g5": false}, "cand": {"Avatar": true}, "nn": {"Email": true, "Phone": true, "UserId": true, "FullName": true, "createdDt": true}, "found": ["Avatar", "createdId"], "ex_gap": "g1", "ex_done": true}, "stop": "BUDGET"}
 ALL_DONE=False
 DONE
