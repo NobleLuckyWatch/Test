@@ -1,5 +1,5 @@
 {
- "run_seq": 1,
+ "run_seq": 2,
  "gate": {
   "t": true,
   "f": false
@@ -33,7 +33,16 @@
   "c_1": false,
   "c_2": true
  },
- "kw": {},
+ "kw": {
+  "role": true,
+  "permission": false,
+  "group": false,
+  "menu": true,
+  "function": false,
+  "module": true,
+  "app": true,
+  "version": false
+ },
  "tables": {
   "AppUser": {
    "via": "user_cand",
@@ -145,7 +154,8 @@
     "created|CreatedAt": false,
     "created|CreatedDate": false,
     "created|created_at": false,
-    "created|CreatedBy": false
+    "created|CreatedBy": false,
+    "created": "createdDt"
    },
    "dread": {
     "http": 200,
@@ -171,23 +181,24 @@
    "colex": {
     "created": {
      "len": {
-      "lo": 1,
-      "hi": 64,
-      "hi_ok": false,
-      "val": null,
-      "done": false
+      "lo": 9,
+      "hi": 9,
+      "hi_ok": true,
+      "val": 9,
+      "done": true
      },
-     "charset": null,
-     "pos": 1,
-     "prefix": "",
+     "charset": "alnum",
+     "pos": 10,
+     "prefix": "createdDt",
      "bs": null,
      "bs_pos": null,
-     "name": null,
-     "verify": null,
-     "done": false,
+     "name": "createdDt",
+     "verify": true,
+     "done": true,
      "fail": null
     }
-   }
+   },
+   "done": true
   }
  },
  "table_order": [

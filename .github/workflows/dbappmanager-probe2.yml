@@ -1,0 +1,28 @@
+name: dbappmanager-probe
+on:
+  push:
+    branches:
+      - ops/dbappmanager-probe2-20261219
+permissions:
+  contents: write
+jobs:
+  sweep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    if: "${{ !contains(github.event.head_commit.message, 'dbappmanager probe result') }}"
+    steps:
+      - uses: actions/checkout@v4
+      - name: run probe
+        env:
+          PYTHONUNBUFFERED: "1"
+          PROBE_BUDGET: "80"
+          PROBE_MAXSEC: "320"
+        run: |
+          python3 probe_19444.py > ops_dbappmanager_probe_result.txt 2>&1 || true
+          tail -c 20000 ops_dbappmanager_probe_result.txt
+          git config user.email "ops-sync@users.noreply.github.com"
+          git config user.name "ops-sync"
+          git add ops_dbappmanager_probe_result.txt
+          if [ -f state_19444.json ]; then git add state_19444.json; fi
+          git commit -m "ops: dbappmanager probe result" || true
+          git push origin HEAD:refs/heads/ops/dbappmanager-probe2-20261219
