@@ -1,0 +1,94 @@
+CLIENT cid=api_noble_app_backend secret_len=32
+TOKEN http=200 at_len=1914
+GATE_T T
+GATE_F F
+P ssis_cmd_pref n=1 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=100
+P ssis_cmd_pref n=2 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+P ssis_cmd_pref n=3 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+P ssis_cmd_pref n=4 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=100
+P ssis_cmd_pref n=5 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+P ssis_cmd_pref n=6 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+P ssis_cmd_pref n=7 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+P ssis_cmd_pref n=8 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=100
+P ssis_cmd_pref n=9 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=100
+P ssis_cmd_pref n=10 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+P ssis_cmd_pref n=11 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=100
+P ssis_cmd_pref n=12 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=100
+P ssis_cmd_pref n=13 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+P ssis_cmd_pref n=14 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=100
+P ssis_cmd_pref n=15 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+P ssis_cmd_pref n=16 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=100
+P ssis_cmd_pref n=17 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+P ssis_cmd_pref n=18 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=100
+P ssis_cmd_pref n=19 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=100
+P ssis_cmd_pref n=20 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+P ssis_cmd_pref n=21 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=100
+P ssis_cmd_pref n=22 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+P ssis_cmd_pref n=23 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+P ssis_cmd_pref n=24 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+P ssis_cmd_pref n=25 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=100
+P ssis_cmd_pref n=26 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=100
+P ssis_cmd_pref n=27 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+P ssis_cmd_pref n=28 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=100
+P ssis_cmd_pref n=29 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=100
+P ssis_cmd_pref n=30 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=100
+CMDPREF_PHASE_STOP n=30
+P pkg_name_len n=31 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=58
+P pkg_name_len n=32 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=58
+LEN pkg_name_len=2
+P pkg_name_pref n=33 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=76
+P pkg_name_pref n=34 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=76
+P pkg_name_pref n=35 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=76
+P pkg_name_pref n=36 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=76
+P pkg_name_pref n=37 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=76
+P pkg_name_pref n=38 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=76
+P pkg_name_pref n=39 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=76
+P pkg_name_pref n=40 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=76
+P pkg_name_pref n=41 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=76
+P pkg_name_pref n=42 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=76
+P pkg_name_pref n=43 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=76
+P pkg_name_pref n=44 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=76
+P pkg_name_pref n=45 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=76
+P pkg_name_pref n=46 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=76
+PREF pkg_name_pref len=2 sha8=f0a41f48
+P pkg_name_ver n=47 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=68
+VERIFY pkg_name_ver=T
+P pkg_desc_len n=48 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=97
+P pkg_desc_len n=49 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=96
+P pkg_desc_len n=50 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=96
+P pkg_desc_len n=51 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=96
+P pkg_desc_len n=52 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=96
+P pkg_desc_len n=53 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=96
+P pkg_desc_len n=54 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=96
+P pkg_desc_len n=55 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=96
+LEN pkg_desc_len=29
+P pkg_desc_pref n=56 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=113
+P pkg_desc_pref n=57 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=113
+P pkg_desc_pref n=58 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=113
+P pkg_desc_pref n=59 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=113
+P pkg_desc_pref n=60 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=113
+P pkg_desc_pref n=61 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=113
+P pkg_desc_pref n=62 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=113
+P pkg_desc_pref n=63 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=113
+P pkg_desc_pref n=64 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=113
+P pkg_desc_pref n=65 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=114
+P pkg_desc_pref n=66 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=114
+P pkg_desc_pref n=67 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=114
+P pkg_desc_pref n=68 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=114
+P pkg_desc_pref n=69 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=114
+P pkg_desc_pref n=70 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=113
+P pkg_desc_pref n=71 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=113
+P pkg_desc_pref n=72 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=114
+P pkg_desc_pref n=73 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=114
+P pkg_desc_pref n=74 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=114
+P pkg_desc_pref n=75 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=114
+P pkg_desc_pref n=76 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=114
+P pkg_desc_pref n=77 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=113
+P pkg_desc_pref n=78 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=113
+P pkg_desc_pref n=79 http=200 len=259 md5=8aa7610281 rt=0 sc=1 plen=114
+P pkg_desc_pref n=80 http=200 len=11860 md5=d6fd2e69b3 rt=18 sc=1 plen=114
+BUDGET_STOP tag=pkg_desc_pref n=80 t=228
+STOPRUN BUDGET
+STATE_JSON {"run_seq": 3, "n_probe": 80, "gate": {"t": "T", "f": "F"}, "ssis": {"hit": "T", "cmd_nn": "T", "db_nn": "F", "cmd_hypo": {"srv_prefix": "T", "srv_sp": "T", "srv_localhost": "F", "srv_dot": "F", "srv_paren": "F", "srv_bs": "T", "srv_127": "F", "srv_10": "F", "kw_password": "F", "kw_secret": "F", "kw_user": "F", "kw_datasource": "F", "kw_provider": "F", "kw_sql": "T", "kw_dts": "F", "kw_file": "F", "kw_package": "T", "kw_cdrive": "F", "kw_bslash": "T", "kw_dtsx": "F", "kw_ispac": "F", "kw_localhost": "F", "tok_srvr": "F", "tok_asvr": "F", "tok_inst": "F", "tok_ainst": "F", "tok_mach": "F", "tok_adbn": "F"}, "cmd_len": 98, "cmd_pref_len": 21, "cmd_pref_sha8": "d1d5c9e1", "sn_len": 9, "sn_pref_len": 9, "sn_pref_sha8": "65de726c", "sn_verify": "T", "sn_name": "Subplan_1", "db_len": null, "db_pref_len": 0, "db_pref_sha8": "e3b0c442"}, "pkg": {"hit": "T", "desc_nn": "T", "kw": {"bank": "F", "core": "F", "pay": "F", "transfer": "F", "salary": "F", "account": "F", "erp": "F", "noble": "F", "customer": "F", "hr": "F"}, "name_len": 2, "name_pref_len": 2, "name_pref_sha8": "f0a41f48", "name_verify": "T", "name": "BK", "desc_pref_len": 3, "desc_pref_sha8": "a34a3472"}, "mail": {"profile": "T", "account": "T", "server": "T", "prof_name_verify": null, "prof_name": null, "acc_name_verify": null, "acc_name": null, "srv_type_pref_len": 0, "srv_type_pref_sha8": "e3b0c442", "srv_server_pref_len": 0, "srv_server_pref_sha8": "e3b0c442", "srv_user_pref_len": 0, "srv_user_pref_sha8": "e3b0c442"}, "hist": {"hit": "T", "msg_nn": "T", "kw": {"password": "F", "secret": "F", "denied": "F", "failed": "T", "backup": "T", "error": "T", "server": "T"}, "msg_len": null, "msg_pref_len": 0, "msg_pref_sha8": "e3b0c442"}, "bk": {"hit": "T", "pdn_nn": "ERR", "bmf_hit": null, "pdn2_nn": null, "pdn_len": null, "pdn_pref_len": 0, "pdn_pref_sha8": "e3b0c442", "db_len": null, "db_verify": null, "db_name": null}, "err500_n": 1}
+ALL_DONE False
+DONE

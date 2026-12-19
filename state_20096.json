@@ -1,5 +1,5 @@
 {
- "run_seq": 2,
+ "run_seq": 3,
  "gate": {
   "t": "T",
   "f": "F"
@@ -28,6 +28,11 @@
    "run": 2,
    "reason": "BUDGET",
    "n": 80
+  },
+  {
+   "run": 3,
+   "reason": "BUDGET",
+   "n": 80
   }
  ],
  "ssis": {
@@ -44,10 +49,10 @@
    "err": false
   },
   "cmd_pref": {
-   "prefix": "/Server \"$(ESCAP",
-   "c_pos": 17,
-   "c_lo": 68,
-   "c_hi": 71,
+   "prefix": "/Server \"$(ESCAPE_NON",
+   "c_pos": 22,
+   "c_lo": 9,
+   "c_hi": 126,
    "done": false,
    "cap": 98,
    "err": false,
@@ -120,39 +125,41 @@
  "pkg": {
   "hit": "T",
   "desc_nn": "T",
-  "name_verify": null,
-  "name": null,
+  "name_verify": "T",
+  "name": "BK",
   "name_len": {
-   "lo": 1,
-   "hi": 4,
-   "val": null,
-   "done": false,
+   "lo": 2,
+   "hi": 2,
+   "val": 2,
+   "done": true,
    "err": false
   },
   "name_pref": {
-   "prefix": "",
+   "prefix": "BK",
    "c_pos": 0,
    "c_lo": 9,
    "c_hi": 126,
-   "done": false,
+   "done": true,
    "cap": 40,
-   "err": false
+   "err": false,
+   "target": 2
   },
   "desc_len": {
-   "lo": 1,
-   "hi": 256,
-   "val": null,
-   "done": false,
+   "lo": 29,
+   "hi": 29,
+   "val": 29,
+   "done": true,
    "err": false
   },
   "desc_pref": {
-   "prefix": "",
-   "c_pos": 0,
-   "c_lo": 9,
-   "c_hi": 126,
+   "prefix": "Sys",
+   "c_pos": 4,
+   "c_lo": 113,
+   "c_hi": 119,
    "done": false,
    "cap": 24,
-   "err": false
+   "err": false,
+   "target": 24
   },
   "kw": {
    "bank": "F",
